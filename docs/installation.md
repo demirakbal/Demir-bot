@@ -1,21 +1,93 @@
-# Local Codex installation and first discovery
+# Install Demir Bot locally
 
-This guide describes the current local Codex path. It does not install another browser/cloud plugin or authorize an installation by being read. See [support matrix](support-matrix.md) for optional tools and unverified client/runtime boundaries. The plugin needs no provider account for ordinary instruction use; actual provider operations have separate access requirements.
+The public plugin is in pilot testing at version 0.1.1. This walkthrough uses the Codex CLI, a fresh [source checkout](download-and-first-use.md) and a disposable local marketplace. The repository does not ship a marketplace registration. Python 3 is needed for the optional file comparison.
 
-1. Open the authorized development checkout and inspect its AGENTS.md. Confirm `plugins/demir-bot-pilot/` is the intended source and both manifests identify `demir-bot-pilot`. Keep private profile/credentials outside the checkout. Cloning the repository alone does not register a marketplace.
-2. Inspect the current host's plugin/marketplace help and configured sources. Confirm the selected marketplace entry points to this source rather than an older archive/cloud copy. This repository has no bundled marketplace definition in the inspected source; a new environment needs an actual supported marketplace source/entry before a selector can work. Do not invent that entry or treat another user's `personal` selector as universal.
-3. For this already configured local environment, the observed supported selector is `demir-bot-pilot@personal`. Only when installation/refresh is authorized, the documented operation is:
+## Try an isolated installation
 
-   ```sh
-   codex plugin add demir-bot-pilot@personal --json
-   ```
+Run these commands from the repository root in a POSIX shell. Use a fresh clone so the temporary marketplace entry stays outside your working project. Check that the CLI supports the commands before continuing.
 
-   Other environments must use the actual selected marketplace. The locally inspected CLI accepts either `PLUGIN@MARKETPLACE` or `PLUGIN --marketplace MARKETPLACE`. Its marketplace-add operation accepts an actual local/Git marketplace source, not an arbitrary assertion that a plugin folder is one. Source registration can fetch/write configuration; it requires its own appropriate setup scope.
-4. Inspect the installation response's identity, version and path. Compare the selected installed source with the canonical source when that inspection is requested; an install response alone does not prove byte equality. Use the optional installation doctor only under run authority; its saved source has not been run in this batch.
-5. Start a fresh task or use the host's supported reload/discovery flow. Inspect the actual catalogue before claiming new instructions are loaded. Use the bundled namespaced coordinator and a simple supplied-content task only if runtime invocation is authorized; do not turn setup into an unrequested behavioral test campaign.
+```sh
+codex plugin marketplace add --help
+codex plugin add --help
+```
 
-For missing discovery, distinguish absent registration, wrong source pointer, stale installed bytes, old active session and unsupported client. Preserve original errors with secrets redacted. Do not patch caches, install standalone duplicates, disable host protections or repeat a failing mutation unchanged. See the troubleshooting guide when available; the coordinator's plugin-routes and agent-profiles references own detailed fallback.
+Create a temporary copy from the committed source. The subshell keeps the temporary Codex home separate from your regular configuration. Keep the printed directory path if you want to inspect the result later.
 
-Private-profile setup is optional and separately authorized through the existing profile loader/onboarding reference. QMD/RTK, external providers and native project profile definitions are not installed by this command. Four `.codex/agents` definitions belong to the checkout, not the plugin package; all four profiles were exposed in the local Codex session; no worker was dispatched. Cloud sync/RAG/training/background services remain deferred.
+```sh
+(
+  set -eu
+  demo=$(mktemp -d)
+  printf 'Demo directory: %s\n' "$demo"
+  git clone --quiet --no-local . "$demo/source"
+  cd "$demo/source"
+  export CODEX_HOME="$demo/codex"
+  mkdir -p "$CODEX_HOME" .agents/plugins
+  cat > .agents/plugins/marketplace.json <<'JSON'
+{
+  "name": "demir-check",
+  "interface": {"displayName": "Demir Bot local demo"},
+  "plugins": [{
+    "name": "demir-bot-pilot",
+    "source": {"source": "local", "path": "./plugins/demir-bot-pilot"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}
+JSON
+  codex plugin marketplace add "$PWD"
+  codex plugin add demir-bot-pilot@demir-check --json
+  codex plugin list --json
+)
+```
 
-Evidence: local CLI help for plugin/add/marketplace/marketplace-add was inspected on 16 October 2026; help completed while reporting it could not create PATH aliases under the current permissions. No aliases or permissions were repaired. A later authorized refresh installed version 0.1.1 with all 220 package files matching canonical source. The existing QMD collection was refreshed to 162 files with no pending embeddings. These are installation/indexing observations; a fresh session must load the latest instructions, and runtime invocation remains unverified.
+Look for `demir-bot-pilot@demir-check`, `installed: true` and `enabled: true`. Copy the value of `installedPath` from the installation result. The demo directory remains available for inspection until you remove it or your system clears temporary files.
+
+## Verify the installation
+
+From the original repository root, set `INSTALLED_PLUGIN` to the absolute directory returned above. The checker reads the two directories and reports missing, extra or changed files. It does not repair either directory.
+
+```sh
+source_dir="$PWD/plugins/demir-bot-pilot"
+python3 "$source_dir/skills/demir-bot/tools/installation_doctor.py" \
+  --source "$source_dir" --installed "${INSTALLED_PLUGIN:?Set the installed plugin path}"
+```
+
+To reproduce the missing-file demo, run this next block in the same shell. It moves one file in a new disposable copy and restores it after the comparison. The installed plugin stays intact.
+
+```sh
+(
+  set -eu
+  sample=$(mktemp -d)
+  cp -R "$INSTALLED_PLUGIN" "$sample/copy"
+  check_copy() {
+    python3 "$source_dir/skills/demir-bot/tools/installation_doctor.py" \
+      --source "$source_dir" --installed "$sample/copy"
+  }
+  file="$sample/copy/skills/project-requirements-discovery/SKILL.md"
+  check_copy > "$sample/baseline.json"
+  mv "$file" "$sample/held.md"
+  check_copy
+  mv "$sample/held.md" "$file"
+  check_copy > "$sample/restored.json"
+  cmp "$sample/baseline.json" "$sample/restored.json" && echo "Original report restored"
+)
+```
+
+### Results from 28 December 2026
+
+The isolated installation used Codex CLI 0.180.0-alpha.5.1 and [source revision dad08c4](https://github.com/demirakbal/Demir-bot/commit/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c). All 223 installed files matched. The checker identified the single missing file and returned to the original report after restoration. The dashboard listed 27 skills.
+
+The [offline suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) passed 80 of 82 checks on Python 3.14.7 using available dependencies that differed from the pinned environment.
+
+- The expected skill inventory omitted Project Requirements Discovery. The installed package contained the skill.
+- The circular symlink fixture produced symlink and local-link errors. The test expected a link-resolution error.
+
+These results cover local installation and helper behaviour. Automatic routing in a fresh model session, external integrations and the full upgrade and rollback process still need separate testing.
+
+## Use an existing marketplace
+
+If your Codex environment already lists this plugin, use the marketplace name shown by `codex plugin list --json`. For example, the maintainer’s configured local selector is `demir-bot-pilot@personal`. The demo above uses `demir-check` only in its temporary Codex home.
+
+Start a new session in the environment where you installed the plugin. Check that the coordinator is available, then try the [first request](download-and-first-use.md#first-request). External services require separate setup. Avoid copying credentials or personal preferences into the repository.
+
+See [troubleshooting](troubleshooting.md), [updates and recovery](update-and-recovery.md) and the [support matrix](support-matrix.md).
