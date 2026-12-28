@@ -1,21 +1,17 @@
-# Versioning and private release management
+# Versioning and releases
 
-Use the canonical development source, stable plugin identity `demir-bot-pilot` and the existing selected registration. Both manifests currently declare 0.1.1. Do not create a second plugin to publish an update, patch an installed cache or treat a local refresh as a public release. The roadmap owns item-by-item scope/evidence; CHANGELOG.md summarizes user-visible source changes.
+The [changelog](../CHANGELOG.md) tracks the public Codex plugin. The plugin identifier is `demir-bot-pilot`. Both [portable](../plugins/demir-bot-pilot/plugin.json) and [Codex](../plugins/demir-bot-pilot/.codex-plugin/plugin.json) manifests use the same public version. Personal cloud installations follow a separate release history.
 
-## Version decision
+## Choosing a version
 
-For an authorized release, choose a version from the actual compatibility impact: major for deliberately incompatible user/setup contracts, minor for compatible capability additions, patch for compatible corrections. While the private pilot remains pre-1.0, explicitly describe breaking changes rather than assuming a 0.x label makes them harmless. A host-specific cachebuster identifies a refresh only where its supported flow requires one; it is not a substitute for user-facing release notes or behavioral proof. Update corresponding manifest versions consistently when a version change is actually authorized.
+Use a patch for compatible fixes and packaging updates, a minor version for new compatible capabilities and a major version for a deliberate breaking change. Document how a user can migrate or return to the previous version. A documentation edit alone does not require a plugin version change.
 
-Keep the current batch under Unreleased until an actual candidate/version is selected. Record exact source revision or snapshot, package identity, applicable host/support envelope, changed behavior, known limitations, migration/recovery implications and evidence states. Distinguish source prepared, candidate packaged, locally installed, newly discovered, indexed, operation-observed and publicly released. Do not create a tag or release date for an unperformed publication.
+## Preparing a release
 
-## Candidate, migration and recovery
+1. Select the exact Git revision. Record the version and the files included in the proposed package. The optional pet and Buffer client are separate from the plugin.
+2. Check both manifests, icon paths, skill inventory, references and third-party notices. Review the outgoing files for personal material.
+3. Use the [release checklist](release-acceptance.md) to record the environment and observed results. Keep the previous source revision available for recovery.
+4. Write release notes covering user-visible changes, compatibility, migration, known issues and rollback. Link only to published files.
+5. Keep publication, local installation, website deployment and personal cloud updates separate. Each has its own destination and recovery steps.
 
-Freeze the selected scope and artifact identity before acceptance review. Preserve a usable prior source/artifact locator and existing configuration/profile ownership. Inspect changed loader paths, routes, metadata, dependency contracts and supported host behavior; prefer a documented narrow migration over silently resetting settings. Never bundle a private profile as a migration convenience. Required unrun gates leave the candidate unconfirmed, not accepted.
-
-Local rollback reverses only the implicated source/version change while preserving subsequent work; installed-cache rollback needs its own supported refresh and evidence. QMD entries, native project profiles, cloud copies, website and exported PDF have independent states. Do not infer that reverting Git changes an index or remote distribution. Preserve uncertain external outcomes; a local failure cannot prove an upload was rejected. Public rollout, tagging, uploading, spending and account changes require their actual operation scope.
-
-## Release-note content and issue triage
-
-Use: version/candidate/date state; concrete user-visible changes; required compatibility/migration actions; evidence performed versus unrun; known issues/blockers; precise install/rollback pointers. Link the relevant roadmap record instead of copying all item text. A useful issue names host/version/candidate, expected versus actual outcome, minimal sanitized reproduction and evidence. Do not request credentials, private profiles, full transcripts or raw account data. Security reports follow the selected private reporting policy; no public contact is invented here.
-
-Acceptance example: a later approved candidate references the exact package and unrun runtime gates, offers a compatible update path and does not claim “released” from a saved changelog. No-action case: writing release guidance does not bump versions, reinstall, push, tag or publish. This policy and the Unreleased notes are source deliverables only; no release candidate or migration was executed.
+For installation problems, start with [troubleshooting](troubleshooting.md). For a regression, include the last working revision and a minimal example in the report.

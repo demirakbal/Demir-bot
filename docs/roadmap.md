@@ -1,0 +1,28 @@
+# Demir Bot roadmap
+
+The [public plugin](../plugins/demir-bot-pilot/) includes 27 skills. Development priorities focus on how reliably those skills work together across projects.
+
+## Available today
+
+| Area | What you can explore |
+| --- | --- |
+| Software engineering | [Trace a feature](../README.md#example-workflow--adding-a-barcode-scanner) from requirements to a testable design. |
+| Research and coursework | Compare papers, plan assignments and [study a video](youtube-learning.md) using timestamps and visual evidence. |
+| Personal writing | [Calibrate email and LinkedIn separately](tone-setup.md) using sample drafts. |
+| Publishing | [Run a standalone Python example](buffer.md) with local approval, SQLite and a Buffer GraphQL client. |
+| Installation | [Install locally](installation.md), compare the source and installed files, or [add the animated pet](../README.md#install-the-optional-pet). |
+
+## Next priorities
+
+1. **Skill selection.** Compare expected and observed choices on the same coding, writing and research tasks. Record unnecessary tool calls and missed constraints alongside successful outcomes.
+2. **Visual learning.** Evaluate whether the assistant can follow a silent UI change or explain a diagram at a specific timestamp. Compare the result against transcript-only notes.
+3. **Installation and recovery.** Exercise upgrades, rollback and removal in disposable environments. Check that private preferences stay separate throughout.
+4. **Distribution.** Prepare a versioned plugin download with reproducible installation steps, source notices and a clear compatibility record.
+
+## Longer-term questions
+
+How much context should carry across unrelated projects? When does a specialist improve a result enough to justify an extra step? These questions guide future work on personalisation, retrieval and multi-step tasks.
+
+[Changelog](../CHANGELOG.md) · [Compatibility](support-matrix.md) · [Detailed engineering plan from October 2026](roadmap/demir-bot-master-roadmap.md)
+
+The detailed plan preserves earlier task IDs and decision history. Use the changelog and installation guide for current package information.

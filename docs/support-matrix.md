@@ -1,31 +1,25 @@
-# Dependency and support matrix
+# Compatibility and dependencies
 
-Source inventory: 16 October 2026. This matrix separates requirements from historical observations and unverified support. It does not certify every client or install any dependency. Use the README for the existing local selector and the roadmap for exact dated evidence.
+The public Codex package is `demir-bot-pilot` version **0.1.3**. It contains one coordinator, 26 specialists and the robot artwork.
 
-| Surface/component | Required or optional | Version/access boundary | Evidence and cost boundary |
-|---|---|---|---|
-| Bundled skill text | Required for Demir Bot workflow | Host must support the package/skill mechanism and relevant tools | 26 source skills; manifest 0.1.1. Instruction presence is not behavior proof. Host subscription/limits are separate. |
-| Local Codex installation | Current supported development path | Existing `demir-bot-pilot@personal` registration; actual CLI support must be inspected on another setup | Current 220-file source/cache match at version 0.1.1 after authorized refresh. Fresh-session behavior remains unverified. |
-| Native project profiles | Optional; outside installed package | Host-supported `.codex/agents/*.toml` and explicit delegation authority | Four profiles exposed in the local Codex session; no workers dispatched. Discovery on another host is unverified; model usage depends on host/account. |
-| ChatGPT browser/cloud/Work/dots | Optional host surfaces | Account/region rollout and supported registration/source access differ | No cross-client parity claim. Cloud plugin sync remains deferred; local installation does not install a browser plugin. |
-| Private profile | Optional personalization | Approved external profile loader; missing values use supplied facts | Not bundled or transferred. No account secrets required for reading skill text. |
-| Dashboard/fingerprint helper source | Optional local use | Standard-library Python; actual supported interpreter/runtime must be established before a run | New source NOT RUN. No external service/API charge is introduced by the source. |
-| Notification ledger source | Optional custom integration support | Python sqlite3 and an explicitly selected private storage path; actual dispatcher/provider separate | Source NOT RUN; no sending/auth authority or provider adapter. |
-| Structural/behavioral QA assets | Optional and explicitly opt-in | See QA checks/runner guides and exact declared dependency files; historical interpreters are not current environment proof | Checks can be written independently of execution. Model/provider evaluations may have separate costs; none activated. |
-| RTK / QMD | Optional, external local helpers | Actual installed version/configuration and exact scope; private data excluded | Not bundled. Authorized current QMD refresh: 162 indexed files, no pending embeddings; retrieval quality unverified. |
-| Mail/calendar/Jira/GitHub/social/document/media tools | Optional, task-selected | Tool exposure, account authentication and exact operation permission are independent | No bundled account connection. Provider subscriptions/API/media costs depend on selected service; no fixed price or free-use claim. |
-| Apple/framework/project tools | Optional, only for a named app | Actual SDK/OS/device/deployment settings, project dependencies and operation access | Saved guidance does not install Xcode, Fastlane, models or cloud CI, nor prove app compatibility. |
+| Feature | What you need | What is included |
+| --- | --- | --- |
+| Local plugin | Codex with local marketplace support | [Two manifests, skills and artwork](../plugins/demir-bot-pilot/). The [setup guide](installation.md) creates a local marketplace. |
+| Project roles | A host with project profile support | Four [role definitions](../.codex/agents/) in the repository. They are separate from the installed plugin. |
+| Personal writing | A sample or an accessible private profile | [Email and LinkedIn surveys](tone-setup.md). Your answers stay outside the package. |
+| Research and video | Supplied material or a supported provider | [Visual walkthrough](youtube-learning.md) with direct frame inspection where supported. Optional Gemini client requires Python 3.11+ and a key for live use. Coverage depends on source access. |
+| Connected tools | Separate connections for GitHub, Firecrawl, Figma and other providers | [Routing guidance](../plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md). Each service controls its own permissions and costs. |
+| Installation and local diagnostics | Python 3 for the optional helpers | [Source comparison, dashboard and file fingerprints](../plugins/demir-bot-pilot/skills/demir-bot/tools/). |
+| Offline package checks | A separate Python environment | [Declared dependencies and instructions](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md). |
+| Buffer example | Python 3.11+ with SQLite. Live actions require a Buffer account. | [Standalone client](buffer.md) with mocked tests. |
+| Animated pet | A client supporting local Codex v2 pets | [Separate ZIP and instructions](../README.md#install-the-optional-pet). |
 
-For an actual support entry, record host/OS/tool version, source/artifact identity, installed/exposed/authenticated states, exact observed operation/date, limitations and required optional accounts. Leave unknown values explicit; do not infer Windows/Linux/mobile support from portable Markdown or Python syntax. No minimum Python compatibility is claimed for new helpers before authorized runtime evidence. Do not execute version probes, installs or account reads simply to fill this matrix.
+## Tested configuration
 
-External operations, paid services and public distribution remain gated by their actual task scope. Unsupported clients can receive supplied guidance in the current supported surface; do not claim a mode switch or universal hook enforcement.
+On 28 December 2026, Codex CLI 0.180.0-alpha.5.1 on macOS enabled a clean installation of 0.1.3. All 225 installed files matched the public package. See [installation results](installation.md#results-from-28-december-2026) for the earlier offline checks and their environment.
 
-## Additional-client adoption contract — item 044
+Plugin discovery, icon placement and external tools can vary by client. The private ChatGPT installation has its own version and may include additional personal skills. Local installation does not synchronise it.
 
-Current working target is local Codex. No additional client implementation target was selected for this batch. Do not revive the removed duplicate cloud registration or claim that local installation creates a browser installation. The stable source/identity should be reused through a supported target-specific mechanism if a later client is selected; cloud synchronization stays deferred.
+## Optional infrastructure
 
-For a selected client, inspect its actual plugin/skill discovery format, filesystem visibility, tool exposure, context loading, native permission/approval semantics, private-profile support and supported update/uninstall mechanism. Separate portable procedure text from host adapters. A tool callable in Codex may not exist in browser ChatGPT; another host's hooks are not Codex enforcement. A shared display name does not prove a shared installation/source version.
-
-Implement only the named missing adapter after establishing that client's contract and useful outcome. Carry the same scope/privacy/no-unrequested-test rules through supported instruction channels; where enforcement is weaker or a feature is absent, state that limit and keep the operation unavailable rather than silently bypassing it. Do not create a parallel coordinator, global config, duplicate account registration or a promise of all-harness compatibility.
-
-Acceptance example: a later named client can discover the selected version, load only approved context, expose the required tool and enforce the operation's actual permissions; each claim needs that client's observation. Saving a compatible-looking file is source evidence only. No-action case: an ordinary local task uses Codex without setting up another client. Actual adapters/discovery/installation lifecycle remain pending client selection, supported access and applicable setup/run authority.
+RTK and QMD are external utilities. Neither is required to use the core skills. A project that uses SwiftUI, machine learning or a third-party API needs its own build environment, data and accounts. See the [dependency inventory](supply-chain.md) for the distinction between bundled files and optional tools.

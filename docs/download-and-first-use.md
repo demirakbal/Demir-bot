@@ -7,7 +7,7 @@ git clone https://github.com/demirakbal/Demir-bot.git
 cd Demir-bot
 ```
 
-The development plugin lives in [plugins/demir-bot-pilot](../plugins/demir-bot-pilot/). Version 0.1.2 includes the robot icon, 27 instruction skills, supporting references and optional Python tools. The repository also contains documentation, examples and four optional project profiles. Personal profiles and credentials stay outside the package.
+The development plugin lives in [plugins/demir-bot-pilot](../plugins/demir-bot-pilot/). Version 0.1.3 includes the robot icon, 27 instruction skills, supporting references and optional Python tools. The repository also contains documentation, examples and four optional project profiles. Personal profiles and credentials stay outside the package.
 
 ## Choose a starting point
 

@@ -1,6 +1,8 @@
-# Licensing and redistribution decision
+# Licensing and attribution
 
-Decision state — 16 October 2026: retain the private pilot scope and existing attribution. **No blanket public licence has been selected or granted by this repository. Public redistribution clearance is pending.** This is a source/provenance decision record, not a legal opinion or permission to publish. The roadmap assignment authorizes preparing the record, not choosing an owner's commercial or licensing terms without the necessary rights evidence.
+The development source is public on GitHub. **The repository has no blanket public licence.** The individual upstream notices remain in effect for the material they cover. The [source inventory](supply-chain.md) and [resource index](../RESOURCES.md) identify these notices. Redistribution of a complete package remains a separate decision.
+
+The following review records the provenance questions identified in October 2026. No new licence is granted by this document.
 
 ## Inspected evidence
 

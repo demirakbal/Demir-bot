@@ -1,27 +1,33 @@
-# Update, uninstall and rollback
+# Updates and recovery
 
-These are separate operations. Reading this guide authorizes none of them; reuse the user's actual selected target/effect and existing authority. Preserve the canonical source, stable plugin identity and unrelated local work. Follow [installation](installation.md) for source registration/discovery and [release management](release-management.md) for version/candidate compatibility.
+## Identify the installation
 
-## Update the existing local registration
+Run `codex plugin list --json`. Record the current version, marketplace and source path. Check for local edits and retain a copy of the last working revision. Keep private profiles and queues outside the source checkout.
 
-Inspect the active source pointer and current source/installed evidence. Preserve the actual pre-edit content using authorized version history or a scoped private rollback copy outside the index; HEAD is insufficient for uncommitted work. Edit canonical source, retain intentional adaptations/notices, reconcile affected metadata/docs, then refresh only when that installation operation is authorized. Use the supported add/reinstall operation documented in installation.md for this configured selector, with a source cachebuster only if the host requires it. Never patch generated caches or add a duplicate plugin to force freshness.
+## Refresh a local install
 
-Inspect the returned identity/version/path and requested source/cache comparison separately from fresh-session discovery and runtime behavior. Keep QMD refresh explicit and scoped to its existing collection/exclusions; editing source or reinstalling alone does not establish index freshness. Cloud content, native profiles, PDF and published site have their own states. No automatic synchronization is introduced.
-
-## Uninstall exactly the selected registration
-
-Distinguish stable identity and marketplace from display name. In the existing configured local environment, the supported command described by local help is:
+For a clean clone following the public main branch, update the source using a fast-forward only. Review any local changes before proceeding. The example below uses the marketplace from [regular installation](installation.md#install-in-your-regular-codex-environment).
 
 ```sh
-codex plugin remove demir-bot-pilot@personal --json
+git status --short --branch
+git pull --ff-only
+codex plugin add demir-bot-pilot@demir-bot-local --json
+codex plugin list --json
 ```
 
-This is an example for a later authorized removal, not an action in this batch. The CLI describes uninstalling the selected plugin and removing its local cache. Inspect the real result/catalogue before claiming removal. Do not delete development source, private profiles, QMD data, owned cloud definitions, other registrations or a whole marketplace as incidental cleanup. Marketplace removal is a distinct command/effect and may affect other plugins; it is not a synonym for uninstalling one plugin.
+Substitute the marketplace shown in your own listing if it differs. A temporary trial uses a separate Codex home. Check the [installed files](installation.md#verify-the-installation) and start a fresh session. Editing the cache directly can leave the next update out of sync.
 
-## Recover or roll back narrowly
+## Roll back
 
-Identify the precise prior source/artifact and actual requested recovery. Compare the current affected files with the saved version before restoring, preserving subsequent work; reconcile conflicts rather than replacing the entire checkout. Reversing source does not roll back installed bytes, private records, index entries, cloud content or external publications. Reinstall a prior candidate only through a supported authorized flow after compatibility review; never copy old cache directories over a live installation by guesswork.
+Use the last known working source revision in a separate checkout if the current one contains changes you want to keep. Check the marketplace source pointer before reinstalling. Confirm the restored version and compare the files. A separate local index, cloud plugin and website each retain their own state.
 
-For partial/uncertain installation results, retain the original error/returned path and inspect the selected registration/copy before repeating a mutation. Permission denial is not permission to disable protections or change account scopes. If a required prior artifact is unavailable, report that limitation and propose a supported reconstruction as a new change, not a verified restoration. No global cache purge, profile reset, history rewrite or automatic retry loop.
+## Uninstall
 
-Acceptance example: an authorized rollback restores one implicated instruction while retaining newer email-tone work, then reports installed/indexed state separately. No-action case: a stale answer does not immediately uninstall both same-named registrations. Current evidence: remove and marketplace-remove help inspected 16 October 2026, with the same nonfatal PATH-alias permission warning; neither removal operation nor rollback was performed. All real lifecycle scenarios remain unrun.
+If you want to remove the local registration used in the example, verify the selector first and run the following in that Codex environment.
+
+```sh
+codex plugin remove demir-bot-pilot@demir-bot-local --json
+codex plugin list --json
+```
+
+The pet, personal preferences and optional Buffer queue have separate storage. Preserve them unless you explicitly intend to remove those records. See [troubleshooting](troubleshooting.md) for duplicate registrations.
