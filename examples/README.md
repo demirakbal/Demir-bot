@@ -1,8 +1,11 @@
-# Synthetic examples
+# Examples
 
-These examples are written demonstrations, **not recorded runs**. They contain invented neutral data and no real biography, coursework, recipients, credentials or provider output. No dependency installation, test, build, screenshot, model evaluation or account action has occurred.
+| Example | What to look for |
+| --- | --- |
+| [Preserve a valid zero](zero-default/walkthrough.md) | Distinguish a missing value from a valid numeric input. |
+| [Email brief](professor-email/brief.md) and [sample draft](professor-email/representative-output.md) | Turn a short request into a focused email without adding facts. |
+| [Buffer publisher](buffer_publisher.py) and [offline tests](test_buffer_publisher.py) | Use a SQLite reservation to protect an approved LinkedIn post against duplicate submission. |
 
-- `zero-default/` supplies a small starting Python function, scoped request and representative before/after explanation. The starting bug is intentional example input, not production plugin code.
-- `professor-email/` supplies a synthetic writing brief and representative draft, without a real recipient or delivery action.
+The first two examples use fictional inputs. The Python client is runnable and separate from the plugin. Follow the [setup guide](../docs/buffer.md) to try it offline before connecting your own account. Only the explicit dispatch command can submit a post.
 
-Read the sample inputs and walkthrough; do not execute them automatically. To use a real project, supply its actual source/contract and separate run/test authority. Examples establish neither fresh-task routing nor runtime success. See docs/cookbook.md for other workflow inputs and stop boundaries.
+See the [cookbook](../docs/cookbook.md) for more requests and [tone setup](../docs/tone-setup.md) for reusable writing preferences.
