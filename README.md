@@ -2,7 +2,7 @@
 
 A modular Codex plugin for software engineering, research, coursework and writing. It brings project rules and personal preferences into each task, from reviewing code to explaining the results.
 
-[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap/demir-bot-master-roadmap.md)
+[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
 
 ## Why I built it
 
@@ -48,11 +48,25 @@ A single project can involve research, code and communication. For example, afte
 
 Demir Bot selects from [tools available in the current session](plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md). External tools such as Firecrawl, GitHub, Superpowers and Figma are optional and installed separately.
 
-### LinkedIn publishing through Buffer
+### Visual YouTube learning
 
-I built a separate Python command-line tool for my local setup that uses Buffer’s GraphQL API to queue, schedule or publish text posts on LinkedIn. A SQLite queue ties approval to the exact draft and delivery settings. Editing the draft invalidates its approval. If the API response is lost, the tool holds the job for manual review instead of retrying automatically, reducing the risk of duplicate posts.
+A transcript can miss the most important step in a tutorial. Demir Bot can compare frames from an uploaded clip with the narration, follow a code edit or explain a diagram. An optional Gemini client handles selected intervals of public YouTube videos.
 
-The public plugin includes the [drafting and approval workflow](plugins/demir-bot-pilot/skills/demir-linkedin/references/actions.md). The publisher and account credentials stay outside this repository.
+**Try it in four seconds.** Attach [this silent sample clip](examples/visual-check.mp4) on a host with video support and ask, “Which setting changed, when did it change and what confirmation appeared?”
+
+In a direct frame review, one sample per second showed the retry delay dropping from 750 to 375 ms. A closer look caught “Updated 362” at 1.4 seconds. It disappeared just 0.4 seconds later.
+
+[Visual walkthrough and Gemini setup](docs/youtube-learning.md) · [Python client](plugins/demir-bot-pilot/skills/youtube-learning/gemini_video.py) · [Offline checks](examples/test_gemini_video.py)
+
+### Personalised writing
+
+Use the [email and LinkedIn surveys](docs/tone-setup.md) to choose the audience, level of detail and voice for each channel. Compare two sample drafts, then save the preferences you approve separately for each channel in your private profile.
+
+### LinkedIn integration
+
+Demir Bot turns research and project updates into [LinkedIn drafts](plugins/demir-bot-pilot/skills/demir-linkedin/SKILL.md) in my writing style. My personal setup extends this workflow through a custom Python integration with Buffer’s GraphQL API, enabling approval-based publishing, scheduling and duplicate-post prevention using SQLite.
+
+[Explore the portable Python client](examples/buffer_publisher.py) · [Set up Buffer or try it offline](docs/buffer.md) · [View the tests](examples/test_buffer_publisher.py)
 
 ## Get started
 
@@ -60,7 +74,7 @@ The public Codex plugin includes all 27 skills and the robot icon. The animated 
 
 1. [Clone the repository](docs/download-and-first-use.md) and open its directory in a terminal.
 2. Follow the [Codex CLI installation steps](docs/installation.md#install-in-your-regular-codex-environment) to register the local marketplace and install Demir Bot. For a temporary trial, use the [isolated setup](docs/installation.md#try-an-isolated-installation).
-3. Start a new Codex session and try the barcode scanner request above. Version 0.1.2 includes the artwork for clients that display plugin icons.
+3. Start a new Codex session and try the barcode scanner request above. Version 0.1.3 includes the artwork for clients that display plugin icons.
 
 ## Install the optional pet
 

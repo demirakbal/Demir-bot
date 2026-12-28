@@ -4,6 +4,10 @@ This inventory links the actual reference files and retained notices. Private pr
 
 ## Project documentation
 
+- [Email and LinkedIn tone surveys](docs/tone-setup.md)
+- [Buffer setup](docs/buffer.md), [Python client](examples/buffer_publisher.py) and [offline tests](examples/test_buffer_publisher.py)
+- [Visual learning](docs/youtube-learning.md), [silent clip](examples/visual-check.mp4) and [offline Gemini checks](examples/test_gemini_video.py)
+
 - [Installation](docs/installation.md)
 - [Everyday usage](docs/usage.md)
 - [Update and recovery](docs/update-and-recovery.md)
@@ -16,11 +20,11 @@ This inventory links the actual reference files and retained notices. Private pr
 - [Collaboration](docs/collaboration.md)
 - [Community](docs/community.md)
 - [Conduct](CODE_OF_CONDUCT.md)
-- [Inactive CI preparation](docs/ci/README.md)
-- [Local docs hub source](docs/index.html)
+- [Optional CI example](docs/ci/README.md)
+- [Local documentation browser](docs/index.html)
 - [Workflow diagram](docs/how-it-works.md)
 - [Release acceptance/recovery](docs/release-acceptance.md)
-- [Pre-freeze source review](docs/source-review.md)
+- [October source review](docs/source-review.md)
 - [Download and first use](docs/download-and-first-use.md)
 - [Existing website alignment](docs/website-plan.md)
 - [Video scripts/storyboard](docs/video-plan.md)
@@ -34,7 +38,8 @@ This inventory links the actual reference files and retained notices. Private pr
 - [Source and dependency records](docs/supply-chain.md)
 - [Licensing and redistribution decision](docs/licensing.md)
 
-- [Current specification and roadmap](docs/roadmap/demir-bot-master-roadmap.md)
+- [Product roadmap](docs/roadmap.md)
+- [Detailed engineering plan, October 2026](docs/roadmap/demir-bot-master-roadmap.md)
 - [September roadmap PDF snapshot](docs/roadmap/demir-bot-master-roadmap.pdf) — predates the October Markdown revision.
 - Project-scoped native profiles, outside the installed plugin package: [Coding](.codex/agents/demir_coding.toml), [Research](.codex/agents/demir_research.toml), [University](.codex/agents/demir_university.toml), [Career](.codex/agents/demir_career.toml). These are saved definitions; no native discovery or worker run is claimed.
 
@@ -334,6 +339,8 @@ This inventory links the actual reference files and retained notices. Private pr
 - [references/widgetkit-live-activities.md](plugins/demir-bot-pilot/skills/swiftui-performance-and-concurrency/references/widgetkit-live-activities.md)
 
 ## youtube-learning
+
+- [Optional Gemini client](plugins/demir-bot-pilot/skills/youtube-learning/gemini_video.py)
 
 - [SKILL.md](plugins/demir-bot-pilot/skills/youtube-learning/SKILL.md)
 - [agents/openai.yaml](plugins/demir-bot-pilot/skills/youtube-learning/agents/openai.yaml)

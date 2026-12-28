@@ -1,18 +1,32 @@
 # Changelog
 
-## Unreleased — legacy source work begun 16 October 2026
+Versions refer to the public Codex plugin manifests. The [roadmap](docs/roadmap.md) covers upcoming work.
 
-- Extended existing owners with data/inference, research, mobile/framework, marketing/media and Apple-platform procedures; retained one coordinator and 25 specialists.
-- Added optional local dashboard, notification-deduplication, upstream-fingerprint and installation-doctor source. New helper behavior is unverified; no helper was run in this batch.
-- Wrote synthetic local-tool checks and advanced check/review/gate guidance. Checks remain NOT RUN; no tests or builds are authorized for this batch.
-- Clarified exact-action receipts, runtime diagnosis, confidentiality, support/dependency/licensing and private-profile onboarding. Added contributor/security/community/collaboration and setup/recovery guides, synthetic demos, an unpreviewed local docs hub, inactive CI example and pre-freeze source fixes.
-- Prepared existing-site alignment, video scripts/storyboards and GitHub/YouTube/Instagram draft plans for the selected free developer project. Security contact was explicitly supplied by the maintainer; no email was sent. English-only scope requires no translation.
-- Recorded preliminary platform/legal evidence, the confirmed Netherlands/global scope and remaining candidate rights/data/provider-access dependencies. No media production or public release asset occurred in the preparation phase; subsequent site publication is recorded below.
-- Added 062 bounded coordination, 063 approval-only learning/proposals with configured empty private persistence, 064 maintenance guidance and 065 opt-in verification recommendations. No proposal records, workers or background work were activated.
-- Subsequent authorized operations refreshed QMD (162 files; no pending embeddings) and the local plugin (220 matching files at 0.1.1), and published the existing website alignment as version 29. Four native roles were exposed; no dispatch or runtime acceptance is claimed. Cloud sync, university RAG, training and autonomous maintenance stay deferred.
+## 0.1.3 · 28 December 2026
 
-See the [canonical roadmap](docs/roadmap/demir-bot-master-roadmap.md) for exact item states, files, timings and blockers; this entry is an evolving source summary, not a release announcement. Manifest version remains 0.1.1 until an authorized version decision. See [release management](docs/release-management.md) for compatibility, migration and rollback policy.
+- Added direct frame inspection guidance for uploaded clips and an optional [Gemini client for public YouTube segments](docs/youtube-learning.md). The client previews each request offline by default.
+- Verified the timing of a silent settings change in a [four-second sample](examples/visual-check.mp4). Added seven [offline Gemini client checks](examples/test_gemini_video.py).
 
-## Earlier private snapshot — 16 October 2026
+## Examples and guides · 28 December 2026
 
-P01–P12 source work and the subsequent separately authorized 180-file local installation/QMD refresh are historical evidence superseded by the current baseline. Their observed installation/indexing evidence applies to that earlier snapshot, not the Unreleased legacy additions. The September PDF and historical test results are unchanged and do not establish current acceptance.
+- Added separate email and LinkedIn tone surveys, a guide to visual learning and a [public roadmap](docs/roadmap.md).
+- Added a standalone [Buffer publishing example](docs/buffer.md) with an interactive approval step and seven offline tests. The example runs separately from the plugin.
+
+## 0.1.2 · 28 December 2026
+
+- Added the original robot artwork as the plugin logo and composer icon in both manifests.
+- Published an optional [animated companion](README.md#install-the-optional-pet) with nine animation states and sixteen gaze directions.
+- Added regular and isolated installation instructions, a barcode scanner example and a guide to optional integrations.
+- Verified that a clean local installation contained all 224 files, including the artwork.
+
+[View the source snapshot](https://github.com/demirakbal/Demir-bot/tree/8c7a54316c6b0c621289ec85f4d1835640f85941) · [Installation results](docs/installation.md#results-from-28-december-2026)
+
+## 0.1.1 · October 2026
+
+- Added Project Requirements Discovery, bringing the plugin to one coordinator and 26 specialists. The skill turns interviews into requirements and acceptance criteria.
+- Expanded guidance for engineering, research, coursework and writing. Added four optional project profiles for Codex.
+- Added local tools for comparing installations, summarising available skills, recording file fingerprints and tracking notification attempts.
+- Documented how to review a proposed preference change, approve a revision and restore an earlier version.
+- Added local checks, worked examples and contributor guides.
+
+[View the October source](https://github.com/demirakbal/Demir-bot/tree/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c) · [Earlier development notes](https://github.com/demirakbal/Demir-bot/blob/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c/CHANGELOG.md)

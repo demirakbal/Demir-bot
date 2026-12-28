@@ -1,9 +1,11 @@
-# Project conduct — prepared for the private pilot
+# Code of conduct
 
-Use respectful, concrete discussion in project issues, pull requests and any project-run channel. Critique ideas and behavior without personal attacks, harassment, threats, discrimination or unwanted repeated contact. Respect other people's time, privacy, authorship and source licences. Do not publish private messages, credentials or identifying information without applicable permission.
+This project welcomes questions, bug reports and contributions from people with different levels of experience. Discuss the proposed change, explain your reasoning and give examples others can reproduce.
 
-The project owner is the maintainer and handles project participation decisions. A private conduct-reporting/moderation route has not yet been selected; that public moderation detail remains pending. The separately selected security-reporting destination is maintained in SECURITY.md. If you already have a verified private route to the maintainer, ask there for the appropriate channel before sharing sensitive details. Do not guess a contact or put sensitive allegations/security material in a public issue. Security reports follow SECURITY.md.
+Harassment, threats, discrimination, personal attacks and repeated unwanted contact are unacceptable. Respect privacy and authorship. Obtain permission before sharing someone else’s work, private messages or identifying details.
 
-For an actual report, the maintainer should consider the relevant evidence and affected people, limit access to necessary details, distinguish observed facts from allegations and choose a proportionate project response. A clarification, warning or participation restriction may fit the circumstances; this prepared policy does not create automatic sanctions, a guaranteed investigation timeline or a promise of confidentiality the project cannot enforce. External legal/account actions require their actual authority.
+## Reporting concerns
 
-This source policy is prepared for the solo-maintained project; no public channel, reporting inbox, automated moderator or account permission was created by saving it. Review the real reporting route and platform rules before a public launch.
+For a sensitive conduct concern, use a verified private route to the maintainer or the platform’s reporting tools. Keep personal allegations out of public threads. Security and privacy vulnerabilities have a [separate reporting process](SECURITY.md).
+
+The maintainer considers the available evidence and the impact on participants. Responses may include asking for clarification, requesting a change, issuing a warning or restricting participation. The project has no dedicated moderation team or guaranteed response time.

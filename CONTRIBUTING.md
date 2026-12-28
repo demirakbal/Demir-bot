@@ -1,25 +1,26 @@
-# Contributing and maintaining
+# Contributing to Demir Bot
 
-This is a private development pilot. Read AGENTS.md and the existing owner before editing. Work in canonical `plugins/demir-bot-pilot/` source, preserve unrelated changes and keep `demir-bot-pilot` identity stable. See docs/licensing.md before proposing public redistribution; contributing source does not settle rights or grant publication authority.
+Start with a request the plugin should handle better. A good issue includes a short example, what you expected and what actually happened. Use invented data when the original request involves a private project.
 
-## Change the existing owner first
+## Decide where the change belongs
 
-Identify the actual trigger/outcome and gap. Prefer a focused extension to the existing specialist/reference over another coordinator, copied rule or duplicate provider. The coordinator owns routing/shared execution scope, specialist references own domain procedures, private profile owns facts/machine settings, and roadmap/README/RESOURCES own scope/entry/inventory. Link shared policy rather than appending conflicting copies. Use current source and preserve approved behavior; hypothetical new capability is not an observed failure.
+| Symptom | Start here |
+| --- | --- |
+| The wrong skill handles the task | [Coordinator routing](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) |
+| The right skill misses a constraint | Its `SKILL.md` and the relevant reference in the [resource index](RESOURCES.md) |
+| An installation differs from its source | [Installation guide](docs/installation.md) and [troubleshooting](docs/troubleshooting.md) |
+| A workflow needs another tool | [Optional tool selection](plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md) |
 
-For a genuinely distinct new skill, establish its unique positive/negative triggers, input/output/permission contract and why existing composition is insufficient. Inspect actual host-authoring requirements, then reconcile SKILL.md, relative references, client metadata, namespaced route, licence/provenance, expected skill inventory and affected counts deliberately. Do not auto-regenerate an expected inventory to accept accidental directories. A skill name or metadata record does not prove discovery or behavior. Current batch adds references/tools, retaining 26 skills.
+## Prepare a change
 
-## Source, dependencies and examples
+1. Read [AGENTS.md](AGENTS.md) and work in the source checkout. Installed copies can be replaced during an update.
+2. Keep the change focused. Extend an existing skill when the user’s goal is the same. For a new skill, describe when it should be selected and give a counterexample where another skill fits better.
+3. Keep the two plugin manifests consistent. If the skill list changes, update the [inventory](plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/inventory.json), routing, examples and counts.
+4. Preserve attribution and record upstream sources. See [licensing](docs/licensing.md) before including third-party material.
+5. Review the diff for private files, credentials, personal writing samples and generated caches.
 
-Preserve scoped pre-edit content in approved history/private rollback storage, including uncommitted work. Keep private profiles, credentials, correspondence, course documents, model/provider data, runtime queues, indexes and backups out of source and fixtures. New examples must be synthetic and distinguish expected output from recorded execution. Retain complete upstream notices and source/version/fingerprint/adaptation history at the existing owner. Do not run downloaded source, install dependencies, change global configuration or import another host's hooks incidentally.
+## Open a pull request
 
-Inspect changed source and meaningful neighboring contracts, paths and links directly. Testing is opt-in: writing, running, fixing and rerunning are separate scopes. Never start tests/builds/linters, model evaluations, docs generators or preview/device workflows as automatic completion steps. Existing mandatory release gates remain unmet when execution is unapproved; do not disable them. The inactive CI example is not an invitation to enable Actions. No automatic reviewer or worker delegation.
+Explain the behaviour change with one before-and-after example. Include the environment and results for any checks you ran, and call out changes to setup or compatibility. The [check guide](plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) covers the optional local suite. When working through Demir Bot, specify which checks you want it to run.
 
-## Reconcile and deliver
-
-Update only affected README/setup/contracts, RESOURCES links, roadmap state and Unreleased notes. Preserve historical source/install/test records with their exact snapshot/date. Report concrete changes, item elapsed time when requested, missing requirements and unverified behavior. Source presence, installation equality, index freshness, native discovery, authenticated operations and release acceptance are independent evidence categories. Do not claim cost/reliability gains without comparable observations.
-
-For requested Git publication, use the existing Git specialist, explicit owned hunks and whole outgoing range/privacy review; ordinary edits do not authorize staging, commits, pushes, PRs or releases. External messages/account changes require their actual authority. Do not add maintainers, owners, branch protection or funding links without the responsible user's decision.
-
-For a requested local refresh, follow installation.md and update-and-recovery.md: confirm the existing marketplace source, update source metadata only as needed, reinstall through the supported host and report the actual returned/comparison/discovery evidence. Never edit generated cache files or reinstall a standalone duplicate. QMD refresh requires the exact current collection authority in the coordinator's skill-sync.md; respect exclusions and do not widen the index. Cloud sync stays deferred, with no export/watcher/background retry. No private-profile modification is implied by plugin maintenance.
-
-Acceptance example: add one focused reference at an existing owner, link it, record source-only status and leave installation/indexing pending where unauthorized. No-action case: an unrelated small fix does not create a skill, ADR, test suite, public release or maintenance service. The current guide was saved without a contributor workflow run or remote change.
+Use the [security reporting process](SECURITY.md) for sensitive issues and follow the [code of conduct](CODE_OF_CONDUCT.md).
