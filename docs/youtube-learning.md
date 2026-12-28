@@ -2,6 +2,19 @@
 
 Use the [YouTube learning skill](../plugins/demir-bot-pilot/skills/youtube-learning/SKILL.md) to connect an explanation to the moment it appears on screen. Share a video link or a clip you can provide, the relevant interval and what you want to understand.
 
+## A four-second demo
+
+Download [the silent MP4](../examples/visual-check.mp4) and attach it in a session with video support. Ask which setting changed, when it changed and which confirmation appeared. This synthetic clip gives you a known result to compare against.
+
+| Inspection | What we observed |
+| --- | --- |
+| One frame per second across the clip | The retry delay was 750 ms at 1 second and 375 ms at 2 seconds. The retry count stayed at 3. |
+| Ten frames per second from 1.1 to 2.1 seconds | The delay changed at 1.4 seconds. “Updated 362” was visible through 1.7 seconds and absent at 1.8 seconds. |
+
+Both observations matched the generated clip. The finer sampling revealed the confirmation that the overview missed. This exercise used direct frame inspection. It required no YouTube account or external video analysis key.
+
+Run `python3 -B examples/test_gemini_video.py` from the repository root to check URL handling, timing, preview mode, credentials, response parsing and errors. All seven offline checks passed on 28 December 2026. They use simulated responses. Live Gemini processing of a YouTube link remains unverified.
+
 ## Try a visual walkthrough
 
 > Between 02:10 and 03:20, the instructor fixes a failed request. Compare the screen before and after the edit. Quote only the relevant identifier, explain the change and tell me which detail comes from the narration. Flag anything too small to read.
