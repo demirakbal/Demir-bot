@@ -10,32 +10,29 @@ I kept repeating the same instructions when switching between university assignm
 
 ## How it works
 
-The public plugin contains **one coordinator and 26 specialist skills**. Each skill is a set of instructions with supporting references. Codex supplies the model and tools.
-
-For example, consider a request to add a barcode scanner to a nutrition app.
-
-| Step | What the workflow does |
-| --- | --- |
-| [Discover requirements](plugins/demir-bot-pilot/skills/project-requirements-discovery/SKILL.md) | Ask what happens when the barcode is unknown or the product data is incomplete. |
-| [Define acceptance criteria](plugins/demir-bot-pilot/skills/requirements-and-traceability/SKILL.md) | If the user chooses manual entry, specify which scanned values the form should preserve. |
-| [Plan the iOS implementation](plugins/demir-bot-pilot/skills/swiftui-performance-and-concurrency/SKILL.md) | Identify where camera state, product lookup and editable fields belong. |
-| [Verify on request](plugins/demir-bot-pilot/skills/qa-and-test-evidence/SKILL.md) | Check the unknown-product path and report which outcomes were actually observed. |
-
-This example illustrates how the [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects relevant guidance. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows how other requests map to skills.
+The [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects from **26 specialist skills** based on the request. Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
 
 Project instructions stay in the repository. Personal preferences can live in a [separate local profile](plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md). External services require their own connections and permissions.
 
-## Demo — catching an incomplete installation
+## Example workflow — adding a barcode scanner
 
-Codex can report that a plugin is enabled even if a file later goes missing. The bundled [installation checker](plugins/demir-bot-pilot/skills/demir-bot/tools/installation_doctor.py) compares a selected installation with its source. Here is what happened during a local run on 28 December 2026.
+Try this request in a SwiftUI nutrition app project.
 
-| Step | Observed result |
+> Use Demir Bot to plan a barcode scanner for logging food. Users should be able to add an unknown product manually and correct incomplete results. Write acceptance criteria before changing any code.
+
+The first decision is what counts as an unknown product. A successful lookup with no match and a failed network request can both leave the screen empty. They need different actions.
+
+### Sample acceptance criteria
+
+| Scenario | Expected behaviour |
 | --- | --- |
-| Install version 0.1.1 in a clean Codex home | Codex reported the plugin enabled. All 223 files matched. |
-| Move one file out of a disposable copy | The checker reported only `skills/project-requirements-discovery/SKILL.md` as missing. |
-| Restore the file and run the comparison again | The report matched the original byte for byte. |
+| The barcode has no match | Offer manual entry with the scanned barcode already filled in. |
+| The product has a name but no nutrition data | Keep the name and barcode, and let the user fill in the missing values. |
+| The lookup times out | Offer a retry without requiring another scan. Avoid marking the product as unknown. |
 
-[Reproduce the check and see the test results](docs/installation.md#verify-the-installation). The offline suite passed 80 of 82 checks. The two failures concern the expected skill list and the diagnostic for a circular file link. Automatic skill selection in a fresh model session remains unverified.
+### How the skills work together
+
+[Requirements discovery](plugins/demir-bot-pilot/skills/project-requirements-discovery/SKILL.md) surfaces edge cases like the timeout. [Requirements and traceability](plugins/demir-bot-pilot/skills/requirements-and-traceability/SKILL.md) turns each decision into a checkable outcome. If you request implementation, the [SwiftUI skill](plugins/demir-bot-pilot/skills/swiftui-performance-and-concurrency/SKILL.md) guides how the app handles camera state and asynchronous lookups. For a test review, the [QA skill](plugins/demir-bot-pilot/skills/qa-and-test-evidence/SKILL.md) maps the results back to the same criteria.
 
 ## Get started
 
