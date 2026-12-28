@@ -1,6 +1,6 @@
 {
   "name": "demir-bot-pilot",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Private skills-only pilot of the Demir Bot coordinator and 26 specialist skills.",
   "author": {
     "name": "Local developer"
