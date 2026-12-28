@@ -1,0 +1,3 @@
+interface:
+  display_name: "Haskell and functional programming"
+  short_description: "Trace folds, explain types and debug Haskell code"

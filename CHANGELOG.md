@@ -2,6 +2,11 @@
 
 Versions refer to the public Codex plugin manifests. The [roadmap](docs/roadmap.md) covers upcoming work.
 
+## 0.1.5 · 28 December 2026
+
+- Added [Haskell and functional programming](plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) for type errors, evaluation traces and exercises with constraints. The plugin now includes one coordinator and 27 specialists.
+- Updated the skill inventory and review cases for Haskell and project requirements discovery.
+
 ## 0.1.4 · 28 December 2026
 
 - Added a white outline to the robot so the plugin logo and composer icon stay visible on dark backgrounds.

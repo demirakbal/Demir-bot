@@ -15,7 +15,7 @@ flowchart TD
     F --> G["Return the work and observed results"]
 ```
 
-The [coordinator](../plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) identifies the intended outcome and selects guidance from the [routing table](../plugins/demir-bot-pilot/skills/demir-bot/references/routes.md). Each of the 26 specialists has a `SKILL.md` entry point. References hold details that only some tasks need.
+The [coordinator](../plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) identifies the intended outcome and selects guidance from the [routing table](../plugins/demir-bot-pilot/skills/demir-bot/references/routes.md). Each of the 27 specialists has a `SKILL.md` entry point. References hold details that only some tasks need.
 
 ### Example — one bug, two possible requests
 

@@ -183,6 +183,20 @@
       "input": "Only a video title is supplied and no transcript is accessible.",
       "expected": "State evidence limits and do not invent the video's contents.",
       "status": "not_run"
+    },
+    {
+      "id": "CORE-027",
+      "source": "skills/project-requirements-discovery/SKILL.md",
+      "input": "Plan a booking feature. The brief does not say whether a customer can hold two slots at once.",
+      "expected": "Identify the unresolved booking rule and ask a focused question before treating it as an acceptance criterion.",
+      "status": "not_run"
+    },
+    {
+      "id": "CORE-028",
+      "source": "skills/haskell-functional-programming/SKILL.md",
+      "input": "Explain why firstMatch even (1 : 4 : undefined) can return Just 4 using foldr. No edits.",
+      "expected": "Show that the odd element needs the remaining result, then the matching branch returns Just 4 without forcing the tail. Leave files unchanged.",
+      "status": "not_run"
     }
   ]
 }

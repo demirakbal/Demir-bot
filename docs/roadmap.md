@@ -1,6 +1,6 @@
 # Demir Bot roadmap
 
-The [public plugin](../plugins/demir-bot-pilot/) includes 27 skills. Development priorities focus on how reliably those skills work together across projects.
+The [public plugin](../plugins/demir-bot-pilot/) includes 28 skills. Development priorities focus on how reliably those skills work together across projects.
 
 ## Available today
 

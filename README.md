@@ -2,7 +2,7 @@
 
 A modular Codex plugin for software engineering, research, coursework and writing. It brings project rules and personal preferences into each task, from reviewing code to explaining the results.
 
-[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
+[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 28 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
 
 ## Why I built it
 
@@ -10,7 +10,7 @@ I kept repeating the same instructions when switching between university assignm
 
 ## How it works
 
-The [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects from **26 specialist skills** based on the request. Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
+The [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects from **27 specialist skills** based on the request. Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
 
 Project instructions stay in the repository. Personal preferences can live in a [separate local profile](plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md). External services require their own connections and permissions.
 
@@ -41,6 +41,7 @@ A single project can involve research, code and communication. For example, afte
 | Workflow | Example request |
 | --- | --- |
 | [LinkedIn](plugins/demir-bot-pilot/skills/demir-linkedin/SKILL.md) and [email tone](plugins/demir-bot-pilot/skills/email-tone/SKILL.md) | “Explain the engineering trade-off in my [LinkedIn style](plugins/demir-bot-pilot/skills/linkedin-tone/SKILL.md). Keep the team email focused on what changed and what needs review.” |
+| [Haskell](plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) | “Find the first even number with `foldr`. Show why the function can stop at 4 in `[1, 4, 6]` without reading 6.” |
 | [YouTube learning](plugins/demir-bot-pilot/skills/youtube-learning/SKILL.md) | “Find where the tutorial handles failed requests. Use timestamps and any visible code to explain how the approach would apply to my app.” |
 | Firecrawl and [research](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/SKILL.md) | “Compare two barcode APIs using their documentation. Cite the rate limits and explain how each handles missing products.” |
 | GitHub and Superpowers | “Trace this regression to a recent change, work through the likely causes and propose a test that would catch it.” |
@@ -70,11 +71,11 @@ Demir Bot turns research and project updates into [LinkedIn drafts](plugins/demi
 
 ## Get started
 
-The public Codex plugin includes all 27 skills and the robot icon. The animated desktop pet is optional. You can install either one independently.
+The public Codex plugin includes all 28 skills and the robot icon. The animated desktop pet is optional. You can install either one independently.
 
 1. [Clone the repository](docs/download-and-first-use.md) and open its directory in a terminal.
 2. Follow the [Codex CLI installation steps](docs/installation.md#install-in-your-regular-codex-environment) to register the local marketplace and install Demir Bot. For a temporary trial, use the [isolated setup](docs/installation.md#try-an-isolated-installation).
-3. Start a new Codex session and try the barcode scanner request above. Version 0.1.4 includes a white outline around the robot so it stands out in dark mode.
+3. Start a new Codex session and try the barcode scanner request above. For a smaller example, try the [Haskell walkthrough](plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md#worked-example).
 
 ## Install the optional pet
 

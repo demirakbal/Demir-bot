@@ -7,7 +7,7 @@ The [Demir Bot website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) in
 | Page | Purpose | Reference |
 | --- | --- | --- |
 | Experience | Introduce the problem and show one example | [README](../README.md) |
-| The skills | Explain the coordinator and 26 specialists | [Skill catalogue](../plugins/demir-bot-pilot/skills/) |
+| The skills | Explain the coordinator and 27 specialists | [Skill catalogue](../plugins/demir-bot-pilot/skills/) |
 | How it works | Show the path from a request to an outcome | [Architecture](how-it-works.md) |
 | Why Demir Bot | Explain design choices through practical scenarios | [Cookbook](cookbook.md) |
 | The horizon | Summarise the next priorities | [Product roadmap](roadmap.md) |

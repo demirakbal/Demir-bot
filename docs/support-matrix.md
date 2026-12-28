@@ -1,6 +1,6 @@
 # Compatibility and dependencies
 
-The public Codex package is `demir-bot-pilot` version **0.1.4**. It contains one coordinator, 26 specialists and the robot artwork.
+The public Codex package is `demir-bot-pilot` version **0.1.5**. It contains one coordinator, 27 specialists and the robot artwork.
 
 | Feature | What you need | What is included |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ The public Codex package is `demir-bot-pilot` version **0.1.4**. It contains one
 
 ## Tested configuration
 
-On 28 December 2026, Codex CLI 0.180.0-alpha.5.1 on macOS enabled a clean installation of 0.1.4. All 225 installed files matched the public package. See [installation results](installation.md#results-from-28-december-2026) for the earlier offline checks and their environment.
+On 28 December 2026, Codex CLI 0.180.0-alpha.5.1 on macOS enabled a clean installation of 0.1.5. All 227 installed files matched the public package. See [installation results](installation.md#results-from-28-december-2026) for the earlier offline checks and their environment.
 
 Plugin discovery, icon placement and external tools can vary by client. The private ChatGPT installation has its own version and may include additional personal skills. Local installation does not synchronise it.
 

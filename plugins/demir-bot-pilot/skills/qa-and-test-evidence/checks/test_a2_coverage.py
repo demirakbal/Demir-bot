@@ -53,7 +53,7 @@ class CoreCoverage(A2Coverage):
         inventory = json.loads((Path(__file__).parent / 'inventory.json').read_text())
         self.assertEqual(sorted(inventory['skills']),
                          sorted(Path(c['source']).parts[1] for c in self.cases))
-        self.assertEqual([f'CORE-{i:03}' for i in range(1, 27)],
+        self.assertEqual([f'CORE-{i:03}' for i in range(1, len(inventory['skills']) + 1)],
                          [c['id'] for c in self.cases])
 
 
