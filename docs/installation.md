@@ -1,6 +1,6 @@
 # Install Demir Bot locally
 
-Version 0.1.5 includes 28 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual video learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
+Version 2.0.0 includes 30 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual video learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
 
 ## Install in your regular Codex environment
 
@@ -105,18 +105,9 @@ To reproduce the missing-file demo, run this next block in the same shell. It mo
 
 ### Results from 28 December 2026
 
-Version 0.1.5 was enabled in a clean, isolated Codex home. All 227 files matched, including the Gemini helper. The earlier 0.1.3 checks covered the request preview and mocked responses offline. Live Gemini analysis requires separate credentials and was not exercised.
+Codex CLI 0.180.0-alpha.5.1 on macOS discovered and enabled all 30 skills in a fresh installation from a local clone. All installed files matched the package. A separate disposable marketplace exercised the upgrade from 0.1.5, rollback to the previous version and reinstall. Synthetic private profiles remained intact.
 
-Version 0.1.2 installed and was enabled in an isolated Codex home. All 224 installed files matched, including the robot PNG.
-
-The earlier 0.1.1 installation used Codex CLI 0.180.0-alpha.5.1 and [source revision dad08c4](https://github.com/demirakbal/Demir-bot/commit/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c). All 223 installed files matched. The checker identified the single missing file and returned to the original report after restoration. The dashboard listed 27 skills.
-
-The [offline suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) passed 80 of 82 checks on Python 3.14.7 using available dependencies that differed from the pinned environment.
-
-- The expected skill inventory omitted Project Requirements Discovery. The installed package contained the skill.
-- The circular symlink fixture produced symlink and local-link errors. The test expected a link-resolution error.
-
-These results cover local installation and helper behaviour. Automatic routing in a fresh model session, external integrations and the full upgrade and rollback process still need separate testing.
+The [offline package suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) passed 94 checks using Python 3.12 and the listed dependency versions. The 14 Buffer and Gemini example tests used simulated responses. These tests cover package structure, local helpers and examples. Model selection and live provider calls require separate verification.
 
 ## Use an existing marketplace
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI and RAG Evaluation"
+  short_description: "Evaluate retrieval, grounding and AI components"
+  default_prompt: "Use $demir-bot-pilot:ai-rag-evaluation for the supplied task within the requested scope."

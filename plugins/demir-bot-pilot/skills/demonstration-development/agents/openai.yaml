@@ -1,0 +1,4 @@
+interface:
+  display_name: "Demonstration-Based Development"
+  short_description: "Translate a demo into testable product behavior"
+  default_prompt: "Use $demir-bot-pilot:demonstration-development for the supplied task within the requested scope."

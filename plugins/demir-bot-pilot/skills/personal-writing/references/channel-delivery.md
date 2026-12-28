@@ -4,7 +4,7 @@ Use for an explicitly requested channel beyond the existing email/LinkedIn proce
 
 ## Channel ownership
 
-Email uses the private email-tone owner and resolved recipients. LinkedIn uses linkedin-tone, demir-linkedin and its existing actions contract. For X or another selected social channel, use the requested style and format without claiming a previously calibrated voice. A future durable channel calibration requires approved examples and persistence scope at its own private owner; shared facts remain canonical. Do not copy private email examples or channel-specific hooks into all platforms.
+Email uses the private the email guide owner and resolved recipients. LinkedIn uses the LinkedIn guide, demir-linkedin and its existing actions contract. For X or another selected social channel, use the requested style and format without claiming a previously calibrated voice. A future durable channel calibration requires approved examples and persistence scope at its own private owner; shared facts remain canonical. Do not copy private email examples or channel-specific hooks into all platforms.
 
 For each requested adaptation, name the exact final text, media/alt text, links, audience/visibility, account and timing. Preserve attribution, team credit, actual implementation state and important qualifications in each independently usable post. Check current official format/length/media/link constraints only for the selected provider/version; do not hard-code a universal limit, assume feature parity or silently truncate a claim. If the requested output cannot fit honestly, narrow it or identify the missing decision.
 

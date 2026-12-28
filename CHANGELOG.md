@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.0 · Release candidate
+
+- Added seven workflows with local examples for retrieval evaluation, visual debugging, demonstration requirements, repository guides, scientific figures, project walkthroughs and interactive lessons.
+- Consolidated five entry points into the coordinator, assignment planner and personal writing. See the [replacement names](docs/workflows.md#update-older-shortcuts).
+- Updated trigger descriptions, checks, test packets and both manifests. The package now exposes 30 skills.
+- Recorded [20 design references](docs/credits.md) and preserved existing upstream notices.
+
 Versions refer to the public Codex plugin manifests. The [roadmap](docs/roadmap.md) covers upcoming work.
 
 ## 0.1.5 · 28 December 2026

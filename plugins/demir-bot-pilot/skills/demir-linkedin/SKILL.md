@@ -1,6 +1,6 @@
 ---
 name: demir-linkedin
-description: Develop the user's LinkedIn presence through current CS, data science, AI and LLM research, evidence-based posts, profile positioning, relevant networking, comments and analytics. Use for LinkedIn drafts, news-to-post requests, employer visibility or audience growth. Publish or contact people only after approval of the specific final action and with supported access.
+description: "Plan LinkedIn content, profile improvements and outreach or manage explicitly approved posts. Use personal-writing for voice."
 ---
 
 Plugin pilot routing: select bundled siblings as `demir-bot-pilot:<skill-name>` from the active catalogue. Resolve file references relative to this skill directory; paths beginning with a bundled skill name are relative to the parent `skills/` directory. External provider skills remain optional and retain their own names. Do not fall back to a duplicate standalone copy silently.
@@ -12,13 +12,13 @@ Plugin pilot routing: select bundled siblings as `demir-bot-pilot:<skill-name>` 
 
 Resolve target audience, interests and exclusions from the active private facts reference; do not assign another user the original author's career goals. Grow relevant followers and professional relationships while making real skills and judgment visible. Do not promise reach, followers or employment. This is an on-demand workflow, not a background news monitor.
 
-Read `../personal-writing/references/facts-and-voice.md` for shared facts and permissions. It is the single canonical facts reference; LinkedIn post tone is owned by ../linkedin-tone/SKILL.md and email tone is separate. Read `../personal-writing/SKILL.md` only when voice adaptation requires it, without recursively routing here. Missing cross-skill files mean use visible approved context and report the gap, not invent facts. Do not treat historical coordinator notes as approved public biography.
+Read `../personal-writing/references/facts-and-voice.md` for shared facts and permissions. It is the single canonical facts reference; LinkedIn post tone is owned by ../personal-writing/references/linkedin/guide.md and email tone is separate. Read `../personal-writing/SKILL.md` only when voice adaptation requires it, without recursively routing here. Missing cross-skill files mean use visible approved context and report the gap, not invent facts. Do not treat historical coordinator notes as approved public biography.
 
 Use existing context and ask at most 1–3 useful choices only if they materially affect this deliverable. Do not require an onboarding interview before a simple draft. Follow the user's opt-in rules: no automatic scripts, tests, linters, scans, reports, calendars or extra assets. Do the requested lane; combine lanes only when useful to the authorized outcome.
 
 ## Apply the approved voice
 
-Apply the active approved calibration in `../linkedin-tone/SKILL.md` to post drafts. Keep it as the single source of truth. Use concrete examples, accessible technical explanations, connected paragraphs, measured opinions and natural personality appropriate to the post. Vary endings; do not automatically append a question or a “My takeaway” sentence. When calibration exists, do not ask for it again; otherwise use a provisional style without claiming prior approval.
+Apply the active approved calibration in `../personal-writing/references/linkedin/guide.md` to post drafts. Keep it as the single source of truth. Use concrete examples, accessible technical explanations, connected paragraphs, measured opinions and natural personality appropriate to the post. Vary endings; do not automatically append a question or a “My takeaway” sentence. When calibration exists, do not ask for it again; otherwise use a provisional style without claiming prior approval.
 
 ## Select the relevant work
 

@@ -1,0 +1,9 @@
+{
+  "revision": "replace-with-reviewed-full-commit",
+  "command": "render",
+  "examples": ["render --format=svg"],
+  "evidence": {
+    "render": {"file": "cli.py", "line": "parser = ArgumentParser(prog='render')"},
+    "--format": {"file": "cli.py", "line": "parser.add_argument('--format', choices=['svg'])", "allowed": ["--format=svg"]}
+  }
+}

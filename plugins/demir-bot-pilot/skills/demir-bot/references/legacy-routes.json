@@ -1,0 +1,22 @@
+{
+  "automated-assignment-completer": {
+    "skill": "assignment-planning-and-delivery",
+    "guide": "assignment-planning-and-delivery/references/sequential/guide.md"
+  },
+  "email-tone": {
+    "skill": "personal-writing",
+    "guide": "personal-writing/references/email/guide.md"
+  },
+  "linkedin-tone": {
+    "skill": "personal-writing",
+    "guide": "personal-writing/references/linkedin/guide.md"
+  },
+  "clarify-and-execute": {
+    "skill": "demir-bot",
+    "guide": "demir-bot/references/clarification/guide.md"
+  },
+  "context-efficiency": {
+    "skill": "demir-bot",
+    "guide": "demir-bot/references/context/guide.md"
+  }
+}

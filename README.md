@@ -2,7 +2,7 @@
 
 A modular Codex plugin for software engineering, research, coursework and writing. It brings project rules and personal preferences into each task, from reviewing code to explaining the results.
 
-[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 28 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
+[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 30 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
 
 ## Why I built it
 
@@ -10,7 +10,7 @@ I kept repeating the same instructions when switching between university assignm
 
 ## How it works
 
-The [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects from **27 specialist skills** based on the request. Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
+The [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects from **29 specialist skills** based on the request. Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
 
 Project instructions stay in the repository. Personal preferences can live in a [separate local profile](plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md). External services require their own connections and permissions.
 
@@ -34,13 +34,31 @@ The first decision is what counts as an unknown product. A successful lookup wit
 
 [Requirements discovery](plugins/demir-bot-pilot/skills/project-requirements-discovery/SKILL.md) surfaces edge cases like the timeout. [Requirements and traceability](plugins/demir-bot-pilot/skills/requirements-and-traceability/SKILL.md) turns each decision into a checkable outcome. If you request implementation, the [SwiftUI skill](plugins/demir-bot-pilot/skills/swiftui-performance-and-concurrency/SKILL.md) guides how the app handles camera state and asynchronous lookups. For a test review, the [QA skill](plugins/demir-bot-pilot/skills/qa-and-test-evidence/SKILL.md) maps the results back to the same criteria.
 
+## Try a retrieval demo
+
+A search assistant can miss an answer even when it has read the right document. In this [offline walkthrough](docs/workflows.md#reproduce-the-retrieval-example), the right page ranks third and the system only reads two pages. Follow the input through a Python scorer to a clickable report using synthetic data.
+
+## Seven workflows to explore
+
+| Try asking | Guide |
+| --- | --- |
+| Why did the search miss this slide? | [AI and RAG evaluation](plugins/demir-bot-pilot/skills/ai-rag-evaluation/README.md) |
+| When did the pending save first appear as missing? | [Visual debugging](plugins/demir-bot-pilot/skills/visual-debugging/README.md) |
+| Which steps in this recording are workarounds? | [Demonstration-based development](plugins/demir-bot-pilot/skills/demonstration-development/README.md) |
+| Does this CLI actually support the flag in the tutorial? | [Repository to skill](plugins/demir-bot-pilot/skills/repository-to-skill/README.md) |
+| Did the chart use the right denominators? | [Scientific visualization](plugins/demir-bot-pilot/skills/scientific-visualization/README.md) |
+| Can a reviewer replay the result from a sample input? | [Project demonstrations](plugins/demir-bot-pilot/skills/project-demonstrations/README.md) |
+| Quiz me from these pages and cite the answer. | [Interactive learning](plugins/demir-bot-pilot/skills/interactive-learning/README.md) |
+
+[Update older shortcuts](docs/workflows.md#update-older-shortcuts) · [Browse worked examples](examples/README.md)
+
 ## Skills and integrations
 
 A single project can involve research, code and communication. For example, after shipping a feature, you can ask Demir Bot to use the merged pull request to draft a technical LinkedIn post and a shorter email for your team. Both drafts draw on the same changes, but each uses its own tone and level of detail.
 
 | Workflow | Example request |
 | --- | --- |
-| [LinkedIn](plugins/demir-bot-pilot/skills/demir-linkedin/SKILL.md) and [email tone](plugins/demir-bot-pilot/skills/email-tone/SKILL.md) | “Explain the engineering trade-off in my [LinkedIn style](plugins/demir-bot-pilot/skills/linkedin-tone/SKILL.md). Keep the team email focused on what changed and what needs review.” |
+| [LinkedIn](plugins/demir-bot-pilot/skills/demir-linkedin/SKILL.md) and [email tone](plugins/demir-bot-pilot/skills/personal-writing/references/email/guide.md) | “Explain the engineering trade-off in my [LinkedIn style](plugins/demir-bot-pilot/skills/personal-writing/references/linkedin/guide.md). Keep the team email focused on what changed and what needs review.” |
 | [Haskell](plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) | “Find the first even number with `foldr`. Show why the function can stop at 4 in `[1, 4, 6]` without reading 6.” |
 | [YouTube learning](plugins/demir-bot-pilot/skills/youtube-learning/SKILL.md) | “Find where the tutorial handles failed requests. Use timestamps and any visible code to explain how the approach would apply to my app.” |
 | Firecrawl and [research](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/SKILL.md) | “Compare two barcode APIs using their documentation. Cite the rate limits and explain how each handles missing products.” |
@@ -71,7 +89,7 @@ Demir Bot turns research and project updates into [LinkedIn drafts](plugins/demi
 
 ## Get started
 
-The public Codex plugin includes all 28 skills and the robot icon. The animated desktop pet is optional. You can install either one independently.
+The public Codex plugin includes all 30 skills and the robot icon. The animated desktop pet is optional. You can install either one independently.
 
 1. [Clone the repository](docs/download-and-first-use.md) and open its directory in a terminal.
 2. Follow the [Codex CLI installation steps](docs/installation.md#install-in-your-regular-codex-environment) to register the local marketplace and install Demir Bot. For a temporary trial, use the [isolated setup](docs/installation.md#try-an-isolated-installation).
@@ -88,6 +106,10 @@ The companion has nine animation states and sixteen gaze directions. It uses the
 1. Extract the ZIP. Keep `pet.json` and `spritesheet.webp` together inside the `demir-bot` folder.
 2. Copy that folder into `~/.codex/pets/`, or the `pets` directory under your custom `CODEX_HOME`. On macOS, use **Go → Go to Folder** in Finder. Create the pets folder if needed.
 3. Check that the manifest is at `~/.codex/pets/demir-bot/pet.json`. Restart Codex and select **demir-bot** in the pet picker on a client that supports local pets.
+
+## Acknowledgements
+
+Thanks to the maintainers and contributors of the [20 projects that informed these workflows](docs/credits.md). The credits link each idea to its source. [Bundled resources](RESOURCES.md) lists the files and retained upstream notices.
 
 ## Further reading
 

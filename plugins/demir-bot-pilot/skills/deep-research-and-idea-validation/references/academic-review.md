@@ -1,6 +1,6 @@
 # Academic literature and paper review
 
-Extend the [research workflow](../SKILL.md#research-with-evidence) for the requested assignment or research decision. Reuse its source, privacy and execution boundaries. This is an on-demand method, not a separate research engine, university RAG service or claim of systematic-review certification.
+Extend the [research workflow](../workflow.md#research-with-evidence) for the requested assignment or research decision. Reuse its source, privacy and execution boundaries. This is an on-demand method, not a separate research engine, university RAG service or claim of systematic-review certification.
 
 ## Match the protocol to the task
 

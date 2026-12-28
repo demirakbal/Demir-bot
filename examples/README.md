@@ -10,3 +10,7 @@
 The first two examples use fictional inputs. The Python client is runnable and separate from the plugin. Follow the [setup guide](../docs/buffer.md) to try it offline before connecting your own account. Only the explicit dispatch command can submit a post.
 
 See the [cookbook](../docs/cookbook.md) for more requests and [tone setup](../docs/tone-setup.md) for reusable writing preferences.
+
+## Try the seven new workflows
+
+[Run the retrieval demo](../docs/workflows.md#reproduce-the-retrieval-example) with Python 3.11 or later. Open the generated page and follow the links from input to report. The [workflow guides](../docs/workflows.md) include six other examples and the local tools used to check them.

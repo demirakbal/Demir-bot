@@ -1,6 +1,8 @@
 # Demir Bot roadmap
 
-The [public plugin](../plugins/demir-bot-pilot/) includes 28 skills. Development priorities focus on how reliably those skills work together across projects.
+The [public plugin](../plugins/demir-bot-pilot/) includes 30 skills. Development priorities focus on how reliably those skills work together across projects.
+
+[Explore seven workflows and update old shortcuts](workflows.md) · [See the design credits](credits.md)
 
 ## Available today
 
@@ -16,7 +18,7 @@ The [public plugin](../plugins/demir-bot-pilot/) includes 28 skills. Development
 
 1. **Skill selection.** Compare expected and observed choices on the same coding, writing and research tasks. Record unnecessary tool calls and missed constraints alongside successful outcomes.
 2. **Visual learning.** Evaluate whether the assistant can follow a silent UI change or explain a diagram at a specific timestamp. Compare the result against transcript-only notes.
-3. **Installation and recovery.** Exercise upgrades, rollback and removal in disposable environments. Check that private preferences stay separate throughout.
+3. **Installation and recovery.** Extend the upgrade and rollback checks to additional clients.
 4. **Distribution.** Prepare a versioned plugin download with reproducible installation steps, source notices and a clear compatibility record.
 
 ## Longer-term questions

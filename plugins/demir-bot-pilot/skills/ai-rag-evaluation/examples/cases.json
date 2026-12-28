@@ -1,0 +1,50 @@
+{
+  "versions": {
+    "document": "demo-1",
+    "parser": "text-1",
+    "chunker": "page-1",
+    "retriever": "fixture-1",
+    "model": "reviewed examples",
+    "prompt": "p1"
+  },
+  "k": 2,
+  "parsed": [
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "question": "Which date is the demo?",
+      "expected": "p2",
+      "retrieved": [
+        "p1",
+        "p2"
+      ],
+      "answered": true,
+      "citation": "p2",
+      "supported": true
+    },
+    {
+      "id": "B",
+      "question": "What is the room?",
+      "expected": "p3",
+      "retrieved": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "answered": false,
+      "supported": null
+    },
+    {
+      "id": "C",
+      "question": "Who is the keynote speaker?",
+      "expected": null,
+      "retrieved": [],
+      "answered": false,
+      "supported": null
+    }
+  ]
+}

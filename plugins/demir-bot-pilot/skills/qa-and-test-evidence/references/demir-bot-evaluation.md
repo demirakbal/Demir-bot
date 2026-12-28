@@ -12,7 +12,7 @@ Use a small meaningful set, stop at the authorized scope and report failures hon
 
 ## Item 076 — Bounded before/after comparisons
 
-This is comparison guidance, not a runner or permission to execute. Reuse the [measurement contract](../../context-efficiency/references/runtime-options.md#measurement) for baseline/candidate records, metrics, full overhead and attribution limits, and [bounded improvement](../../demir-bot/references/capability-maintenance.md#bounded-feedback-driven-improvement) for diagnosis, source changes, persistence and recovery. Do not duplicate those records or create a new suite.
+This is comparison guidance, not a runner or permission to execute. Reuse the [measurement contract](../../demir-bot/references/context/references/runtime-options.md#measurement) for baseline/candidate records, metrics, full overhead and attribution limits, and [bounded improvement](../../demir-bot/references/capability-maintenance.md#bounded-feedback-driven-improvement) for diagnosis, source changes, persistence and recovery. Do not duplicate those records or create a new suite.
 
 ### Establish whether a comparison is warranted
 

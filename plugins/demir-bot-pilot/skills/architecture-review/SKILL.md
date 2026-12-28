@@ -1,6 +1,6 @@
 ---
 name: architecture-review
-description: Review or design software architecture using requirements, repository evidence and explicit trade-offs. Use for repository onboarding, system design, module boundaries, dependency cycles, data flow, architectural risks and significant structural decisions. Skip routine small fixes; a review does not authorize implementation.
+description: "Review a system design, trace data flow or compare architectural options against actual constraints."
 ---
 
 Plugin pilot routing: select bundled siblings as `demir-bot-pilot:<skill-name>` from the active catalogue. Resolve file references relative to this skill directory; paths beginning with a bundled skill name are relative to the parent `skills/` directory. External provider skills remain optional and retain their own names. Do not fall back to a duplicate standalone copy silently.
@@ -12,7 +12,7 @@ Adapted from the community architecture decision framework, not the similarly na
 
 ## Review workflow
 
-For requested repository onboarding, use [repository onboarding](references/review-checklist.md#repository-onboarding) to map relevant entry points, conventions and ownership and trace one real source-backed flow. “Show how a request moves through this repository” is a positive trigger; a known-path small edit does not require a repository tour. Reuse context-efficiency for scoped retrieval and freshness, and requirements-and-traceability for unresolved outcome or scope questions. Do not create a second coordinator or a persistent onboarding document by default.
+For requested repository onboarding, use [repository onboarding](references/review-checklist.md#repository-onboarding) to map relevant entry points, conventions and ownership and trace one real source-backed flow. “Show how a request moves through this repository” is a positive trigger; a known-path small edit does not require a repository tour. Reuse context guidance for scoped retrieval and freshness, and requirements-and-traceability for unresolved outcome or scope questions. Do not create a second coordinator or a persistent onboarding document by default.
 
 1. Establish the question and authorized scope. Read current requirements and relevant repository instructions, manifests, interfaces, deployment configuration, tests and existing ADRs. Search first and follow affected dependency paths; do not ingest the whole repository. Reuse supplied context and ask only materially blocking questions.
 2. Build a small evidence-based current-state map: responsibilities, boundaries, dependency direction, data ownership and one or more relevant runtime flows. Separate observed implementation, documented intent, inference and proposal. Mark missing evidence; diagrams and folder names alone do not prove runtime behavior.

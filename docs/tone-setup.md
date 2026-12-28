@@ -46,8 +46,8 @@ With your approval, a local setup can save the summaries in separate files under
 
 | Channel | Profile file | Reader |
 | --- | --- | --- |
-| Email | `tones/email.md` | [Email tone](../plugins/demir-bot-pilot/skills/email-tone/SKILL.md) |
-| LinkedIn | `tones/linkedin.md` | [LinkedIn tone](../plugins/demir-bot-pilot/skills/linkedin-tone/SKILL.md) |
+| Email | `tones/email.md` | [Email tone](../plugins/demir-bot-pilot/skills/personal-writing/references/email/guide.md) |
+| LinkedIn | `tones/linkedin.md` | [LinkedIn tone](../plugins/demir-bot-pilot/skills/personal-writing/references/linkedin/guide.md) |
 
 The default base is `~/.codex/demir-bot-private/` unless you use a custom Codex home or profile directory. Keep the files outside the checkout. Review existing settings before merging changes, and save only the agreed preferences. On a client without access to the profile, paste the approved summary into the current conversation.
 

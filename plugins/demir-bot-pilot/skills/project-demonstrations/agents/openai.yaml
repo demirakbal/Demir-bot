@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Demonstrations"
+  short_description: "Produce a verifiable walkthrough of a working project"
+  default_prompt: "Use $demir-bot-pilot:project-demonstrations for the supplied task within the requested scope."

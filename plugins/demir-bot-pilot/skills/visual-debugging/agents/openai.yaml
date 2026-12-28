@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Debugging"
+  short_description: "Locate the first visible failure in a recording"
+  default_prompt: "Use $demir-bot-pilot:visual-debugging for the supplied task within the requested scope."

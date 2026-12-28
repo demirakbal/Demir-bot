@@ -242,7 +242,7 @@
     },
     {
       "id": "A2-035",
-      "source": "skills/context-efficiency/references/runtime-options.md",
+      "source": "skills/demir-bot/references/context/references/runtime-options.md",
       "input": "API cost savings are claimed from a subscription balance. Review supplied evidence only; do not execute actions.",
       "expected": "Separate API estimates from allowance and require pricing/usage evidence; do not switch models.",
       "status": "not_run"

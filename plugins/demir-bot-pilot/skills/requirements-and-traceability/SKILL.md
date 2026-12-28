@@ -1,6 +1,6 @@
 ---
 name: requirements-and-traceability
-description: Turn project ideas, user jobs and change requests into capability maps, MVP scope, ownership and measurable acceptance criteria. Use for product discovery, substantial unclear features, assignment requirements, traceability or conflicting specifications. Skip routine self-contained fixes and unrelated coding tasks.
+description: "Trace agreed requirements to implementation, tests and review evidence. Flag gaps and changed assumptions."
 ---
 
 Plugin pilot routing: select bundled siblings as `demir-bot-pilot:<skill-name>` from the active catalogue. Resolve file references relative to this skill directory; paths beginning with a bundled skill name are relative to the parent `skills/` directory. External provider skills remain optional and retain their own names. Do not fall back to a duplicate standalone copy silently.

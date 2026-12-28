@@ -1,6 +1,6 @@
 ---
 name: assignment-deliverables-checker
-description: Review final assignment artifacts against assignment documents, separate rubrics or criteria inferred from task descriptions; identify missing work and unnecessary extras for the user's keep/remove decision. Used at the end of automated completion or on an explicit final-review request, not between implementation stages.
+description: "Check completed files against a rubric, submission rules and evidence. Keep review separate from solving."
 ---
 
 # Assignment Deliverables Checker
@@ -9,7 +9,7 @@ Original project guidance. Select available bundled siblings as `demir-bot-pilot
 
 ## Final-review boundary
 
-When routed by `automated-assignment-completer`, start only after its implementation stages finish. Do not run this audit between prompts or after every file edit. On a direct user request, review the specified final product; if the user explicitly requests partial review, label coverage partial. Reviewing work does not authorize fixing, deletion, test execution or submission.
+When routed by `sequential assignment mode`, start only after its implementation stages finish. Do not run this audit between prompts or after every file edit. On a direct user request, review the specified final product; if the user explicitly requests partial review, label coverage partial. Reviewing work does not authorize fixing, deletion, test execution or submission.
 
 ## Establish expected deliverables
 

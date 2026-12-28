@@ -1,0 +1,11 @@
+{
+  "segments": {
+    "clip1": {"range": [2, 4], "kind": "desired"},
+    "clip2": {"range": [4, 5], "kind": "workaround"}
+  },
+  "requirements": [
+    {"id": "R1", "source": "clip1", "from": "editing",
+     "action": "Save", "success": "One workout stored",
+     "failure": "Retain edits and offer retry", "alternative": "Enter activates Save without animation"}
+  ]
+}

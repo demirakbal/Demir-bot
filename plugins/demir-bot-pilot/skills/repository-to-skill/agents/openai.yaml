@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repository to Skill"
+  short_description: "Create and verify repository-specific workflow guides"
+  default_prompt: "Use $demir-bot-pilot:repository-to-skill for the supplied task within the requested scope."

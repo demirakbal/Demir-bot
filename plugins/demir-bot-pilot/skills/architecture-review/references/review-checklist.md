@@ -53,7 +53,7 @@ Source basis: roadmap item 027, existing architecture/requirements coverage, and
 
 ## Repository onboarding
 
-Trigger: the user requests an orientation to a repository, its relevant subsystem or a concrete request/data flow. Architecture owns the technical map; requirements-and-traceability owns unresolved goals and acceptance criteria; context-efficiency owns bounded retrieval, freshness and handoffs. This is guidance for source inspection, not permission to execute the application, generate a repository-wide index or perform a quality audit.
+Trigger: the user requests an orientation to a repository, its relevant subsystem or a concrete request/data flow. Architecture owns the technical map; requirements-and-traceability owns unresolved goals and acceptance criteria; context guidance owns bounded retrieval, freshness and handoffs. This is guidance for source inspection, not permission to execute the application, generate a repository-wide index or perform a quality audit.
 
 ### Bound the map
 
@@ -75,11 +75,11 @@ Use a compact conversational form when helpful:
 
 Label each connection as source-supported, documented intent, inferred or unresolved. Dynamic dispatch, generated code or unavailable dependencies can leave a gap; stop that branch at the known boundary and state the missing evidence. Keyword matches do not prove compiler-resolved calls, and a source trace is not an observed execution. Reuse a compatible existing symbol/reference tool only when available and authorized; do not build or index just to complete the diagram.
 
-For this instruction plugin, an existing source-backed path is .codex-plugin/plugin.json selecting ./skills/, skills/demir-bot/SKILL.md selecting context-efficiency as its default method, then skills/context-efficiency/SKILL.md pointing handoff work to skills/context-efficiency/references/source-reuse.md#handoffs. These are package-relative locators describing manifest configuration and written routing intent, not an HTTP request, executed skill activation or working persistence service. Re-read the relevant passages before applying this trace to changed source; it is not a frozen runtime guarantee.
+For this instruction plugin, an existing source-backed path is .codex-plugin/plugin.json selecting ./skills/, skills/demir-bot/SKILL.md selecting context guidance as its default method, then skills/demir-bot/references/context/guide.md pointing handoff work to skills/demir-bot/references/context/references/source-reuse.md#handoffs. These are package-relative locators describing manifest configuration and written routing intent, not an HTTP request, executed skill activation or working persistence service. Re-read the relevant passages before applying this trace to changed source; it is not a frozen runtime guarantee.
 
 ### Finish and reuse
 
-Return the bounded map, relevant conventions/owners, the one supported flow, unresolved dependencies and the smallest next authorized action. Link originals rather than copying source bodies or private payloads. Use context-efficiency's existing source ledger/freshness and seven-field handoff only where useful; do not add another tracking system. Changed registrations, interfaces, configuration or requirements invalidate the affected map edges, not necessarily the entire repository.
+Return the bounded map, relevant conventions/owners, the one supported flow, unresolved dependencies and the smallest next authorized action. Link originals rather than copying source bodies or private payloads. Use context guidance's existing source ledger/freshness and seven-field handoff only where useful; do not add another tracking system. Changed registrations, interfaces, configuration or requirements invalidate the affected map edges, not necessarily the entire repository.
 
 Persist an onboarding document only when explicitly requested, using the existing project location and format. A request to explain the repository is not permission to create README, AGENTS, ADR, progress or memory files. Missing access does not authorize provider setup, private-data import, execution probes or background discovery. No tests, checks, builds, evaluations, benchmarks, index refreshes or delegation follow from these instructions.
 

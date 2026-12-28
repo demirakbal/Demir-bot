@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Visualization"
+  short_description: "Trace a scientific chart to its source data"
+  default_prompt: "Use $demir-bot-pilot:scientific-visualization for the supplied task within the requested scope."

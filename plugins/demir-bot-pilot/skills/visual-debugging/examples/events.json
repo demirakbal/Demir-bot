@@ -1,0 +1,8 @@
+{
+  "device": "synthetic desktop", "build": "demo-1", "start": "slow storage",
+  "events": [
+    {"seconds": 2.4, "action": "Save", "observed": "pending", "expected": "pending"},
+    {"seconds": 3.2, "action": "Open import", "observed": "missing", "expected": "pending"},
+    {"seconds": 6.1, "action": "Wait", "observed": "ready", "expected": "ready"}
+  ]
+}

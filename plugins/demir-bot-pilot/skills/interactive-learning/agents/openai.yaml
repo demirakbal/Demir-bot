@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interactive Learning and Course Generation"
+  short_description: "Build cited lessons and quizzes from study material"
+  default_prompt: "Use $demir-bot-pilot:interactive-learning for the supplied task within the requested scope."

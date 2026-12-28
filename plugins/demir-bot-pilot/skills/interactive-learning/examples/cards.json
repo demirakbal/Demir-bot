@@ -1,0 +1,14 @@
+[
+  {
+    "question": "There are 6 relevant hits out of 10 retrieved. What is precision?",
+    "hint": "Use retrieved items as the denominator.",
+    "answer": "6/10 = 60%.",
+    "source": "lesson.md §1"
+  },
+  {
+    "question": "There are 12 relevant documents in total and 6 were found. What is recall?",
+    "hint": "Count all relevant documents.",
+    "answer": "6/12 = 50%.",
+    "source": "lesson.md §2"
+  }
+]
