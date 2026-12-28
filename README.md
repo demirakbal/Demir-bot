@@ -1,6 +1,6 @@
 # Demir Bot
 
-A Codex plugin that helps turn a project brief into requirements, implementation tasks and a review of the finished work.
+A modular Codex plugin for software engineering, research, coursework and writing. It brings project rules and personal preferences into each task, from reviewing code to explaining the results.
 
 [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Try it locally](docs/installation.md) · [Roadmap](docs/roadmap/demir-bot-master-roadmap.md)
 
@@ -33,6 +33,26 @@ The first decision is what counts as an unknown product. A successful lookup wit
 ### How the skills work together
 
 [Requirements discovery](plugins/demir-bot-pilot/skills/project-requirements-discovery/SKILL.md) surfaces edge cases like the timeout. [Requirements and traceability](plugins/demir-bot-pilot/skills/requirements-and-traceability/SKILL.md) turns each decision into a checkable outcome. If you request implementation, the [SwiftUI skill](plugins/demir-bot-pilot/skills/swiftui-performance-and-concurrency/SKILL.md) guides how the app handles camera state and asynchronous lookups. For a test review, the [QA skill](plugins/demir-bot-pilot/skills/qa-and-test-evidence/SKILL.md) maps the results back to the same criteria.
+
+## Skills and integrations
+
+A single project can involve research, code and communication. For example, after shipping a feature, you can ask Demir Bot to use the merged pull request to draft a technical LinkedIn post and a shorter email for your team. Both drafts draw on the same changes, but each uses its own tone and level of detail.
+
+| Workflow | Example request |
+| --- | --- |
+| [LinkedIn](plugins/demir-bot-pilot/skills/demir-linkedin/SKILL.md) and [email tone](plugins/demir-bot-pilot/skills/email-tone/SKILL.md) | “Explain the engineering trade-off in my [LinkedIn style](plugins/demir-bot-pilot/skills/linkedin-tone/SKILL.md). Keep the team email focused on what changed and what needs review.” |
+| [YouTube learning](plugins/demir-bot-pilot/skills/youtube-learning/SKILL.md) | “Find where the tutorial handles failed requests. Use timestamps and any visible code to explain how the approach would apply to my app.” |
+| Firecrawl and [research](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/SKILL.md) | “Compare two barcode APIs using their documentation. Cite the rate limits and explain how each handles missing products.” |
+| GitHub and Superpowers | “Trace this regression to a recent change, work through the likely causes and propose a test that would catch it.” |
+| Figma and [accessibility review](plugins/demir-bot-pilot/skills/frontend-quality-and-accessibility/SKILL.md) | “Compare the implementation with the design and check whether someone can complete the form using only a keyboard.” |
+
+Demir Bot selects from [tools available in the current session](plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md). External tools such as Firecrawl, GitHub, Superpowers and Figma are optional and installed separately.
+
+### LinkedIn publishing through Buffer
+
+I built a separate Python command-line tool for my local setup that uses Buffer’s GraphQL API to queue, schedule or publish text posts on LinkedIn. A SQLite queue ties approval to the exact draft and delivery settings. Editing the draft invalidates its approval. If the API response is lost, the tool holds the job for manual review instead of retrying automatically, reducing the risk of duplicate posts.
+
+The public plugin includes the [drafting and approval workflow](plugins/demir-bot-pilot/skills/demir-linkedin/references/actions.md). The publisher and account credentials stay outside this repository.
 
 ## Get started
 
