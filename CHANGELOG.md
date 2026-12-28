@@ -2,6 +2,10 @@
 
 Versions refer to the public Codex plugin manifests. The [roadmap](docs/roadmap.md) covers upcoming work.
 
+## 0.1.4 · 28 December 2026
+
+- Added a white outline to the robot so the plugin logo and composer icon stay visible on dark backgrounds.
+
 ## 0.1.3 · 28 December 2026
 
 - Added direct frame inspection guidance for uploaded clips and an optional [Gemini client for public YouTube segments](docs/youtube-learning.md). The client previews each request offline by default.

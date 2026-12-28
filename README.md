@@ -74,7 +74,7 @@ The public Codex plugin includes all 27 skills and the robot icon. The animated 
 
 1. [Clone the repository](docs/download-and-first-use.md) and open its directory in a terminal.
 2. Follow the [Codex CLI installation steps](docs/installation.md#install-in-your-regular-codex-environment) to register the local marketplace and install Demir Bot. For a temporary trial, use the [isolated setup](docs/installation.md#try-an-isolated-installation).
-3. Start a new Codex session and try the barcode scanner request above. Version 0.1.3 includes the artwork for clients that display plugin icons.
+3. Start a new Codex session and try the barcode scanner request above. Version 0.1.4 includes a white outline around the robot so it stands out in dark mode.
 
 ## Install the optional pet
 

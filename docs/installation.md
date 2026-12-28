@@ -1,6 +1,6 @@
 # Install Demir Bot locally
 
-Version 0.1.3 adds [visual video learning](youtube-learning.md) and includes the Demir Bot robot as the plugin logo and composer icon. The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
+Version 0.1.4 includes [visual video learning](youtube-learning.md) and uses the white-outlined robot for the plugin logo and composer icon. The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
 
 ## Install in your regular Codex environment
 
@@ -105,7 +105,7 @@ To reproduce the missing-file demo, run this next block in the same shell. It mo
 
 ### Results from 28 December 2026
 
-Version 0.1.3 was enabled in a clean, isolated Codex home. All 225 files matched, including the Gemini helper. The request preview and mocked responses were checked offline. Live Gemini analysis requires separate credentials and was not exercised.
+Version 0.1.4 was enabled in a clean, isolated Codex home. All 225 files matched, including the Gemini helper. The earlier 0.1.3 checks covered the request preview and mocked responses offline. Live Gemini analysis requires separate credentials and was not exercised.
 
 Version 0.1.2 installed and was enabled in an isolated Codex home. All 224 installed files matched, including the robot PNG.
 
