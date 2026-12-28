@@ -40,4 +40,8 @@ A writing skill can produce a draft without access to an account. Publishing req
 
 ## Verification
 
-The [installation guide](installation.md#verify-the-installation) covers source comparison. The [QA suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) checks package structure and local behaviour. [Behavioural cases](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/behavioral/cases.md) address a different question, whether a model chooses suitable skills and follows the user’s constraints.
+The [installation guide](installation.md#verify-the-installation) covers source comparison. The [QA suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) checks package structure and local behaviour. The [evaluation runner](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/runner/README.md) pairs each request with the relevant instructions. It measures how the model applies the supplied guidance.
+
+In the first GPT-6.3 Astra run, 62 of 69 responses met the criteria. Four missed a requirement and three were inconclusive. The misses involved focus verification, CI timeouts, conflicting requirements and reduced motion. Two tasks lacked necessary example data. The event recorder could not distinguish a warning from a tool action in the first case.
+
+After revising the instructions and inputs, all nine affected cases met the criteria in a separate run. The two runs used different inputs. Neither establishes automatic skill selection. For a specific workflow, [select the named specialist](installation.md#choose-a-skill).

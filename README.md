@@ -10,7 +10,7 @@ I kept repeating the same instructions when switching between university assignm
 
 ## How it works
 
-The [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) selects from **29 specialist skills** based on the request. Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
+Ask the [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) to choose from **29 specialist skills** or [select one directly](docs/installation.md#choose-a-skill). Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
 
 Project instructions stay in the repository. Personal preferences can live in a [separate local profile](plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md). External services require their own connections and permissions.
 
