@@ -1,8 +1,8 @@
-# Demir Bot
+# <img src="plugins/demir-bot-pilot/demir-bot.png" alt="" width="56" height="56" align="center"> Demir Bot
 
 A modular Codex plugin for software engineering, research, coursework and writing. It brings project rules and personal preferences into each task, from reviewing code to explaining the results.
 
-[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Try it locally](docs/installation.md) · [Roadmap](docs/roadmap/demir-bot-master-roadmap.md)
+[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap/demir-bot-master-roadmap.md)
 
 ## Why I built it
 
@@ -56,7 +56,25 @@ The public plugin includes the [drafting and approval workflow](plugins/demir-bo
 
 ## Get started
 
-The [development source](docs/download-and-first-use.md) is public. The plugin is in pilot testing. The [installation guide](docs/installation.md) includes a temporary local marketplace setup. A packaged release is pending.
+The public Codex plugin includes all 27 skills and the robot icon. The animated desktop pet is optional. You can install either one independently.
+
+1. [Clone the repository](docs/download-and-first-use.md) and open its directory in a terminal.
+2. Follow the [Codex CLI installation steps](docs/installation.md#install-in-your-regular-codex-environment) to register the local marketplace and install Demir Bot. For a temporary trial, use the [isolated setup](docs/installation.md#try-an-isolated-installation).
+3. Start a new Codex session and try the barcode scanner request above. Version 0.1.2 includes the artwork for clients that display plugin icons.
+
+## Install the optional pet
+
+<img src="demir-bot-preview.gif" alt="Demir Bot blinking in its animated pixel-art form" width="128">
+
+[Download the Demir Bot pet (.zip)](https://github.com/demirakbal/Demir-bot/raw/refs/heads/main/demir-bot-pet.zip)
+
+The companion has nine animation states and sixteen gaze directions. It uses the Codex v2 pet format.
+
+1. Extract the ZIP. Keep `pet.json` and `spritesheet.webp` together inside the `demir-bot` folder.
+2. Copy that folder into `~/.codex/pets/`, or the `pets` directory under your custom `CODEX_HOME`. On macOS, use **Go → Go to Folder** in Finder. Create the pets folder if needed.
+3. Check that the manifest is at `~/.codex/pets/demir-bot/pet.json`. Restart Codex and select **demir-bot** in the pet picker on a client that supports local pets.
+
+## Further reading
 
 - [Example requests](docs/cookbook.md) and [everyday usage](docs/usage.md)
 - [Architecture](docs/how-it-works.md) and [optional Codex profiles](plugins/demir-bot-pilot/skills/demir-bot/references/agent-profiles.md)
