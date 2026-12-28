@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "demir-bot-pilot",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Private skills-only pilot of the Demir Bot coordinator and 26 specialist skills.",
   "author": {
     "name": "Local developer"
@@ -15,7 +15,9 @@
         "developerName": "Local developer",
         "category": "Productivity",
         "capabilities": [],
-        "defaultPrompt": "Use $demir-bot-pilot:demir-bot for this task, preserving my scope and opt-in testing preferences."
+        "defaultPrompt": "Use $demir-bot-pilot:demir-bot for this task, preserving my scope and opt-in testing preferences.",
+        "logo": "./demir-bot.png",
+        "composerIcon": "./demir-bot.png"
       }
     }
   }
