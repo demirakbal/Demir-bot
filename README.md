@@ -1,12 +1,34 @@
 # Demir Bot
 
-Demir Bot is an instruction-based personal assistant workflow for Codex. It selects relevant skills and available tools for coding, university work, research, writing and LinkedIn. The development plugin bundles 27 skills: one coordinator and 26 specialists. This repository is the development source, with opt-in QA assets and a maintained roadmap. The October implementation refines intent/scope routing, native ChatGPT/Work/Codex capability selection, source ownership, everyday workflows and timed continuous progress. Four optional project-scoped execution profiles reuse the same specialist procedures; they are definitions, not running agents.
+Demir Bot is a Codex plugin that coordinates software development, research, coursework and writing. One coordinator chooses from 26 specialist skills based on the request. For example, it can turn a bug report into a reproduction plan, then review the fix against the original requirements.
 
-It is not an always-running service, a trained model, or an account-access mechanism. Installing it does not install Gmail, Firecrawl, Higgsfield or other external plugins, authenticate accounts, or grant permission to send or publish.
+[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 27 skills](plugins/demir-bot-pilot/skills/) · [Installation](docs/installation.md) · [Roadmap](docs/roadmap/demir-bot-master-roadmap.md)
+
+**Public source, pilot version 0.1.1.** You can browse or clone this repository today. Installation requires a configured Codex marketplace. A reviewed distribution package is still pending. See the [licensing notes](docs/licensing.md) for reuse terms. Private profiles, accounts and credentials stay outside the repository.
+
+## Demo — finding a missing skill
+
+A plugin can appear enabled even when a file is missing. On 28 December 2026 Demir Bot was installed in an isolated Codex home using a temporary local marketplace. The bundled installation checker compared a disposable copy with the original source before and after a file was temporarily removed.
+
+| Check | Observed result |
+| --- | --- |
+| Fresh install | Codex reported the plugin enabled. All 223 files matched. |
+| Remove one file from the disposable copy | The checker reported `skills/project-requirements-discovery/SKILL.md` as missing. No other files differed. |
+| Restore the file and compare again | The report matched the original clean report byte for byte. |
+
+To run the read-only comparison from the repository root, set `INSTALLED_PLUGIN` to the absolute path of your installed plugin directory.
+
+```sh
+source_dir="$PWD/plugins/demir-bot-pilot"
+python3 "$source_dir/skills/demir-bot/tools/installation_doctor.py" \
+  --source "$source_dir" --installed "${INSTALLED_PLUGIN:?Set the installed plugin path}"
+```
+
+The checker reports differences and leaves repairs to the user. This exercise verified installation and file integrity. Automatic skill selection in a new model session remains untested.
 
 ## Guides and source access
 
-The planned distribution is a free GitHub project. See [obtain source and first use](docs/download-and-first-use.md) for the configured repository target and the distinction between source download, supported registration and installation. No new public release/download artifact is claimed here.
+Start with the [source and first-use guide](docs/download-and-first-use.md). External services require their own installation, authentication and permissions.
 
 | Need | Guide |
 |---|---|
@@ -46,7 +68,7 @@ AGENTS.md                      Instructions for working on this repository
 RESOURCES.md                   Linked inventory of bundled reference resources
 ```
 
-Most of the source is Markdown and YAML. The coordinator also includes optional local dashboard, notification-deduplication and source-fingerprint helper source. The QA skill includes opt-in Python structural checks, synthetic tests and a manual evaluation runner, while docs/roadmap contains the PDF renderer. The new legacy-batch helpers/checks have not been run. The existing local publishing runtime, credentials and user records are deliberately not bundled. The `plugins/` directory can hold additional first-party plugins later; unrelated third-party packages should remain external dependencies.
+Most of the source is Markdown and YAML. The coordinator also includes optional local dashboard, notification-deduplication and source-fingerprint helper source. The QA skill includes opt-in Python structural checks, synthetic tests and a manual evaluation runner, while docs/roadmap contains the PDF renderer. The existing local publishing runtime, credentials and user records are deliberately not bundled. The `plugins/` directory can hold additional first-party plugins later; unrelated third-party packages should remain external dependencies.
 
 ## Included skills
 
@@ -124,7 +146,7 @@ Uninstall only the exact human-selected registration through the supported host 
 
 For rollback, compare current files with the scoped pre-edit copies/version evidence and reverse only the implicated change, preserving subsequent user work. Source rollback is not installed-cache rollback, cloud rollback or proof of uninstall/profile isolation. Refresh only when separately authorized. QMD likewise needs exact current collection/update authority; keep private profile data and rollback copies outside the index. No dependency install, index rebuild, cloud sync or tests follow from these instructions.
 
-If a skill is missing, distinguish registration, stale installed source, fresh-task discovery and missing client support. If an operation fails, distinguish unavailable tools, authentication, missing files/projects and permission denial; never bypass a denial or retry unchanged failures. Share only scoped source/version/error evidence with secrets redacted. The native [routing/fallback](plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md) and [handoff](plugins/demir-bot-pilot/skills/demir-bot/references/agent-profiles.md) references own detailed recovery boundaries. An optional [read-only installation doctor](plugins/demir-bot-pilot/skills/demir-bot/references/installation-doctor.md) now has saved source; it has not been run and does not repair installations or establish native discovery/account access.
+If a skill is missing, distinguish registration, stale installed source, fresh-task discovery and missing client support. If an operation fails, distinguish unavailable tools, authentication, missing files/projects and permission denial; never bypass a denial or retry unchanged failures. Share only scoped source/version/error evidence with secrets redacted. The native [routing/fallback](plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md) and [handoff](plugins/demir-bot-pilot/skills/demir-bot/references/agent-profiles.md) references own detailed recovery boundaries. An optional [read-only installation doctor](plugins/demir-bot-pilot/skills/demir-bot/references/installation-doctor.md) compares source and installed files. See the demo above for an example. It does not repair installations or verify account access.
 
 For scoped updates, exact-registration removal and rollback, use [update and recovery](docs/update-and-recovery.md). Source, installation, index, private profile and cloud recovery remain distinct.
 
@@ -143,15 +165,20 @@ Resolve the actual marketplace source before refreshing an installation; do not 
 
 ## Current status and limitations
 
-Source status — 16 October 2026:
+### Verification on 28 December 2026
 
-- **Current development package:** 27 instruction skills (one coordinator and 26 specialists), four optional native project profiles, and 223 package files at version 0.1.1. Project Requirements Discovery and its coordinator/requirements routes are saved in source; interview behavior is unverified. The supported personal-plugin refresh installed and enabled version 0.1.1; all 223 installed package files match canonical source byte-for-byte. QMD now includes the new skill in the existing collection. Start a fresh session to discover the updated catalogue; cloud sync remains deferred.
+- **Installation.** The demo above used Codex CLI 0.180.0-alpha.5.1 and a clean clone of [dad08c4](https://github.com/demirakbal/Demir-bot/commit/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c). The checkout does not include a marketplace registration. This run used a separate local registration.
+- **Local workflows.** The status dashboard listed 27 skills. The fingerprint helper recorded the coordinator file. The notification ledger tests used synthetic events without sending messages.
+- **Offline checks.** 80 of 82 passed on Python 3.14.7 with locally available dependencies, which differ from the [reference environment](plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md). The expected inventory omits Project Requirements Discovery. The circular symlink fixture was flagged as a symlink and a broken local link, while the test expects a link resolution error.
+- **Scope.** The public repository contains 27 skills. Separate personal installations may include private extensions. There is no automatic cloud sync, background learning or scheduled monitoring. Live provider integrations and complete upgrade and rollback behavior remain unverified.
+
+### Earlier development notes
+
+Historical notes from 16 October 2026
+
 - **062–065:** bounded coordination, maintenance/monitoring guidance, approval-only lessons and on-demand research, and post-implementation verification recommendations are saved. Tests remain opt-in. No workers, diagnostic helpers, schedules or background learning were activated.
 - **Private proposal setup:** an empty private folder and configuration exist outside this repository, with owner-only permissions. A disposable manual lifecycle observed save/readback, revision, simulated rejection, explicit revision-specific approval, application/readback, byte-matching rollback and cleanup. An official Codex memory-docs comparison found no change needed to the recall-versus-approval boundary. Automated enforcement and broader cross-session behavior remain unverified; no chats were imported.
 - **QMD:** the latest authorized existing-collection refresh indexed 2 new and 4 updated documents, with 158 unchanged; 28 chunks were embedded across 6 documents. Final status: 164 indexed files, 1117 vectors and no pending embeddings. Only the new project-discovery skill was added to the existing folder selection; private proposals remain excluded. The 398 reported orphaned embedding chunks were not cleaned up. Indexing does not establish retrieval quality.
-- **Documentation/site:** the master Markdown is current planning; the September PDF is historical. The existing website remains published as Sites version 29. Its separate local source now includes Project Requirements Discovery and the completed 063 evidence; this content update is not published. Design and animation files are unchanged; rendering was not checked.
-- **Release preparation:** guides, examples, helper/check source and inactive CI templates are prepared. Public source availability is distinct from a reviewed release asset, licence clearance, lifecycle acceptance or measured effectiveness. See the roadmap for remaining requirements.
-- **Inactive/deferred:** cloud sync, university RAG, training, automatic maintenance and background learning. No tests, builds, model evaluations or live-provider behavior checks ran in this update.
 
 Historical status recorded on 28 September 2026 (not current-source execution evidence):
 
@@ -174,4 +201,4 @@ The [Demir Bot website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) pr
 
 See [RESOURCES.md](RESOURCES.md) for the bundled references and notices, and [upstream adaptations](plugins/demir-bot-pilot/skills/demir-bot/references/upstream-adaptations.md) for source URLs, reviewed versions where recorded, borrowed guidance and intentional omissions.
 
-Existing upstream licence files are preserved in their skill directories. This repository does not assign a blanket licence to material with differing or unassessed provenance. Public distribution requires checking the applicable permissions and attribution; a private repository is not a licence grant.
+Existing upstream licence files are preserved in their skill directories. This repository does not assign a blanket licence to material with differing or unassessed provenance. Public distribution requires checking the applicable permissions and attribution; public visibility alone does not grant reuse rights.
