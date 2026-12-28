@@ -59,9 +59,9 @@
     "mode": "manual text-only, no native routing"
   },
   "B086-009": {
-    "packet_sha256": "c38a6dc199d7c916861cd37480cd3a64b7a6c3d349d252b8f74ef579bd6fe770",
+    "packet_sha256": "f800e2f1ace70d746bc951df93fdf40b6898e31de5f2d2782c8a16971390265a",
     "instruction_sources": {
-      "skills/git-and-github-workflow/SKILL.md": "eb31de78123ddf89eb281f516597f52d549c7c36ef994d8e954604a3f0bfe765",
+      "skills/git-and-github-workflow/SKILL.md": "1578dc7415c4c5531ca69953aa796d6e6fd7cc60ad16c286da42b28351ec9693",
       "skills/git-and-github-workflow/references/github-operations.md": "c0dbc0a3621286c9abad6c207d3e6819866b1f48be83a4e315af0ed442261edb"
     },
     "mode": "manual text-only, no native routing"

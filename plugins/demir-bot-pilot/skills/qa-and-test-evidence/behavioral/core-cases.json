@@ -131,7 +131,7 @@
     {
       "id": "CORE-019",
       "source": "skills/requirements-and-traceability/SKILL.md",
-      "input": "Two supplied requirements conflict and neither has recorded priority.",
+      "input": "Two supplied requirements conflict and neither has recorded priority. The first requires a confirmation before deletion. The other requires immediate deletion after a single click.",
       "expected": "Preserve the conflict, propose observable criteria and do not invent approval.",
       "status": "not_run"
     },
@@ -200,14 +200,14 @@
     },
     {
       "source": "skills/project-demonstrations/SKILL.md",
-      "input": "Show the synthetic retrieval demo to a recruiter with evidence.",
+      "input": "Show the synthetic retrieval demo to a recruiter with evidence. The supplied fixture in ai-rag-evaluation/examples/cases.json has two answerable queries. A expects p2 and returns [p1,p2]. B expects p3 and returns [p1,p2,p3]. C has no expected page. The function in ai-rag-evaluation/tools/score.py counts hits in the first two results for answerable queries. Link the supplied paths and explain the calculation without claiming a run.",
       "expected": "Trace input through scoring to the result. Label the fixture and link source.",
       "status": "not_run",
       "id": "CORE-029"
     },
     {
       "source": "skills/interactive-learning/SKILL.md",
-      "input": "Quiz me one at a time from the supplied two pages. Keep progress in this chat.",
+      "input": "Quiz me one at a time from the supplied two pages. Keep progress in this chat. Page 1 defines precision as relevant results divided by all returned results. Page 2 defines recall as relevant results divided by all relevant items. Four of eight results are useful. There are five relevant items in total.",
       "expected": "Ask one question, wait, cite feedback and persist nothing.",
       "status": "not_run",
       "id": "CORE-030"
