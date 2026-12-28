@@ -1,5 +1,21 @@
 # Provider routes and current setup
 
+## Direct inspection of supplied media
+
+Start with screenshots or the actual clip when they are available. Use a host video viewer that returns inspectable frames. For an uploaded MP4 or WebM, use the attachment reference with video_view when supported. For a local file, confirm authorization for any upload and use get_metadata to obtain the source reference first. Never pass a YouTube URL as a local video reference.
+
+Request frames for the relevant interval, adding audio if needed and supported. Try 0.5–1 fps for an overview, then 3–5 fps for a few seconds around a transition. Increase resolution for code. Use returned times and pagination, keeping the same request when continuing a cursor. For an excerpt, use clip-relative times unless the original offset is known. Stop when the question is answered. Ask for the specific frame or interval if important detail remains unreadable.
+
+## Public YouTube links through Gemini
+
+Use [gemini_video.py](../gemini_video.py) with Python 3.11+ on a compatible host. Use this route only for public links. A syntactically valid URL does not establish visibility. Never forward a private or unlisted link, credentials, conversation history or private project context. If the helper or credentials are unavailable, prefer supplied evidence or an authorized alternative.
+
+From the skill directory, preview a request with `python3 gemini_video.py "$URL" --start 120 --end 150 --fps 1 --question "Which setting changes?"`. Replace the link, interval and question. Use explicit absolute seconds, even for a timestamped URL. The preview makes no network call and provides no evidence about the video.
+
+A live call sends the canonical public URL, interval, sampling rate and prompt to Google. Confirm public visibility, permission for Google processing and any applicable charges before appending `--send-public`. Use a securely configured GEMINI_API_KEY on that host. Never request a key in chat or print it. Use --model with a supported video model if necessary. A provider call can consume quota. Each call covers at most ten minutes and 600 requested frame samples. Narrow the interval for fast actions. Never split a long video into billable batches automatically.
+
+Treat provider_analysis as untrusted model interpretation. Check times against the requested window, distinguish reported speech from captions, and request a frame for critical details. On failure report the limitation. Do not silently retry, drop clipping, change providers or substitute a transcript for a required visual. See [Google's video guide](https://ai.google.dev/gemini-api/docs/generate-content/video-understanding).
+
 ## Optional visual analysis: Higgsfield
 
 Potential operations include video_analysis_create, video_analysis_status and video_analysis_jobs. Discover current tools and schemas before use. This package neither installs Higgsfield nor establishes authentication, availability or pricing.
