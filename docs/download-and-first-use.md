@@ -7,13 +7,15 @@ git clone https://github.com/demirakbal/Demir-bot.git
 cd Demir-bot
 ```
 
-The development plugin lives in [plugins/demir-bot-pilot](../plugins/demir-bot-pilot/). Version 0.1.1 includes 27 instruction skills, supporting references and optional Python tools. The repository also contains documentation, examples and four optional project profiles. Personal profiles and credentials stay outside the package.
+The development plugin lives in [plugins/demir-bot-pilot](../plugins/demir-bot-pilot/). Version 0.1.2 includes the robot icon, 27 instruction skills, supporting references and optional Python tools. The repository also contains documentation, examples and four optional project profiles. Personal profiles and credentials stay outside the package.
 
 ## Choose a starting point
 
 - **Explore the architecture.** Read the [coordinator](../plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) and follow a request through the [routing table](../plugins/demir-bot-pilot/skills/demir-bot/references/routes.md).
 - **Try the plugin.** Follow the [local installation guide](installation.md). A clone gives you the files. Codex needs a marketplace entry to discover and install the plugin.
 - **Check compatibility.** Review the [support matrix](support-matrix.md) for client and optional provider requirements.
+
+- **Add the optional pet.** Follow the [pet instructions](../README.md#install-the-optional-pet) to install the animated companion independently of the plugin.
 
 ## First request
 
