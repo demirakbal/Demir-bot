@@ -1,6 +1,36 @@
 # Install Demir Bot locally
 
-The public plugin is in pilot testing at version 0.1.1. This walkthrough uses the Codex CLI, a fresh [source checkout](download-and-first-use.md) and a disposable local marketplace. The repository does not ship a marketplace registration. Python 3 is needed for the optional file comparison.
+Version 0.1.2 includes the Demir Bot robot as the plugin logo and composer icon. The [animated pet](../README.md#install-the-optional-pet) is a separate download. Python 3 is needed only for the optional file comparison.
+
+## Install in your regular Codex environment
+
+Start with a [fresh clone](download-and-first-use.md). You need a Codex CLI with local marketplace support. If your marketplace already points to this plugin, follow [Use an existing marketplace](#use-an-existing-marketplace) instead.
+
+Run this block from the repository root. It creates a local marketplace called `demir-bot-local` in this checkout and stops if a marketplace file already exists.
+
+```sh
+(
+set -euC
+mkdir -p .agents/plugins
+cat > .agents/plugins/marketplace.json <<'JSON'
+{
+  "name": "demir-bot-local",
+  "interface": {"displayName": "Demir Bot local demo"},
+  "plugins": [{
+    "name": "demir-bot-pilot",
+    "source": {"source": "local", "path": "./plugins/demir-bot-pilot"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}
+JSON
+codex plugin marketplace add "$PWD"
+codex plugin add demir-bot-pilot@demir-bot-local --json
+codex plugin list --json
+)
+```
+
+Keep the checkout in place so the marketplace can resolve the source. Start a new session and check that Demir Bot appears in Plugins. The host controls where the icon is displayed.
 
 ## Try an isolated installation
 
@@ -75,7 +105,9 @@ To reproduce the missing-file demo, run this next block in the same shell. It mo
 
 ### Results from 28 December 2026
 
-The isolated installation used Codex CLI 0.180.0-alpha.5.1 and [source revision dad08c4](https://github.com/demirakbal/Demir-bot/commit/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c). All 223 installed files matched. The checker identified the single missing file and returned to the original report after restoration. The dashboard listed 27 skills.
+Version 0.1.2 installed and was enabled in an isolated Codex home. All 224 installed files matched, including the robot PNG.
+
+The earlier 0.1.1 installation used Codex CLI 0.180.0-alpha.5.1 and [source revision dad08c4](https://github.com/demirakbal/Demir-bot/commit/dad08c41a9ca41ac429d126fa980aa2b3d58fd1c). All 223 installed files matched. The checker identified the single missing file and returned to the original report after restoration. The dashboard listed 27 skills.
 
 The [offline suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) passed 80 of 82 checks on Python 3.14.7 using available dependencies that differed from the pinned environment.
 
