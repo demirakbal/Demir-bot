@@ -1,39 +1,39 @@
 # Workflow cookbook
 
-Each example pairs a request with a way to judge the answer. Replace the sample material with your own notes or files.
+Try each request as written, then compare the answer with the example below it.
 
 ## Planning and design
 
-> Plan a barcode scanner for a food diary. What should happen if the product is unknown, the record is incomplete or the request times out?
+> A food diary looks up a scanned barcode. The service can return a product without nutrition data, confirm there’s no match or time out. What should the app show in each case?
 
-Look for three distinct outcomes. The [barcode walkthrough](../examples/barcode-scanner/walkthrough.md) shows what a reviewer should be able to check for each one.
+Preserve the product name when nutrition data is missing. Offer manual entry after a confirmed miss. If the lookup times out, let the user retry with the same barcode. [See the acceptance criteria](../examples/barcode-scanner/walkthrough.md).
 
 ## Software development
 
-> Trace how the settings loader handles an explicit zero and a missing value. Explain the smallest fix, then wait before editing.
+> My settings screen uses `return amount or fallback`. I set the number of recent items to 0 and it jumped back to 10. Only `None` means missing. Why did this happen?
 
-A useful answer identifies the condition that conflates the two cases. [Follow the example](../examples/zero-default/walkthrough.md).
+Python treats zero as false, so `or` picks the fallback. An explicit `None` check preserves zero. [Compare the two versions](../examples/zero-default/walkthrough.md).
 
 ## Testing and review
 
-> Review the diff against the issue and draft a pull request description. Explain how to reproduce the original problem and list the checks that ran. Leave the branch untouched.
+> A search assistant receives the first two results. The correct page ranks second for question A and third for B. The source has no answer for C. What’s the hit rate at two results? Explain which questions count.
 
-Compare the draft with the diff and the recorded results. The [Git recipes](git-recipes.md) cover other review and publication requests.
+One of the two answerable questions is a hit, giving **50%**. Score C separately because there is no correct page to retrieve. [Run the offline demo](workflows.md#reproduce-the-retrieval-example).
 
 ## Research and analysis
 
-> Compare the evaluation methods in these two papers. Show where the datasets, metrics or assumptions make a direct comparison unreliable.
+> One study reports 90 correct predictions out of 100. Another reports 850 out of 1,000 on a different dataset. Which model should I choose for my app?
 
-Look for a source location for each claim and a clear distinction between reported results and interpretation. See the [research guide](../plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/README.md).
+The first study reports 90% accuracy and the second 85%. The datasets differ, so the five-point gap alone cannot settle the choice. Compare both models on the same examples from the app and check which mistakes matter most. [Explore the research workflow](../plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/README.md).
 
 ## Learning and coursework
 
-> Review my second exercise against the attached rubric. Identify any prohibited functions, then explain the first discrepancy without solving the rest.
+> My Haskell exercise bans indexing with `!!`. I wrote `second xs = xs !! 1`. Point out the violation and give me one hint without solving it.
 
-The review should stay within the requested exercise and connect each finding to a specific rule. For video material, [work through the silent clip](youtube-learning.md#a-four-second-demo) and identify the change using timestamps.
+The expression `xs !! 1` uses the forbidden operator. Which list pattern would let you skip the first element and name the next one? [Explore Haskell guidance](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md).
 
 ## Writing and sharing
 
-> Turn these project notes into an email asking my supervisor for feedback and a LinkedIn post about one design decision. Leave both as drafts.
+> My search demo passes two results to an assistant. The right page ranked second for one question and third for another. The source couldn’t answer a third question. Draft an email to Professor Ellis about my attached report. Ask whether Section 2 explains why only the two answerable questions count towards the hit rate. Close with “Kind regards,” and put “Demir Akbalikci” on the next line. Then draft a LinkedIn post about the page that ranked third.
 
-The email should make the request easy to answer. The post should explain the trade-off in terms a reader outside the project can follow. Try the [two tone surveys](tone-setup.md) or a [sample email brief](../examples/professor-email/brief.md).
+The [email](../examples/professor-email/representative-output.md) asks the professor to review one passage. The [LinkedIn post](../examples/professor-email/linkedin.md) gives developers a debugging tip. [See the full brief](../examples/professor-email/brief.md).

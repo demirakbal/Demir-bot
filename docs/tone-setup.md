@@ -4,6 +4,8 @@ A short survey gives Demir Bot a separate writing style for each channel. Sharin
 
 You can try the surveys in one conversation without saving anything. The examples below use invented situations. No inbox access or LinkedIn connection is required.
 
+[Compare an email and a LinkedIn post from the same project notes](../examples/professor-email/brief.md).
+
 ## Start here
 
 Copy this request with either survey below. Use both surveys if you want two profiles.

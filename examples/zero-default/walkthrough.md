@@ -1,16 +1,30 @@
-# Preserve zero: written before/after
+# Why does a saved zero turn into 10?
 
-Status: illustrative source, NOT RUN. Contract for this synthetic example: `amount` is a number or None; only None means missing. Zero and negative numbers are valid. No other accepted-input change is requested.
+A settings screen lets people choose how many recent items to display. Choosing zero hides the list. If the setting is missing, the app should show ten items.
 
-Request: “Fix display_amount so zero stays zero; keep the existing API. Don't write or run tests or builds.”
+## Request
 
-Starting source in start.py uses truthiness, so zero selects the fallback. The narrowly proposed correction is:
+> I saved 0, but when I reopened settings the screen showed 10. The loader passed 0 to `display_amount`. Explain what happened and show the smallest fix that preserves the function’s arguments.
+
+## What went wrong
+
+The [original function](start.py) uses `return amount or fallback`. Python treats both `0` and `None` as false, so either value selects the fallback. The saved value survives loading and gets replaced when the screen decides what to display.
+
+## Proposed fix
+
+Check for the one value that means the setting is missing.
 
 ```python
 def display_amount(amount, fallback=10):
     return fallback if amount is None else amount
 ```
 
-Representative explanation: “Only None now uses the fallback. A supplied zero or negative amount is preserved. The function name, parameters and default stay the same. This was inspected as source; it was not executed.”
+| Call | Original result | Expected after the change |
+| --- | --- | --- |
+| `display_amount(0)` | 10 | 0 |
+| `display_amount(None)` | 10 | 10 |
+| `display_amount(4)` | 4 | 4 |
+| `display_amount(0, fallback=5)` | 5 | 0 |
+| `display_amount(None, fallback=5)` | 5 | 5 |
 
-Expected values by reasoning: None with the default gives 10; 0 gives 0; -2 gives -2; a supplied fallback is used only for None. These are illustrative expectations, not test output. In a real project inspect the caller/input contract before applying this pattern; do not assume all false/empty values mean the same thing. Stop at the authorized source change and explanation, with no automatic test/commit/deployment.
+The table traces the two expressions by hand. The last two calls show why the function still needs to respect the caller’s choice of fallback.

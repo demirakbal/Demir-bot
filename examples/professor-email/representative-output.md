@@ -1,11 +1,18 @@
-# Representative draft — illustrative, not sent
+# Email draft
 
-Subject: Feedback on section 2
+**Subject** — Feedback on Section 2 of my draft report
 
-Dear Professor,
+Dear Professor Ellis,
 
-I've attached my draft report. Could you let me know whether section 2 is clear?
+I’ve attached my draft report on the search experiment. I used two of the three questions to calculate the hit rate because the source didn’t contain an answer to the third.
+
+Could you let me know if Section 2 explains that choice clearly?
 
 Thank you for your time.
 
-This draft uses only the synthetic supplied facts. No signature, personal accomplishment, recipient address or deadline was invented. The example is authored source, not a recorded email-tone/runtime evaluation. No attachment was uploaded and no message was sent or saved to an external mailbox.
+Kind regards,<br>
+Demir Akbalikci
+
+---
+
+[Writing brief](brief.md) · [LinkedIn draft from the same notes](linkedin.md)
