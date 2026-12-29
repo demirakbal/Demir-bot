@@ -1,6 +1,8 @@
 # Install Demir Bot locally
 
-This guide installs [all 30 skills](skills.md) in version 2.2.0. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+This guide installs [all 30 skills](skills.md) in version 2.3.0. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+
+The optional setup survey is available in this development checkout. The clone command below installs the stable version.
 
 ## Clone the repository
 
@@ -40,6 +42,20 @@ codex plugin list --json
 ```
 
 Keep the checkout in place so the marketplace can resolve the source. Start a new session and check that Demir Bot appears in Plugins. The host controls where the icon is displayed.
+
+## Personalise Demir Bot
+
+In this development version, ask **“Set up Demir Bot”** in a new chat. Start with what you usually do in ChatGPT and what you keep having to correct. Try the suggested approach on a familiar task. Or go straight to background and goals, communication, coding, [email and LinkedIn tone](tone-setup.md), memory and learning, or testing and automation. Each [section](../plugins/demir-bot-pilot/skills/demir-bot/references/setup.md) is optional. You can start working immediately without a profile.
+
+Answer one question at a time. Try your choices in chat or approve specific changes to a private local profile. “Resume Demir Bot setup” returns to unanswered questions when the profile is accessible. Unsaved answers stay in the current conversation. Saving a preference never starts an automation or connects an account.
+
+For an offline survey on macOS or Linux with Python 3.11+, run this from the checkout. The terminal version reviews your answers without generating drafts.
+
+```sh
+python3 -B plugins/demir-bot-pilot/skills/demir-bot/tools/setup_profile.py
+```
+
+Use `--section email` to revisit one topic or `--resume` for missing answers. The helper uses [your private profile](../plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md) or an absolute `--profile` path outside Git. Only typing `save` after reviewing a section writes changes. Keep the directory private (700) and files owner-only (600).
 
 ## Choose a skill
 

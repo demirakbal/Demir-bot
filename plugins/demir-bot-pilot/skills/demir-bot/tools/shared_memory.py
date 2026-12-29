@@ -73,12 +73,13 @@ def private_dir(folder):
             and not info.st_mode & 0o077, 'Use a private directory you own (mode 700)')
 
 
-def read_private(path):
+def read_private(path, *, newline=None):
     info = path.lstat()
     require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1 and info.st_uid == os.getuid()
             and not info.st_mode & 0o077, 'Expected a private regular file (mode 600)')
     require(info.st_size <= LIMIT, 'Memory file too large')
-    return path.read_text(encoding='utf-8')
+    with path.open(encoding='utf-8', newline=newline) as source:
+        return source.read()
 
 
 def load(path, scope):

@@ -2,7 +2,7 @@
 
 A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
-[Install 2.2.0](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
+[Install 2.3.0](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
 ## Why I built it
 
@@ -28,6 +28,8 @@ The optional [command-line launcher](docs/skills.md#preview-a-choice) previews w
 1. [Clone the repository](docs/installation.md#clone-the-repository) in a terminal.
 2. Follow the [installation guide](docs/installation.md#install-in-your-regular-codex-environment) or [try an isolated installation](docs/installation.md#try-an-isolated-installation).
 3. Start a new Codex session and try the [first request](docs/installation.md#choose-a-skill).
+
+**Optional setup** · Ask “Set up Demir Bot” to [tailor replies to your usual tasks](docs/installation.md#personalise-demir-bot). For example, ask for hints on coursework and complete fixes at work. You can also start with “Set up my email tone” and skip the rest.
 
 ## Pick up where you left off
 

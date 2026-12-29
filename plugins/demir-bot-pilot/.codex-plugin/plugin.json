@@ -1,6 +1,6 @@
 {
   "name": "demir-bot-pilot",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Demir Bot workflow coordinator and 29 specialist skills for coding, learning, research and writing.",
   "author": {
     "name": "Local developer"
@@ -13,7 +13,7 @@
     "developerName": "Local developer",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "Use $demir-bot-pilot:demir-bot for this task, preserving my scope and opt-in testing preferences.",
+    "defaultPrompt": "Use $demir-bot-pilot:demir-bot to set up my preferences. Let me pick a section or skip setup.",
     "logo": "./demir-bot.png",
     "composerIcon": "./demir-bot.png"
   }

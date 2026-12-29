@@ -42,6 +42,19 @@ RULES = [
 ]
 
 
+SETUP = 'demir-bot/references/setup.md'
+
+
+def setup_request(text):
+    return re.match(
+        r'^(?:(?:please|to|can you|could you) )?(?:(?:set up|setup|configure|personalize|personalise) '
+        r'(?:(?:my )?demir bot(?=$|[.,!?]| (?:for me|preferences|profile|setup)\b)|'
+        r'(?:my )?(?:email|linkedin) (?:tone|style|voice)\b|my (?:personal |writing )?preferences\b)'
+        r'|(?:(?:start|resume|continue|run|open|take|edit|update|skip) (?:the |my )?)?'
+        r'(?:demir bot (?:setup|onboarding|survey)|(?:email|linkedin) (?:tone |style )?survey)\b)',
+        text.strip().casefold())
+
+
 def select(prompt):
     if not prompt.strip():
         raise ValueError('Provide a task')
@@ -70,7 +83,9 @@ def select(prompt):
                        r'|\b(?:monitor|watch|check for drift in)\b.{0,48}\b(?:demir bot|plugin installation|'
                        r'upstream files?|plugin drift)\b'
                        r'|\b(?:pause|resume|disable|enable|stop|review)\b.{0,35}\b(?:demir bot|plugin) monitor\b')
-        if re.search(maintenance, text):
+        if setup_request(text):
+            name, guide = 'demir-bot', SETUP
+        elif re.search(maintenance, text):
             name = 'demir-bot'
             guide = 'demir-bot/references/capability-maintenance.md'
         elif re.search(learning, text):
@@ -87,6 +102,8 @@ def select(prompt):
         if not name:
             return dict(skill=None, reason='no match', prompt=prompt)
         reason, body = 'task match', prompt
+    if explicit and name in ('demir-bot', 'personal-writing') and setup_request(body):
+        guide = SETUP
     if not (ROOT/name/'SKILL.md').is_file() or (guide and not (ROOT/guide).is_file()):
         raise ValueError('Missing workflow file for '+name)
     note = ' Apply the guide '+guide+' within this workflow.' if guide else ''

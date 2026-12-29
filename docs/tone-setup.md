@@ -6,33 +6,13 @@ You can try the surveys in one conversation without saving anything. The example
 
 ## Start here
 
-Copy this request with either survey below. Use both surveys if you want two profiles.
-
-> Ask me the survey questions one at a time. Let me choose an option, combine options or give my own answer. Then write two short drafts using the same sample facts and ask which feels more like me. Summarise my preferences for this channel. Show me the proposed profile and wait for approval before saving anything. Do not send or publish.
+Ask **“Set up my email tone”** or **“Start the LinkedIn tone survey”**. Each [built-in survey](../plugins/demir-bot-pilot/skills/demir-bot/references/setup.md#4a-email) has six questions. Choose an option, combine answers or write your own. Skip anything you like.
 
 ## Email survey
-
-| Question | A | B | C |
-| --- | --- | --- | --- |
-| Who receives most of these emails? | Lecturers | Colleagues | Recruiters |
-| How should the message open? | Ask directly | Give a sentence of context | Start with a personal greeting |
-| How formal should it sound? | Formal | Friendly and professional | Conversational |
-| How much detail belongs in the body? | One short paragraph | Two short paragraphs | Bullets for multiple requests |
-| How should it end? | Direct question | Suggested next step | Brief thanks |
-| Which sign-off do you prefer? | Kind regards | Best | Choose by recipient |
 
 Try a draft with this situation. You have attached a report and want feedback on whether the methods section explains the dataset clearly. Ask for the same email to a lecturer and a teammate. Refine the differences in greeting, length and closing.
 
 ## LinkedIn survey
-
-| Question | A | B | C |
-| --- | --- | --- | --- |
-| Who are you writing for? | Engineers | Recruiters | A mixed audience |
-| What should lead the post? | A problem | A result | A personal observation |
-| How technical should it be? | Plain language | One implementation detail | A deeper trade-off |
-| What should the post sound like? | Reflective | Direct | Enthusiastic |
-| Which format feels natural? | Short paragraphs | A story with one takeaway | A short list |
-| How should it close? | A lesson learned | An open question | A link to the project |
 
 Try a draft about a scanner that used to treat timeouts as unknown products. The new design offers a retry after a timeout and manual entry after a confirmed miss. Ask for two openings and choose one. Keep any performance claims out unless you have measurements.
 

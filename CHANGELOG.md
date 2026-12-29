@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.0 · 29 December 2026
+
+- Added [optional setup](docs/installation.md#personalise-demir-bot) with six topics, separate writing styles and an offline questionnaire that can resume from approved answers.
+
 ## 2.2.0 · 29 December 2026
 
 - [Local maintenance](plugins/demir-bot-pilot/skills/demir-bot/references/capability-maintenance.md#local-monitor) checks selected installations, local files and dated evidence. It keeps a private inbox and can export a macOS schedule.

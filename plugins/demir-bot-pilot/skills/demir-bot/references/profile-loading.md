@@ -2,7 +2,7 @@
 
 Resolve an explicitly supplied profile directory first, then a configured DEMIR_BOT_PROFILE_DIR, otherwise `demir-bot-private` under the current CODEX_HOME (default `~/.codex`). These are path conventions; use the actual host/home, never another user's absolute path. Do not search other users' profiles or enumerate environment secrets. Explicit task instructions override saved preferences.
 
-For cross-surface project/Space/Page context, use [Documentation Officer consistency checks](../../documentation-and-adrs/SKILL.md#documentation-officer-consistency-checks) for canonical-source ownership; do not assume shared visibility or migrate private context. Read preferences.md once when using the coordinator; load only relevant files thereafter: facts.md for approved personal claims and restrictions, tones/<channel>.md for channel voice, projects.md for project context, capabilities.md for operation-specific evidence, local-setup.md for local commands and cloud deferrals. On updates write the canonical private file, not a copy in the skill. If absent or inaccessible, use current user context; do not infer Demir's identity, biography, accounts or tone for a different user, or create a profile without authorization.
+For cross-surface project/Space/Page context, use [Documentation Officer consistency checks](../../documentation-and-adrs/SKILL.md#documentation-officer-consistency-checks) for canonical-source ownership; do not assume shared visibility or migrate private context. Read preferences.md once when using the coordinator. Apply only the defaults that match the current task. Never treat a preference as permission. Then load only relevant files thereafter: facts.md for approved background, usual tasks, goals and restrictions when relevant, tones/<channel>.md for channel voice, projects.md for project context, capabilities.md for operation-specific evidence, local-setup.md for local commands and cloud deferrals. On updates write the canonical private file, not a copy in the skill. If absent or inaccessible, use current user context; do not infer Demir's identity, biography, accounts or tone for a different user, or create a profile without authorization.
 
 The private profile is outside skill packages and their QMD collection. Never bundle it, follow its pointers into an export, index it, upload it or migrate it to cloud as part of plugin packaging. Keep local directories owner-only and files owner-readable/writable. This boundary is a storage convention, not encryption or enforced multi-user isolation. Backups and old indexes may still contain historical copies; do not claim removal from them without evidence.
 
@@ -10,7 +10,7 @@ The development source keeps all 30 skills as sibling directories under skills/.
 
 Authorized future package edits target the local source plugin identified in the private capability record, not a generated plugin cache. Preserve rollback and use the supported local-plugin update/reinstall flow only when requested. Do not change standalone copies or export private data as an incidental part of a pilot update. Public redistribution and license compatibility require separate review.
 
-For explicitly requested profile setup, use [minimal private onboarding](#minimal-private-profile-onboarding). Its synthetic templates are optional and must never replace existing user data or create a profile without authorization.
+For explicitly requested profile setup, start with [interactive setup](setup.md) and apply [private onboarding](#minimal-private-profile-onboarding) when saving. Its synthetic templates are optional and must never replace existing user data or create a profile without authorization.
 
 ## Minimal private-profile onboarding
 
@@ -46,7 +46,7 @@ Do not fill placeholders from a guessed home directory, another user's installat
 
 Reuse capability-maintenance.md's canonical inspect/revise/forget/rollback contract. Preserve a private scoped pre-edit version for authorized ordinary changes where permitted, without copying unrelated facts. A request to erase a rule must not create a new backup containing it by default. Keep backup locators/retention in their existing private owner. Source rollback, installed-cache refresh, index removal and cloud deletion are different operations with separate evidence.
 
-Acceptance example: a user approves one project-specific brevity preference; save that rule at its private owner without inventing a biography or overwriting email tone. Missing/inaccessible profiles fall back to current supplied facts and report material gaps. No-action case: plugin installation or a one-time response correction does not silently create a persistent profile. This item saves synthetic onboarding guidance only; no private directory, personal preference, backup, account or environment setting was changed.
+Acceptance example: a user approves one project-specific brevity preference; save that rule at its private owner without inventing a biography or overwriting email tone. Missing/inaccessible profiles fall back to current supplied facts and report material gaps. No-action case: plugin installation or a one-time response correction does not silently create a persistent profile.
 
 ## Personal context: compatibility entrypoint
 
