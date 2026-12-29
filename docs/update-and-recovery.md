@@ -4,6 +4,10 @@
 
 Run `codex plugin list --json`. Record the current version, marketplace and source path. Check for local edits and retain a copy of the last working revision. Keep private profiles and queues outside the source checkout.
 
+## Moving to 2.2.0
+
+Refresh the plugin using your existing marketplace. [Feedback suggestions](../plugins/demir-bot-pilot/skills/demir-bot/references/learning-proposals.md#conversation-mode) and [maintenance checks](../plugins/demir-bot-pilot/skills/demir-bot/references/capability-maintenance.md#local-monitor) are optional. No profile migration or automatic activation runs. Before switching versions, pause any monitor and remove its host schedule. Keep the approved private state and proposal files outside the checkout. Use the previous checkout and reinstall from its marketplace to roll back.
+
 ## Moving to 2.1.0
 
 Refresh the plugin using your existing marketplace. [Shared memory](../plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) is optional. Your old profiles stay in place. There is no automatic migration or account connection.

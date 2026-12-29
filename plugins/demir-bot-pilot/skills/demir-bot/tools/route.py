@@ -66,7 +66,14 @@ def select(prompt):
                     r'|\blearn from (?:my |this |these )?(?:feedback|corrections?)\b'
                     r'|\b(?:review|revise|postpone|reject|approve|undo|save|apply) (?:the |my )?'
                     r'(?:(?:learning|preference) proposal\b|p-\d{8}-\d{3}\b)')
-        if re.search(learning, text):
+        maintenance = (r'\b(?:demir bot |plugin )?(?:maintenance monitor(?:ing)?|automatic maintenance)\b'
+                       r'|\b(?:monitor|watch|check for drift in)\b.{0,48}\b(?:demir bot|plugin installation|'
+                       r'upstream files?|plugin drift)\b'
+                       r'|\b(?:pause|resume|disable|enable|stop|review)\b.{0,35}\b(?:demir bot|plugin) monitor\b')
+        if re.search(maintenance, text):
+            name = 'demir-bot'
+            guide = 'demir-bot/references/capability-maintenance.md'
+        elif re.search(learning, text):
             name = 'demir-bot'
             guide = 'demir-bot/references/learning-proposals.md'
         elif re.search(memory_action + r'.{0,100}\bshared memory\b', text):

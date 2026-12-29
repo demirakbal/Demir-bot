@@ -1,11 +1,13 @@
 # Install Demir Bot locally
 
-This guide installs [all 30 skills](skills.md) in version 2.1.0. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+This guide installs [all 30 skills](skills.md) in version 2.2.0. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+
+This is the development branch for 2.2.0. The [stable installation guide](https://github.com/demirakbal/Demir-bot/blob/main/docs/installation.md) follows the default branch.
 
 ## Clone the repository
 
 ~~~sh
-git clone https://github.com/demirakbal/Demir-bot.git
+git clone --branch codex/approval-learning https://github.com/demirakbal/Demir-bot.git
 cd Demir-bot
 ~~~
 

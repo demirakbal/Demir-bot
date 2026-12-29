@@ -25,7 +25,60 @@ For each entry use: capability/type; environment/location/provider; installed; a
 
 ## Bounded maintenance and monitoring — item 064
 
-This is guidance for a later explicitly activated monitor, not a watcher or scheduler implementation. Existing helpers remain on-demand programs; their installation or this source edit starts nothing. Use a supported host scheduling/event mechanism only when activation is requested for a named responsibility. If no suitable runtime is available, report the dependency; do not create a daemon, cron substitute, worker loop or background promise. Monitoring does not authorize delegation under item 062.
+### Local monitor
+
+The [monitor](../tools/monitor.py) runs one check at a time on macOS or Linux with Python 3.11+. Installing Demir Bot starts nothing. A user can run checks manually or ask their host scheduler to call `tick`. The monitor records changes in a private local inbox and suggests a next step. It never edits the files it checks, contacts providers, sends email or reinstalls a plugin.
+
+For example, “Watch this plugin installation for a week and tell me if it differs from my checkout.” Confirm the exact source and installation, private state location, interval, expiry, run and time limits and notification choice before enabling. Reuse an existing monitor for the same resources. Use a stable, trusted copy of the tool outside the installed cache. Stop the schedule before moving or updating it.
+
+#### Prepare a check
+
+Run from the repository root. Set `INSTALLED` to the selected installed plugin directory and `UNTIL` to the agreed future timestamp with a UTC offset. The example uses up to 28 checks at six-hour intervals. Substitute the approved limits. Use a new owner-only state directory outside Git, the plugin and any search index.
+
+```sh
+STATE="$HOME/.demir-bot-monitor"
+mkdir -m 700 "$STATE"
+monitor() {
+  python3 -EB plugins/demir-bot-pilot/skills/demir-bot/tools/monitor.py --state "$STATE" "$@"
+}
+monitor prepare --source "$(pwd -P)/plugins/demir-bot-pilot" \
+  --installed "${INSTALLED:?select an installed plugin root}" \
+  --interval-minutes 360 --max-runs 28 --timeout-seconds 30 \
+  --until "${UNTIL:?set a future ISO timestamp with timezone}"
+monitor status
+```
+
+Supply resolved absolute paths. Choose only the relevant inputs.
+
+| Selection | What the monitor checks |
+| --- | --- |
+| `--source DIR` | Changes to that plugin tree and disagreement between manifests. With `--installed DIR`, checks for missing, extra or changed files between the two trees. |
+| `--upstream-root DIR --file PATH` | Changes to downloaded local files. Repeat `--file` for up to 100 relative paths. |
+| `--providers FILE --stale-days N` | Changes in [supplied service summaries](installation-doctor.md#on-demand-local-status-dashboard) and age thresholds. Updating a date alone stays quiet within the same freshness category. |
+| `--source DIR --qmd-evidence FILE --stale-days N` | Whether a [supplied index snapshot](installation-doctor.md) matches the plugin and whether the evidence is old. |
+| `--mac-notify` | Optional generic local banner on macOS. Obtain approval for this channel before adding it. The private inbox works without it. |
+
+#### Run and review
+
+After explicit activation, run `monitor enable --confirm` and `monitor tick`. A healthy first check establishes the baseline quietly. An existing mismatch produces a warning immediately. Use `monitor status` for the last successful observation, pending count and run budget. Times in this output are Unix seconds. Use `monitor events` to read the inbox, then `monitor ack EVENT_ID` to remove a reviewed entry. Acknowledgment neither repairs a problem nor clears the baseline.
+
+Each plan permits 1–200 attempts, intervals of 1–43,200 minutes, and 1–300 seconds of observation time up to the interval. Missed intervals coalesce. A failed or interrupted observation blocks the monitor and preserves the previous baseline. Resolve the cause and explicitly resume. An exhausted or expired plan cannot restart. Changed resources or limits require a new private directory and baseline after retiring the old plan.
+
+#### Optional macOS schedule
+
+`monitor launchd` prints a LaunchAgent property list using the current interpreter and script. It does not register a job. Only after scheduling is approved, export it to a new file, inspect it and register it in the current login session.
+
+```sh
+JOB="$STATE/maintenance.plist"
+( set -C; monitor launchd > "$JOB" ) &&
+  plutil -lint "$JOB"
+```
+
+Read the generated arguments and label before running `launchctl bootstrap "gui/$(id -u)" "$JOB"`. Verify registration with `launchctl print "gui/$(id -u)/$(plutil -extract Label raw "$JOB")"`. A registered job still needs an enabled monitor. A job registered from this private folder lasts for the login session. On Linux, an existing authorized scheduler can invoke the same absolute Python command with `--state DIR tick`.
+
+For a pause or stop, run `monitor pause --confirm` or `monitor disable --confirm` and remove the registered job with `launchctl bootout "gui/$(id -u)" "$JOB"`. Verify both the local status and the host job. The control waits for the current locked check to finish. A paused or blocked monitor needs `monitor resume --confirm` and, if removed, separate job registration. Disable is terminal. Remove the job at expiry or budget exhaustion as well.
+
+The state file contains the selected paths, limits, fingerprints and pending events. Keep it private. Pending events survive banner failures, pauses and shutdown. A submitted banner indicates only that macOS accepted the request. Unconfirmed banners never retry automatically. Remove retained state only when authorized.
 
 ### Select resources and evidence
 
@@ -37,13 +90,13 @@ This is guidance for a later explicitly activated monitor, not a watcher or sche
 | Existing supplied QMD evidence | Installation doctor's optional evidence input | Compare the supplied snapshot only; live index freshness and collection coverage remain unverified. No retrieval query, indexing or scope expansion is implied. |
 | Approved notification event state | [Notification delivery](plugin-routes.md#explicit-notifications-and-deduplication), `tools/notification_ledger.py` | Deduplicates reservations/outcomes; it does not detect changes, send messages or grant approval. Initializing the ledger writes a database and needs its own authorized private destination. |
 
-Honor each helper's existing file/type/size limits. Never broaden from named roots to home directories, private profiles, credentials, conversation history or adjacent projects. Provider polling needs a separately selected supported read operation and its actual access; none of these helpers supplies it. Do not execute a helper to validate this guidance.
+Honor each helper's existing file/type/size limits. Never broaden from named roots to home directories, private profiles, credentials, conversation history or adjacent projects. Provider polling needs a separately selected supported read operation and its actual access; none of these helpers supplies it.
 
 ### Define activation before scheduling
 
 Record the task's resource allowlist and exclusions, observation method, baseline and freshness rules, event/cadence and timezone, end/expiry condition, responsible owner, notification destination/payload authority, limits, repair scope and stop/disable path in the existing authorized task or automation record. Reuse an existing matching monitor rather than creating a duplicate. Resolve missing choices before dependent activation; do not invent a cadence or perpetual responsibility. Distinguish prepared, enabled, paused, disabled, expired and blocked from an observed successful run.
 
-If durable monitoring is requested, use an approved private state location outside Git, the plugin and QMD. Keep only necessary resource identifiers, scope revision, successful baseline fingerprints, observation times, actionable transition IDs, failure state and pending/delivered notification references. Agree retention and deletion; hashes can still be sensitive. No store is created by this guidance. Baseline, monitor state and delivery state are separate: notification failure must not lose an actionable event, and a failed observation must not replace the last successful baseline. Changed scope starts a labelled new baseline, not an inferred deletion alert. A first observation establishes a baseline unless an explicitly selected invariant is already violated.
+If durable monitoring is requested, use an approved private state location outside Git, the plugin and QMD. Keep only necessary resource identifiers, scope revision, successful baseline fingerprints, observation times, actionable transition IDs, failure state and pending/delivered notification references. Agree retention and deletion; hashes can still be sensitive. Use one private state directory per plan. Baseline, monitor state and delivery state are separate: notification failure must not lose an actionable event, and a failed observation must not replace the last successful baseline. Changed scope starts a labelled new baseline, not an inferred deletion alert. A first observation establishes a baseline unless an explicitly selected invariant is already violated.
 
 ### Meaningful change and notification
 
@@ -63,7 +116,7 @@ On a user stop/disable request, stop new work and use the supported host control
 
 Preserve necessary pending-operation evidence under the agreed retention rules; do not delete history or reset failed/uncertain delivery state as an automatic cleanup. Resume only with applicable authority after reconciling pending operations, resource/scope changes, remaining limits and expired permissions. Do not replay missed repairs or messages automatically. No time passage, account reset or parent-session restart supplies activation authority.
 
-Report guidance saved, actual runtime configured, successful observations, confirmed notifications and repairs separately. Helper execution, scheduling, persistence, deduplication/concurrency, disable behavior and delivery remain unverified until separately exercised within scope. After this implementation recommend a bounded verification step without running it.
+Report guidance saved, actual runtime configured, successful observations, confirmed notifications and repairs separately. A successful local check does not establish that the host scheduled it or that a user saw the banner.
 
 ## Selective skill maintenance
 

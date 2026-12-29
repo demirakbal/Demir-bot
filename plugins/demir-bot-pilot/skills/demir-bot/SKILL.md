@@ -1,6 +1,6 @@
 ---
 name: demir-bot
-description: "Use for explicit Demir Bot requests, shared memory, learning from user corrections, substantive code changes and coordination across workflows. Skip routine standalone questions."
+description: "Use for explicit Demir Bot requests, shared memory, learning from user corrections, plugin maintenance monitoring, substantive code changes and coordination across workflows. Skip routine standalone questions."
 ---
 
 # Demir Bot
@@ -10,6 +10,8 @@ Read [profile loading](references/profile-loading.md) and available private pref
 For explicit shared memory setup, save, recall, correction or removal, follow [shared memory](references/shared-memory.md). Use only the selected private store and scope. No automatic transfer.
 
 For requests to learn from feedback or manage a proposed preference, use [approval-based learning](references/learning-proposals.md#conversation-mode). When the user enables suggestions for this conversation, check direct corrections as they arrive. Propose at most one relevant change alongside the requested work. Never use a suggestion as an active rule. Stop when asked or when the conversation ends.
+
+For Demir Bot installation monitoring, upstream file checks or monitor controls, use [local maintenance](references/capability-maintenance.md#local-monitor). Setup, scheduling, notifications and repairs are separate decisions. Never start a monitor just because the plugin is installed.
 
 ## Decide and continue
 

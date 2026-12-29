@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "demir-bot-pilot",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Demir Bot workflow coordinator and 29 specialist skills for coding, learning, research and writing.",
   "author": {
     "name": "Local developer"

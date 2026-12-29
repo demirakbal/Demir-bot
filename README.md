@@ -2,7 +2,7 @@
 
 A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
-[Install 2.1.0](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
+[Try the 2.2.0 candidate](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
 ## Why I built it
 
@@ -32,6 +32,11 @@ The optional [command-line launcher](docs/skills.md#preview-a-choice) previews w
 ## Pick up where you left off
 
 Ask Demir Bot to remember a project decision and recall it in a later session. [Shared memory](plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) is optional. Use your own private ChatGPT Library across supported clients or keep notes in a private local folder. Installing the plugin creates no notes and connects no accounts.
+
+## Optional workflows
+
+- **[Learn from feedback](plugins/demir-bot-pilot/skills/demir-bot/references/learning-proposals.md#conversation-mode).** Ask Demir Bot to notice repeated corrections during a conversation. Review the proposed preference before saving it.
+- **[Monitor an installation](plugins/demir-bot-pilot/skills/demir-bot/references/capability-maintenance.md#local-monitor).** Compare the installed plugin with your checkout on a schedule you choose. Read a local alert when files differ or a check fails.
 
 ## Optional integrations
 
