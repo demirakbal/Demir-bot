@@ -4,48 +4,57 @@ This inventory links the actual reference files and retained notices. Private pr
 
 ## Project documentation
 
-- [All 30 skills with example requests](docs/skills.md)
-- [Worked examples and shortcut migration](docs/workflows.md)
-- [Design credits for 20 projects](docs/credits.md)
+### Getting started
 
-- [Email and LinkedIn tone surveys](docs/tone-setup.md)
-- [Buffer setup](docs/buffer.md), [Python client](examples/buffer_publisher.py) and [offline tests](examples/test_buffer_publisher.py)
-- [Visual learning](docs/youtube-learning.md), [silent clip](examples/visual-check.mp4) and [offline Gemini checks](examples/test_gemini_video.py)
-
+- [Download and first use](docs/download-and-first-use.md)
 - [Installation](docs/installation.md)
 - [Everyday usage](docs/usage.md)
 - [Update and recovery](docs/update-and-recovery.md)
 - [Troubleshooting](docs/troubleshooting.md)
-- [Git/GitHub recipes](docs/git-recipes.md)
+- [Local documentation browser](docs/index.html)
+- [Workflow diagram](docs/how-it-works.md)
+
+### Skills and examples
+
+- [All 30 skills with example requests](docs/skills.md)
+- [Worked examples](docs/workflows.md) and [previous shortcuts](docs/update-and-recovery.md#update-older-shortcuts)
 - [Workflow cookbook](docs/cookbook.md)
+- [Git/GitHub recipes](docs/git-recipes.md)
 - [Synthetic examples](examples/README.md)
+- [Email and LinkedIn tone surveys](docs/tone-setup.md)
+- [Buffer setup](docs/buffer.md), [Python client](examples/buffer_publisher.py) and [offline tests](examples/test_buffer_publisher.py)
+- [Visual learning](docs/youtube-learning.md), [silent clip](examples/visual-check.mp4) and [offline Gemini checks](examples/test_gemini_video.py)
+- Project-scoped native profiles, outside the installed plugin package: [Coding](.codex/agents/demir_coding.toml), [Research](.codex/agents/demir_research.toml), [University](.codex/agents/demir_university.toml), [Career](.codex/agents/demir_career.toml). These are saved definitions; no native discovery or worker run is claimed.
+
+### Contributing
+
 - [Contributor/maintainer guide](CONTRIBUTING.md)
 - [Security reporting](SECURITY.md)
 - [Collaboration](docs/collaboration.md)
 - [Community](docs/community.md)
 - [Conduct](CODE_OF_CONDUCT.md)
 - [Optional CI example](docs/ci/README.md)
-- [Local documentation browser](docs/index.html)
-- [Workflow diagram](docs/how-it-works.md)
-- [Release acceptance/recovery](docs/release-acceptance.md)
-- [October source review](docs/source-review.md)
-- [Download and first use](docs/download-and-first-use.md)
-- [Existing website alignment](docs/website-plan.md)
-- [Video scripts/storyboard](docs/video-plan.md)
-- [Adoption/channel drafts](docs/adoption-plan.md)
-- [Preliminary legal preparation](docs/legal-preparation.md)
 
-- [Versioning and release management](docs/release-management.md)
+### Releases and dependencies
+
 - [Changelog](CHANGELOG.md)
-
+- [Versioning and release management](docs/release-management.md)
+- [Release acceptance/recovery](docs/release-acceptance.md)
 - [Dependency and support matrix](docs/support-matrix.md)
 - [Source and dependency records](docs/supply-chain.md)
 - [Licensing and redistribution decision](docs/licensing.md)
+- [Design credits for 20 projects](docs/credits.md)
+- [Preliminary legal preparation](docs/legal-preparation.md)
+
+### Plans and historical records
 
 - [Product roadmap](docs/roadmap.md)
 - [Detailed engineering plan, October 2026](docs/roadmap/demir-bot-master-roadmap.md)
 - [September roadmap PDF snapshot](docs/roadmap/demir-bot-master-roadmap.pdf) — predates the October Markdown revision.
-- Project-scoped native profiles, outside the installed plugin package: [Coding](.codex/agents/demir_coding.toml), [Research](.codex/agents/demir_research.toml), [University](.codex/agents/demir_university.toml), [Career](.codex/agents/demir_career.toml). These are saved definitions; no native discovery or worker run is claimed.
+- [October source review](docs/source-review.md)
+- [Existing website alignment](docs/website-plan.md)
+- [Video scripts/storyboard](docs/video-plan.md)
+- [Adoption/channel drafts](docs/adoption-plan.md)
 
 ## agent-configuration-review
 

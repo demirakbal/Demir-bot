@@ -6,7 +6,7 @@ These storyboards describe proposed recordings. Use a disposable checkout, ficti
 
 | Time | Show | Explain |
 | --- | --- | --- |
-| 0–10 s | The barcode scanner request from the [README](../README.md) | A single feature request can hide several failure cases. |
+| 0–10 s | The [barcode scanner request](../examples/barcode-scanner/walkthrough.md#request) | A single feature request can hide several failure cases. |
 | 10–25 s | The unknown-product and timeout scenarios | A confirmed miss calls for manual entry. A timeout calls for a retry. |
 | 25–40 s | The acceptance criteria beside each case | Each user action has an outcome a reviewer can check. |
 | 40–55 s | The [routing table](../plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) | Show how one coordinator selects from 29 specialists. |

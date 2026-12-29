@@ -2,18 +2,7 @@
 
 The [public plugin](../plugins/demir-bot-pilot/) includes 30 skills. Development priorities focus on how reliably those skills work together across projects.
 
-[Explore workflows and update old shortcuts](workflows.md) · [See the design credits](credits.md)
-
-## Available today
-
-| Area | What you can explore |
-| --- | --- |
-| Skill selection | [Preview an example for each specialist](skills.md) with the local launcher. |
-| Software engineering | [Trace a feature](../README.md#example-workflow--adding-a-barcode-scanner) from requirements to a testable design. |
-| Research and coursework | Compare papers, plan assignments and [study a video](youtube-learning.md) using timestamps and visual evidence. |
-| Personal writing | [Calibrate email and LinkedIn separately](tone-setup.md) using sample drafts. |
-| Publishing | [Run a standalone Python example](buffer.md) with local approval, SQLite and a Buffer GraphQL client. |
-| Installation | [Install locally](installation.md), compare the source and installed files, or [add the animated pet](../README.md#install-the-optional-pet). |
+[Skill catalogue](skills.md) · [Worked examples](workflows.md) · [Design credits](credits.md)
 
 ## Next priorities
 

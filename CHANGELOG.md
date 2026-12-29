@@ -10,7 +10,7 @@
 
 - Added seven workflows with local examples for retrieval evaluation, visual debugging, demonstration requirements, repository guides, scientific figures, project walkthroughs and interactive lessons.
 - Added an optional [local launcher](docs/skills.md#preview-a-choice), citation and blind review tools, adaptive study sessions, chart checks, draft skill generation and optional PDF and video exports.
-- Consolidated five entry points into the coordinator, assignment planner and personal writing. See the [replacement names](docs/workflows.md#update-older-shortcuts).
+- Consolidated five entry points into the coordinator, assignment planner and personal writing. See the [replacement names](docs/update-and-recovery.md#update-older-shortcuts).
 - Updated trigger descriptions, checks, test packets and both manifests. The package now exposes 30 skills.
 - Recorded [20 design references](docs/credits.md) and preserved existing upstream notices.
 

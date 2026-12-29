@@ -21,7 +21,7 @@ The [coordinator](../plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) identifi
 
 A settings screen replaces a valid value of zero with the default. If the user asks for an explanation, the assistant can trace the condition that treats zero as missing. If the user asks for a fix and tests, it can also change the condition and check both zero and missing input. The source is the same in both cases. The requested outcome determines which steps belong in the response.
 
-[Follow the worked example](../examples/zero-default/walkthrough.md) or [explore the barcode scanner workflow](../README.md#example-workflow--adding-a-barcode-scanner).
+[Follow the worked example](../examples/zero-default/walkthrough.md) or [explore the barcode scanner workflow](../examples/barcode-scanner/walkthrough.md).
 
 ## Where each part lives
 

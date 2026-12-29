@@ -1,30 +1,23 @@
 # Everyday use
 
-Start with an outcome, the material to use and any limits that matter. You can name a specialist directly or let the [coordinator](how-it-works.md) choose one.
+A useful request tells Demir Bot what you want back, which material to use and where to stop.
 
-[Find a specialist by task](skills.md) or [preview the local launcher](skills.md#preview-a-choice). Use a named shortcut when you need a specific workflow.
+## Write a request
 
-## Requests to try
+> Review the second exercise in my submission against the attached rubric. Point out the first prohibited function and explain the rule it breaks. Leave the code unchanged.
 
-| Goal | Example |
-| --- | --- |
-| Understand code | “Trace what happens when this function receives zero. Show the branch that returns the default. Leave the file unchanged.” |
-| Plan a feature | “Interview me about timetable imports. Ask about rescheduled lectures before writing acceptance criteria.” |
-| Review coursework | “Compare my solution with the attached rubric. Flag any prohibited functions and missing files.” |
-| Study a lecture | “At 12:40, explain how the diagram changes. Distinguish the annotations on screen from the lecturer’s explanation.” |
-| Compare sources | “Compare the datasets in these two papers. Which difference most affects the conclusion?” |
-| Draft a message | “Use the attached notes to write a short email to my supervisor. Ask one clear question and leave it as a draft.” |
+The exercise sets the scope, the rubric supplies the rule and the final sentence limits the work to review. A request to fix the function or run its tests would give the assistant a different task.
 
-## Choose the scope
+## Choose a workflow
 
-“Explain the bug”, “fix the bug” and “fix it and run the existing tests” request different outcomes. For several changes, list them in order and say when you want updates. A task runs in the active session.
+Use the [catalogue](skills.md) to find a specialist or ask the [coordinator](how-it-works.md) to choose one. When several outcomes are possible, specify which one you need first. The same recording could support a bug report, a feature brief or a tutorial.
 
-## Personalise the result
+## Set preferences
 
-Use [separate tone surveys](tone-setup.md) to establish writing preferences. A request to change one draft applies to that draft. Ask explicitly to save a rule for future conversations.
+Use the [email and LinkedIn surveys](tone-setup.md) to choose a voice for each audience. Say whether an edit applies to this draft alone or should become a preference for future work.
 
-## Work with connected tools
+## Control external actions
 
-Use [the support matrix](support-matrix.md) to check which tools a workflow needs. For a live action, specify the destination, exact content and timing. For example, drafting a post and submitting it to [Buffer](buffer.md) are separate steps.
+A request to draft a post ends with a draft. For an approved submission, specify the exact content, destination and timing. The [Buffer guide](buffer.md) explains how the client records approval and handles an uncertain delivery.
 
-[More examples](cookbook.md) · [Git workflows](git-recipes.md) · [Video walkthroughs](youtube-learning.md)
+[Example requests](cookbook.md) · [Connected tools](support-matrix.md)

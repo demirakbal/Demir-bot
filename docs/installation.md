@@ -1,10 +1,10 @@
 # Install Demir Bot locally
 
-Version 2.0.1 includes 30 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual YouTube learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
+This guide installs [all 30 skills](skills.md) in version 2.0.1. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
 
 ## Install in your regular Codex environment
 
-Start with a [fresh clone](download-and-first-use.md). You need a Codex CLI with local marketplace support. If your marketplace already points to this plugin, follow [Use an existing marketplace](#use-an-existing-marketplace) instead.
+Start with a [fresh clone](download-and-first-use.md). If your marketplace already points to this plugin, follow [Use an existing marketplace](#use-an-existing-marketplace).
 
 Run this block from the repository root. It creates a local marketplace called `demir-bot-local` in this checkout and stops if a marketplace file already exists.
 
@@ -40,9 +40,9 @@ Start a new session and choose Demir Bot from the plugin picker. For a specific 
 
 The expected page fell outside the two results supplied to the model. The first place to investigate is ranking. To check whether Codex used the specialist, inspect the session’s skill activity. A correct answer alone cannot establish that.
 
-To choose from a plain-language request, [preview a route](skills.md#preview-a-choice) locally before using Codex.
+You can also [preview a choice in the local launcher](skills.md#preview-a-choice) without a project file. Codex controls automatic selection in regular chats. Execution Details requires an explicit request.
 
-The [optional launcher](../plugins/demir-bot-pilot/skills/demir-bot/references/automatic-selection.md) can choose a workflow without a project file. Codex controls automatic selection in ordinary chats. Execution Details is available only on explicit request. If your project uses an AGENTS.md file, you can add this optional instruction to encourage selection for the whole project.
+To give Codex a project-wide preference, you can add the following guidance to your `AGENTS.md` file.
 
 > For a substantive task, choose the most specific installed Demir Bot skill for the requested outcome. Read its SKILL.md before answering. Use the Demir Bot coordinator for work spanning multiple skills. Skip skills for routine questions. If the selected skill is unavailable, say so briefly and continue within the request. Never treat a skill as permission to run tests, publish, spend, change a profile or access private data.
 

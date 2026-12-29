@@ -11,12 +11,13 @@ The public plugin lives in [plugins/demir-bot-pilot](../plugins/demir-bot-pilot/
 
 ## Choose a starting point
 
-- **Preview selection offline.** The [launcher example](skills.md#preview-a-choice) shows the prompt and chosen skill before any model call.
-- **Explore the architecture.** Read the [coordinator](../plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) and follow a request through the [routing table](../plugins/demir-bot-pilot/skills/demir-bot/references/routes.md).
-- **Try the plugin.** Follow the [local installation guide](installation.md). A clone gives you the files. Codex needs a marketplace entry to discover and install the plugin.
-- **Check compatibility.** Review the [support matrix](support-matrix.md) for client and optional provider requirements.
-
-- **Add the optional pet.** Follow the [pet instructions](../README.md#install-the-optional-pet) to install the animated companion independently of the plugin.
+| Goal | Next step |
+| --- | --- |
+| See how the plugin works | [Trace a request](how-it-works.md) from the coordinator to a specialist. |
+| Try a request offline | [Preview skill selection](skills.md#preview-a-choice) with Python 3.11 or later. |
+| Use Demir Bot in Codex | [Install locally](installation.md) or [try a temporary setup](installation.md#try-an-isolated-installation). |
+| Connect an external tool | Check the [compatibility guide](support-matrix.md) for access and dependencies. |
+| Install the companion | Follow the [pet instructions](../README.md#install-the-optional-pet). |
 
 ## First request
 

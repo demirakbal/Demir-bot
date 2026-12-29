@@ -6,7 +6,21 @@ Run `codex plugin list --json`. Record the current version, marketplace and sour
 
 ## Moving from 0.1.5 to 2.0.1
 
-Seven skills were added and five previous entry points moved into existing workflows. The total changed from 28 to 30. Use the [shortcut migration table](workflows.md#update-older-shortcuts) to update saved prompts. Your separate email and LinkedIn preferences can stay where they are.
+Version 2.0.1 has 30 skills, up from 28 in 0.1.5. Seven skills were added and five older shortcuts moved into existing workflows.
+
+## Update older shortcuts
+
+Use these names in the Codex picker. The local launcher also [recognises previous shortcuts](../plugins/demir-bot-pilot/skills/demir-bot/references/legacy-routes.json).
+
+| Previous shortcut | Choose now | What to request |
+| --- | --- | --- |
+| clarify-and-execute | demir-bot | Resolve material ambiguities before proceeding. |
+| context-efficiency | demir-bot | Reuse relevant sources or prepare a handoff. |
+| automated-assignment-completer | assignment-planning-and-delivery | Complete agreed stages in order within course rules. |
+| email-tone | personal-writing | Apply the email profile to a draft. |
+| linkedin-tone | personal-writing | Apply the LinkedIn profile. For account actions use demir-linkedin. |
+
+Your separate email and LinkedIn [writing profiles](tone-setup.md) can stay where they are.
 
 ## Refresh a local install
 
