@@ -4,6 +4,10 @@
 
 Run `codex plugin list --json`. Record the current version, marketplace and source path. Check for local edits and retain a copy of the last working revision. Keep private profiles and queues outside the source checkout.
 
+## Moving to 2.3.0
+
+[Refresh your existing installation](#refresh-a-local-install) and start a new session. Your existing private profile stays in place. To try the [personal setup](installation.md#personalise-demir-bot), select Demir Bot and ask “Set up Demir Bot.” You can skip questions you already answered.
+
 ## Moving to 2.2.0
 
 Refresh the plugin using your existing marketplace. [Feedback suggestions](../plugins/demir-bot-pilot/skills/demir-bot/references/learning-proposals.md#conversation-mode) and [maintenance checks](../plugins/demir-bot-pilot/skills/demir-bot/references/capability-maintenance.md#local-monitor) are optional. No profile migration or automatic activation runs. Before switching versions, pause any monitor and remove its host schedule. Keep the approved private state and proposal files outside the checkout. Use the previous checkout and reinstall from its marketplace to roll back.

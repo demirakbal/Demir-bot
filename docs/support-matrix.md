@@ -1,6 +1,6 @@
 # Compatibility and dependencies
 
-This checkout contains `demir-bot-pilot` version **2.2.0**. It contains one coordinator, 29 specialists and the robot artwork.
+This checkout contains `demir-bot-pilot` version **2.3.0**. It contains one coordinator, 29 specialists and the robot artwork.
 
 | Feature | What you need | What is included |
 | --- | --- | --- |

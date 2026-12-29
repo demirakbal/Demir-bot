@@ -2,11 +2,21 @@
 
 A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
-[Install 2.3.0](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
+[Get started](#get-started) · [Setup guide](docs/installation.md) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
 ## Why I built it
 
 I kept repeating the same instructions whenever I switched between university assignments and personal projects. One course might restrict which functions I could use. A team project might have its own coding conventions. I built Demir Bot to carry those decisions from the first planning conversation through code review.
+
+## Get started
+
+[Install Demir Bot 2.3.0 in Codex](docs/installation.md) or [try it in a temporary environment](docs/installation.md#try-an-isolated-installation). Open a new session, select **Demir Bot** in Plugins and send this message.
+
+> Set up Demir Bot.
+
+Tell it what you use ChatGPT for. You might ask for a hint when you’re doing coursework and the smallest working fix when you’re coding at work.
+
+[See how the replies differ](docs/installation.md#try-it-with-a-familiar-task). You can save the preferences you approve, use them just for this chat or skip setup and [try a task](docs/skills.md).
 
 ## Skills
 
@@ -22,14 +32,6 @@ Ask the [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) to choo
 | [Writing and sharing](docs/skills.md#writing-and-sharing) | Write documentation, turn a repository into a skill, prepare a project demo or draft an email or LinkedIn post. |
 
 The optional [command-line launcher](docs/skills.md#preview-a-choice) previews which skill it would use for a plain-language request. In a regular chat, Codex controls automatic selection.
-
-## Get started
-
-1. [Clone the repository](docs/installation.md#clone-the-repository) in a terminal.
-2. Follow the [installation guide](docs/installation.md#install-in-your-regular-codex-environment) or [try an isolated installation](docs/installation.md#try-an-isolated-installation).
-3. Start a new Codex session and try the [first request](docs/installation.md#choose-a-skill).
-
-**Optional setup** · Ask “Set up Demir Bot” to [tailor replies to your usual tasks](docs/installation.md#personalise-demir-bot). For example, ask for hints on coursework and complete fixes at work. You can also start with “Set up my email tone” and skip the rest.
 
 ## Pick up where you left off
 
@@ -72,7 +74,7 @@ The companion has nine animation states and sixteen gaze directions.
 | [Plugin](plugins/demir-bot-pilot) | The installable package, including [30 skills](docs/skills.md), artwork and local tools. |
 | [Examples](examples/README.md) | Run the retrieval demo, inspect a four-second clip or try the Buffer client offline. |
 | [Tests](tests/README.md) | Offline checks, test data and a separate runner for response reviews. |
-| [Docs](docs) | [Installation](docs/installation.md), [architecture](docs/how-it-works.md), [updates and troubleshooting](docs/update-and-recovery.md) and the [roadmap](docs/roadmap/demir-bot-master-roadmap.md). |
+| [Docs](docs) | [Installation and setup](docs/installation.md), [architecture](docs/how-it-works.md), [updates and troubleshooting](docs/update-and-recovery.md) and the [roadmap](docs/roadmap/demir-bot-master-roadmap.md). |
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [Credits](docs/credits.md) · [Licensing and notices](RESOURCES.md#licensing)
 

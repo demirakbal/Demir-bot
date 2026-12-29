@@ -24,7 +24,7 @@ The [coordinator](../plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) identifi
 | [Plugin manifests](../plugins/demir-bot-pilot) | Identify the package, version, skill directory and artwork. |
 | [Specialist instructions](../plugins/demir-bot-pilot/skills) | Describe how to approach a task and which references to consult. |
 | [Project profiles](../.codex/agents) | Define optional coding, research, university and career roles for hosts that support delegation. |
-| [Private profile](tone-setup.md) | Store approved preferences separately from shareable project files. |
+| [Private profile](installation.md#where-preferences-live) | Store approved preferences separately from shareable project files. |
 | [Provider routing](../plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md) | Match a task to tools available in the session. The host controls access. |
 | [Local helpers](../plugins/demir-bot-pilot/skills/demir-bot/tools) | Inspect installations, catalogue skills, fingerprint files and track notification attempts. |
 
