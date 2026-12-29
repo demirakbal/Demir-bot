@@ -1,6 +1,6 @@
 # Scoped GitHub operations
 
-These recipes extend the existing Git skill, not its permissions. Read only the requested operation. Follow [scope and authorization](../workflow.md#scope-and-authorization) and [recovery](recovery.md) for uncertain writes and access failures. A diagnosis or preparation request does not authorize remote mutations, executable checks or remediation.
+These recipes extend the existing Git skill, not its permissions. Read only the requested operation. Follow [scope and authorization](../SKILL.md#scope-and-authorization) and [recovery](recovery.md) for uncertain writes and access failures. A diagnosis or preparation request does not authorize remote mutations, executable checks or remediation.
 
 ## Shared evidence and action boundary
 

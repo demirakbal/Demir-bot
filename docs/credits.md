@@ -31,4 +31,8 @@ The new workflows and Python examples were written for this project. None of the
 
 Check the upstream revision, license and required notices before importing any third-party implementation. Review installation scripts, network access, potential charges and the data each service receives. The default examples use Python’s standard library. Repository inspection also needs Git. Optional PDF and MP4 exports use ReportLab, Pillow and FFmpeg. The launcher previews locally and sends a request to Codex only with `--run`.
 
-See [bundled resources](../RESOURCES.md) for existing adaptations and retained notices, [workflow examples](workflows.md) for usage and [recovery](update-and-recovery.md) for reverting a package change.
+See [bundled resources](../RESOURCES.md) for existing adaptations and retained notices, [workflow examples](../examples/README.md) for usage and [recovery](update-and-recovery.md) for reverting a package change.
+
+## Repository structure
+
+[Affaan Mustafa’s ECC](https://github.com/affaan-m/ECC/tree/b5aa19e15c8fd370319ea22f8d1104d42aa0af34) informed the separation of skill instructions, runnable examples and repository tests. The plugin keeps its existing Codex package path.

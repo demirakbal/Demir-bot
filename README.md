@@ -2,7 +2,7 @@
 
 A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
-[Install 2.0.1](#get-started) · [Skills](#skills) · [Try the offline demo](docs/workflows.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
+[Install 2.0.2](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
 ## Why I built it
 
@@ -25,9 +25,9 @@ The optional [command-line launcher](docs/skills.md#preview-a-choice) previews w
 
 ## Get started
 
-1. [Clone the repository](docs/download-and-first-use.md) and open it in a terminal.
+1. [Clone the repository](docs/installation.md#clone-the-repository) in a terminal.
 2. Follow the [installation guide](docs/installation.md#install-in-your-regular-codex-environment) or [try an isolated installation](docs/installation.md#try-an-isolated-installation).
-3. Start a new Codex session and try the [first request](docs/download-and-first-use.md#first-request).
+3. Start a new Codex session and try the [first request](docs/installation.md#choose-a-skill).
 
 ## Optional integrations
 
@@ -54,14 +54,15 @@ The companion has nine animation states and sixteen gaze directions.
 
 <br clear="right">
 
-## Documentation
+## Repository guide
 
-[Architecture](docs/how-it-works.md) · [Example files](examples/README.md) · [Worked examples](docs/workflows.md) · [Troubleshooting](docs/troubleshooting.md) · [Updates](docs/update-and-recovery.md) · [Roadmap](docs/roadmap.md)
+| Directory | Contents |
+| --- | --- |
+| [Plugin](plugins/demir-bot-pilot) | The installable package, including [30 skills](docs/skills.md), artwork and local tools. |
+| [Examples](examples/README.md) | Run the retrieval demo, inspect a four-second clip or try the Buffer client offline. |
+| [Tests](tests/README.md) | Offline checks, test data and a separate runner for response reviews. |
+| [Docs](docs) | [Installation](docs/installation.md), [architecture](docs/how-it-works.md), [updates and troubleshooting](docs/update-and-recovery.md) and the [roadmap](docs/roadmap/demir-bot-master-roadmap.md). |
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Licensing](docs/licensing.md) · [Bundled resources](RESOURCES.md)
-
-## Acknowledgements
-
-Thanks to the maintainers and contributors of the [20 projects that informed Demir Bot](docs/credits.md).
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [Credits](docs/credits.md) · [Licensing and notices](RESOURCES.md#licensing)
 
 Created by Demir Akbalıkcı, Computing Science student at the University of Groningen.

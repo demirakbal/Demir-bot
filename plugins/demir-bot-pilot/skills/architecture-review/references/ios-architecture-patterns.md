@@ -1,6 +1,6 @@
 # iOS architecture patterns
 
-Original guidance for roadmap item 003. Apply the existing architecture-review workflow to one relevant iOS flow. Reuse the [SwiftUI specialist](../../swiftui-performance-and-concurrency/SKILL.md) for state wrappers, identity, isolation and task lifetime, and its [project navigation reference](../../swiftui-performance-and-concurrency/references/ios-project-structure.md) when target or package ownership is unclear. Do not duplicate those workflows or introduce another coordinator.
+Original guidance for roadmap item 003. Apply the existing architecture-review workflow to one relevant iOS flow. Reuse the [SwiftUI specialist](../../swiftui-performance-and-concurrency/SKILL.md) for state wrappers, identity, isolation and task lifetime, and its [project navigation reference](../../swiftui-performance-and-concurrency/references/project-setup.md#focused-ios-project-navigation) when target or package ownership is unclear. Do not duplicate those workflows or introduce another coordinator.
 
 ## Trigger and required evidence
 
@@ -58,11 +58,11 @@ Acceptance examples — illustrative, not executed checks:
 
 For a performance-driven iOS boundary decision, reuse [Apple performance evidence](../../swiftui-performance-and-concurrency/references/apple-performance-analysis.md). Tie restructuring to the affected workload and distinguish source hypotheses from measured bottlenecks.
 
-For CloudKit data ownership and synchronisation boundaries, reuse [CloudKit sync](../../swiftui-performance-and-concurrency/references/cloudkit-sync.md), preserving the actual persistence mechanism and separating local durability from remote convergence.
+For CloudKit data ownership and synchronisation boundaries, reuse [CloudKit sync](../../swiftui-performance-and-concurrency/references/data.md#cloudkit-sync), preserving the actual persistence mechanism and separating local durability from remote convergence.
 
-For SwiftData schema evolution, reuse [SwiftData migrations](../../swiftui-performance-and-concurrency/references/swiftdata-migrations.md) for version history, upgrade paths and recovery assumptions. Keep architecture decisions tied to existing persistence ownership; do not open or migrate stores during source review.
+For SwiftData schema evolution, reuse [SwiftData migrations](../../swiftui-performance-and-concurrency/references/data.md#swiftdata-migrations) for version history, upgrade paths and recovery assumptions. Keep architecture decisions tied to existing persistence ownership; do not open or migrate stores during source review.
 
-For Core Data-to-SwiftData adoption, reuse its [transition guidance](../../swiftui-performance-and-concurrency/references/swiftdata-migrations.md#core-data-to-swiftdata-transitions) to compare retaining Core Data, compatible coexistence and an explicit store transition. Do not treat switching frameworks as proof of storage compatibility.
+For Core Data-to-SwiftData adoption, reuse its [transition guidance](../../swiftui-performance-and-concurrency/references/data.md#core-data-to-swiftdata-transitions) to compare retaining Core Data, compatible coexistence and an explicit store transition. Do not treat switching frameworks as proof of storage compatibility.
 
 Inspect actual imports and call sites before claiming a cycle or boundary violation. Give each proposed module a cohesive responsibility, owned data and a minimal interface. Keep implementation details internal where possible; avoid a growing shared module that reconnects otherwise independent features. A folder split is organisational, not evidence of compiler-enforced isolation.
 

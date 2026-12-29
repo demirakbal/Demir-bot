@@ -40,6 +40,34 @@ Do not delete records, revoke credentials, change account permissions, notify af
 
 For legal applicability, mandatory retention, breach deadlines or rights obligations, establish the jurisdiction and processing context, then verify current primary legal or regulator sources. Distinguish technical advice from unresolved legal questions; never certify compliance from a checklist. General privacy engineering can proceed without a legal-research detour when no legal conclusion is needed.
 
-Follow Demir Bot's [proportional delivery guidance](../demir-bot/references/delivery.md#deliver-clearly) when coordinating through it: use visuals only when explicitly requested or materially helpful. Preserve required work versus optional improvements and honest verification status in any format. Read [sources-and-coverage.md](references/sources-and-coverage.md) only for the assessed overlap and adaptation rationale.
+Follow Demir Bot's [proportional delivery guidance](../demir-bot/references/delivery.md#deliver-clearly) when coordinating through it: use visuals only when explicitly requested or materially helpful. Preserve required work versus optional improvements and honest verification status in any format. Read [#sources-and-coverage](#sources-and-coverage) only for the assessed overlap and adaptation rationale.
 
-For a named outgoing release/package/repository artifact, use [release confidentiality](references/release-confidentiality.md). Keep private exclusions external, inspect the actual outgoing surface and report unassessed history/remote copies separately.
+For a named outgoing release/package/repository artifact, use [release confidentiality](#confidentiality-before-distribution). Keep private exclusions external, inspect the actual outgoing surface and report unassessed history/remote copies separately.
+
+## Confidentiality before distribution
+
+Use for a named outgoing candidate and destination. Reuse this skill's data-flow analysis, agent-configuration review for executable access and release readiness for artifact/environment gates. Identify exactly what would leave the machine: repository range, package/archive, generated media/PDF, metadata, documentation/examples, website source or provider upload. A clean working tree or ignore rule is not proof that an outgoing artifact/history contains no private content.
+
+Keep machine-specific private exclusion terms and personal records in their approved private owner outside Git and public test fixtures. Inspect only the relevant rules; never copy a private deny list, path inventory, biography, account IDs or transcript into a public report. General exclusion categories may be documented. Use synthetic examples and minimize diagnostic output. Renaming a person/project cannot sanitize private facts, screenshots, document metadata or embedded identifiers by itself.
+
+Inspect the actual candidate contents and relevant outgoing history, including generated files, attachments, comments, manifests, screenshots, caches, indexes and backup/runtime files if present. Match scope to what is actually distributed; a package-only inspection cannot certify repository history or the published site. Preserve licence/provenance notices. Inspect archive member names/content only when an actual archive exists; never assert archive safety from source filenames alone. No scanning tool, build or generated export is implicitly authorized by this gate.
+
+Record inspected version/surface, findings and uninspected boundaries without echoing sensitive values. Source exclusions, actual absence from a candidate, installed state, remote visibility and history removal are distinct claims. A candidate with an unresolved confidentiality issue remains blocked. Correct only the authorized source/artifact; credential rotation, remote deletion, contacting recipients and rewriting history need their applicable exact scope. Source deletion cannot recall existing downloads or remote caches.
+
+Acceptance example: a selected package includes only portable guidance and synthetic examples while private profiles/runtime data stay external; inspection names the exact package and unreviewed history. No-action case: internal maintenance does not upload the checkout to a scanner or publish a “safe” badge. A saved procedure is not a completed release audit. Current work adds the gate and corrects affected metadata; no immutable public candidate, archive/history audit or remote cleanup is claimed.
+
+## Sources and coverage
+
+Inspected on 2026-09-21. This is skill provenance and routing guidance, not an audit of Demir's projects or a claim of exhaustive plugin coverage.
+
+### Existing Codex Security coverage
+
+Read installed Codex Security 0.1.24 entrypoints for security-scan, security-diff-scan, threat-model and fix-finding, plus the sensitive-data section in references/threat-model.md. Standard and diff workflows cover source-backed vulnerability discovery and validation; the threat model includes trust boundaries, sensitive-data handling, privacy guarantees and auditability. A targeted search of the skill entrypoints and shared references did not reveal a dedicated purpose/minimization/retention/individual-control workflow. Some privacy-relevant security issues are already covered; route those to the existing specialists.
+
+### Public skills assessed
+
+- [Data Privacy Compliance](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/enterprise-communication/data-privacy-compliance/SKILL.md): inspected the actual instructions, including purpose limitation, minimization, retention, rights and consent. Useful conceptual coverage, but unsuitable for wholesale import: broad legal-compliance framing, fixed example retention periods and deadlines, automated-deletion examples and extra reporting would expand Demir's scope. The inspected instruction file did not require a runnable dependency install; its example application code references functions and libraries not supplied in that file.
+- [Implementing Data Minimization Architecture](https://github.com/mukul975/privacy-data-protection-skills/blob/main/plugins/privacy-by-design-skills/skills/implementing-data-minimization-architecture/SKILL.md): inspected collection, processing, storage and access guidance. Useful lifecycle organization; not imported as a package. Excluded its company-specific assumptions, numerical approval scores, universal parameter examples, fixed infrastructure choices and claims about reversible HMAC pseudonyms. Its metadata declares Apache-2.0; we did not execute or install its repository scripts or dependencies.
+- [NIST Privacy Framework](https://www.nist.gov/privacy-framework): primary reference describing voluntary privacy-risk management. Use the current framework and primary sources for deeper assessment when needed; it is not a legal-compliance certificate.
+
+The local instructions are newly worded and conceptually adapted from these inspected workflows; no upstream code, legal templates, illustrative company claims or numerical scorecards were copied. No third-party runtime package was installed. Candidate popularity was not used as evidence of quality. The specialist references available Codex Security and Plugin Management capabilities conditionally, without claiming authentication or adding hard connector dependencies.

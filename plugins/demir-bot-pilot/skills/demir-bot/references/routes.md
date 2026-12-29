@@ -52,20 +52,20 @@ Apply these boundaries when combining workflows:
 - Testing, building, evaluation, writing checks and fixing failures have distinct scopes. A skill's TDD or verification default cannot expand an implementation-only request. Preserve source inspection and candid unverified reporting where execution is not authorized; read [execution-scope.md](execution-scope.md) for detailed rules.
 - Planning or brainstorming guidance does not automatically require a new plan document, repeated intake or approval already supplied by the user. Retain applicable requirements discovery; omit conflicting ceremony only under the governing task instructions.
 - Delegation requires applicable authority and a useful independent subtask. Loading Superpowers, encountering several tasks or aiming for savings is not by itself authority to spawn agents. Observe current host/developer delegation constraints; do not invent parallel work.
-  For authorized delegation or policy design, follow context guidance's [delegation guidance](../../demir-bot/references/context/references/runtime-options.md#cost-aware-model-delegation); selecting a specialist skill is not spawning a worker or changing its model.
+  For authorized delegation or policy design, follow context guidance's [delegation guidance](context/references/runtime-options.md#cost-aware-model-delegation); selecting a specialist skill is not spawning a worker or changing its model.
 - Skill selection, provider availability and account access do not authorize publishing, sending, installing, spending or changing permissions. Existing exact-action authorization remains valid within its scope; a changed target/payload or scope must be handled under the relevant action rules.
 
 ### Smallest sufficient combination
 
 Start with the requested outcome, constraints and missing capability. Pick one lead specialist only when needed, then add a supporting specialist for a distinct requirement the lead cannot cover. Use the current catalogue and relevant tool discovery; no redundant user tags or whole-framework imports. Do not route recursively back through the coordinator or stack multiple planners for the same decision.
 
-For a material trade-off between adequate workflows, use context guidance's [cost-benefit decision rule](../../demir-bot/references/context/references/runtime-options.md#cost-benefit-decision-rule). This complements activation requirements; it does not waive mandatory skills or authorize extra operations.
+For a material trade-off between adequate workflows, use context guidance's [cost-benefit decision rule](context/references/runtime-options.md#cost-benefit-decision-rule). This complements activation requirements; it does not waive mandatory skills or authorize extra operations.
 
 Use relevant installed Superpowers capabilities when their actual triggers apply. For a bug, `superpowers:systematic-debugging` can organize diagnosis from source and supplied evidence; reproduction remains scoped. For authorized test implementation, `superpowers:test-driven-development` may contribute a test-first method, but test execution still needs applicable authorization. Load required prerequisite instructions only as applicable, not every Superpowers skill. A conflicting procedure does not make all of Superpowers unavailable; preserve the useful compatible portion and disclose any unmet mandatory step.
 
 Examples of minimal composition are a personal email draft using personal-writing (email), with no mail connector unless needed; an architecture decision using architecture-review, adding research only for unresolved external facts; and a requested privacy review alongside a security review only where personal-data handling is a distinct gap. These are conditional examples, not default bundles. A direct answer with no extra specialist remains a valid route.
 
-For a useful handoff, use context guidance's single [compact format](../../demir-bot/references/context/references/source-reuse.md#handoffs). Reuse source passages/settings already in context; do not copy full profiles, full transcripts or all skill instructions into every handoff. Keep one owner for each decision and preserve provenance and permission boundaries; persistence and delegation remain separately scoped.
+For a useful handoff, use context guidance's single [compact format](context/references/source-reuse.md#handoffs). Reuse source passages/settings already in context; do not copy full profiles, full transcripts or all skill instructions into every handoff. Keep one owner for each decision and preserve provenance and permission boundaries; persistence and delegation remain separately scoped.
 
 ### Negative-case guidance (synthetic illustrations, not checks)
 

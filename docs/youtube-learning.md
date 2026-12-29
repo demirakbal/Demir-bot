@@ -13,7 +13,7 @@ Download [the silent MP4](../examples/visual-check.mp4) and attach it in a sessi
 
 Both observations matched the generated clip. The finer sampling revealed the confirmation that the overview missed. This exercise used direct frame inspection. It required no YouTube account or external video analysis key.
 
-Run `python3 -B examples/test_gemini_video.py` from the repository root to check URL handling, timing, preview mode, credentials, response parsing and errors. All seven offline checks passed on 28 December 2026. They use simulated responses. Live Gemini processing of a YouTube link remains unverified.
+Run `python3 -B tests/test_gemini_video.py` from the repository root to check URL handling, timing, preview mode, credentials, response parsing and errors. All seven offline checks passed on 28 December 2026. They use simulated responses. Live Gemini processing of a YouTube link remains unverified.
 
 ## Try a visual walkthrough
 

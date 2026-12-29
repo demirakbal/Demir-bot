@@ -8,7 +8,7 @@ Plugin pilot routing: select bundled siblings as `demir-bot-pilot:<skill-name>` 
 
 # Architecture Review
 
-Adapted from the community architecture decision framework, not the similarly named Ontoly-dependent skill. No external graph tool, scanner or service is required. Provenance and comparison are in references/sources.md.
+Adapted from the community architecture decision framework, not the similarly named Ontoly-dependent skill. No external graph tool, scanner or service is required. Provenance and comparison are in [Selection and provenance](#selection-and-provenance).
 
 ## Review workflow
 
@@ -33,7 +33,7 @@ For iOS state/data boundaries or modularity decisions, use [iOS architecture pat
 
 For iOS service construction, lifetime or replacement decisions, use its [dependency-injection guidance](references/ios-architecture-patterns.md#dependency-injection-and-service-lifetime); preserve project conventions without introducing a framework by default.
 
-For product discovery and MVP delivery, reuse requirements-and-traceability's [product scope contract](../requirements-and-traceability/references/requirements.md#product-discovery-and-delivery). Take its selected user outcome, constraints and acceptance criteria as inputs; assess actual technical feasibility, dependencies, implementation/data ownership, reversible slices and simpler alternatives. Return risks and missing project/tool evidence without silently changing product priorities or promising delivery dates. Requirements owns capability maps, user jobs, MVP cuts and product acceptance; architecture owns technical trade-offs. This collaboration uses existing skills, not a second coordinator or automatic delegation. A requested MVP with uncertain persistence boundaries benefits from this review; a settled small feature does not require another planning pass.
+For product discovery and MVP delivery, reuse requirements-and-traceability's [product scope contract](../requirements-and-traceability/SKILL.md#product-discovery-and-delivery). Take its selected user outcome, constraints and acceptance criteria as inputs; assess actual technical feasibility, dependencies, implementation/data ownership, reversible slices and simpler alternatives. Return risks and missing project/tool evidence without silently changing product priorities or promising delivery dates. Requirements owns capability maps, user jobs, MVP cuts and product acceptance; architecture owns technical trade-offs. This collaboration uses existing skills, not a second coordinator or automatic delegation. A requested MVP with uncertain persistence boundaries benefits from this review; a settled small feature does not require another planning pass.
 
 Use requirements-and-traceability for substantial requirement conflicts, documentation-and-adrs for significant decision records and document maintenance, qa-and-test-evidence for meaningful verification work, and code-refactoring-refactor-clean for justified code restructuring. Load only the specialist that adds necessary capability; do not recursively invoke Demir Bot or all specialists.
 
@@ -47,8 +47,21 @@ For a narrow question answer directly with evidence and trade-offs. A broad revi
 
 Keep proposed decisions clearly proposed. Match existing ADR conventions, preserve history and avoid drafting ADRs for every component. Do not alter external services, publish diagrams containing private data or change permissions from a review request alone.
 
-For an actual additional language/framework target, use [selective framework adapters](references/framework-adapters.md). Choose only the evidenced active stack, preserve existing owners and version boundaries, and report missing target/version access without installing every listed framework.
+For an actual additional language/framework target, use [selective framework adapters](references/platforms.md#selective-language-and-framework-adapters). Choose only the evidenced active stack, preserve existing owners and version boundaries, and report missing target/version access without installing every listed framework.
 
-For a selected Android/React Native/Flutter/Compose or cross-platform mobile feature, use [mobile platform boundaries](references/mobile-platforms.md); retain the existing SwiftUI specialist for Apple-specific implementation and do not claim cross-platform runtime proof from one target.
+For a selected Android/React Native/Flutter/Compose or cross-platform mobile feature, use [mobile platform boundaries](references/platforms.md#target-specific-mobile-extension-contract); retain the existing SwiftUI specialist for Apple-specific implementation and do not claim cross-platform runtime proof from one target.
 
-For a concrete Redis/MySQL/ClickHouse/orchestration/hosting gap, use [workload-specific infrastructure selection](references/infrastructure-selection.md) with the existing database and release owners. No provisioning, credentials, migration or spending follows from guidance maintenance.
+For a concrete Redis/MySQL/ClickHouse/orchestration/hosting gap, use [workload-specific infrastructure selection](references/platforms.md#workload-specific-infrastructure-selection) with the existing database and release owners. No provisioning, credentials, migration or spending follows from guidance maintenance.
+
+## Selection and provenance
+
+Inspected with Firecrawl on 2026-09-21. Strongest fit among inspected candidates, not a claim to have evaluated every skill or verified extensive upstream testing.
+
+Foundation: https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/architecture
+Read SKILL.md, context-discovery.md, trade-off-analysis.md and pattern-selection.md. MIT attribution retained in LICENSE. Adapted requirement-led decisions, selective reading, simpler alternatives, trade-offs and revisit triggers. Replaced compulsory intake, broad project-size categories, arbitrary team thresholds and simplistic real-time pattern selection with evidence-based checks. Added current-state review, uncertainty, migration and specialist boundaries. Unused upstream examples/reference files are not dependencies.
+
+Compared but not imported:
+- https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/architecture-review/SKILL.md — Ontoly-specific, AGPL-3.0-only, assumes CLI/MCP graph capabilities and contains incomplete resource links in the inspected mirror. This installed skill is not that package and contains no copied Ontoly instructions.
+- https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/software-architecture/SKILL.md — generic Clean Architecture/DDD guidance, overly broad activation, arbitrary function/file limits and JavaScript-centric preferences. Insufficiently contextual for Demir's mixed projects.
+
+Course-informed additions derive from previously reviewed design/quality lectures: responsibilities, invariants, cohesion/coupling, meaningful views, evidence-aware metrics and rationale. Consult actual current sources for project-specific conclusions. Main-branch URLs may change.

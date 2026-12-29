@@ -53,7 +53,7 @@ Without an approved persistent location and meaningful bounds, keep the design c
 
 Source edits invalidate evidence; they do not automatically authorize an index refresh, build, test or cache deletion. Read changed areas, relevant dependencies and scoped diffs first. Preserve useful DerivedData, dependency caches and scoped QMD state instead of routine cleanup. A suspected stale cache calls for diagnosis, not blanket purging. If a required original is unavailable, report that gap and limit the claim; do not reconstruct exact wording or behavior from a summary.
 
-For QMD, the canonical [refresh authorization rule](../../../../demir-bot/references/skill-sync.md#qmd-refresh-authorization) also governs skill edits, corrections and rollback: reuse current explicit authorization within its scope, otherwise leave refresh pending. Freshness needs do not grant execution authority.
+For QMD, the canonical [refresh authorization rule](../../installation-doctor.md#qmd-refresh-authorization) also governs skill edits, corrections and rollback: reuse current explicit authorization within its scope, otherwise leave refresh pending. Freshness needs do not grant execution authority.
 
 When an authorized refresh is needed, update only the affected index scope supported by the existing tool. A tool that requires a full rebuild introduces a separate scope/cost decision; do not silently broaden to the corpus. Keep old state explicitly stale if refresh is deferred. Do not run changed-target tests/builds without an explicit request or imply source inspection established their success.
 

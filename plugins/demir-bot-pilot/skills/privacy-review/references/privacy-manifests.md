@@ -1,6 +1,6 @@
 # Apple privacy manifests
 
-Original roadmap item 016 guidance. Use for a requested privacy-manifest review or preparation for an Apple app/SDK. Reuse the parent privacy-review workflow for data flows, recipients and retention; [project navigation](../../swiftui-performance-and-concurrency/references/ios-project-structure.md) and [package guidance](../../swiftui-performance-and-concurrency/references/spm-dependency-management.md) for target, bundle and dependency ownership. Do not turn this into an automatic vulnerability audit, legal certification or submission workflow.
+Original roadmap item 016 guidance. Use for a requested privacy-manifest review or preparation for an Apple app/SDK. Reuse the parent privacy-review workflow for data flows, recipients and retention; [project navigation](../../swiftui-performance-and-concurrency/references/project-setup.md#focused-ios-project-navigation) and [package guidance](../../swiftui-performance-and-concurrency/references/project-setup.md#swift-package-management) for target, bundle and dependency ownership. Do not turn this into an automatic vulnerability audit, legal certification or submission workflow.
 
 ## Establish evidence before declarations
 

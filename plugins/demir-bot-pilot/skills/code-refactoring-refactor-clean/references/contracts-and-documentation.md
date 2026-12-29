@@ -14,7 +14,7 @@ Full elicitation, architecture or documentation projects should use dedicated re
 
 ## Error, type and recovery contracts
 
-Apply only to the requested review or a concrete risk in the changed path. Reuse the ECC silent-failure and type-design perspectives recorded in [targeted-review-provenance.md](targeted-review-provenance.md); they are questions for the current reviewer, not a requirement to spawn agents or import upstream machinery. Read relevant declarations, construction/mutation paths, callers and external adapters before concluding that a pattern is defective. No target implementation was supplied by this guidance; actual findings require actual project evidence.
+Apply only to the requested review or a concrete risk in the changed path. Reuse the ECC silent-failure and type-design perspectives recorded in [../SKILL.md#targeted-review-provenance](../SKILL.md#targeted-review-provenance); they are questions for the current reviewer, not a requirement to spawn agents or import upstream machinery. Read relevant declarations, construction/mutation paths, callers and external adapters before concluding that a pattern is defective. No target implementation was supplied by this guidance; actual findings require actual project evidence.
 
 ### Follow failures to their consumers
 

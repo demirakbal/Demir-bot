@@ -1,6 +1,6 @@
 # Interaction and task-flow review
 
-Roadmap item 032. Use for a requested interaction/click-path review or instruction maintenance. The parent frontend skill already covers individual controls, states, keyboard/focus and responsive behavior. This reference fills the transition from those local concerns to a complete user task and evidence-backed findings. Reuse QA's [E2E and accessibility scope](../../qa-and-test-evidence/references/test-design.md#project-e2e-and-accessibility-scope) for browser-access, recording and execution boundaries and [evidence guidance](../../qa-and-test-evidence/references/evidence.md) for results. Do not create another coordinator or automatic browser campaign.
+Roadmap item 032. Use for a requested interaction/click-path review or instruction maintenance. The parent frontend skill already covers individual controls, states, keyboard/focus and responsive behavior. This reference fills the transition from those local concerns to a complete user task and evidence-backed findings. Reuse QA's [E2E and accessibility scope](../../qa-and-test-evidence/references/test-design.md#project-e2e-and-accessibility-scope) for browser-access, recording and execution boundaries and [evidence guidance](../../qa-and-test-evidence/SKILL.md#execution-and-coverage-evidence) for results. Do not create another coordinator or automatic browser campaign.
 
 ## Bound the task and evidence
 

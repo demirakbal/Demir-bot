@@ -1,10 +1,19 @@
 # Install Demir Bot locally
 
-This guide installs [all 30 skills](skills.md) in version 2.0.1. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+This guide installs [all 30 skills](skills.md) in version 2.0.2. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+
+## Clone the repository
+
+~~~sh
+git clone https://github.com/demirakbal/Demir-bot.git
+cd Demir-bot
+~~~
+
+Choose a [regular installation](#install-in-your-regular-codex-environment) for everyday use or [an isolated trial](#try-an-isolated-installation) with its own Codex home. Both read the same plugin directory.
 
 ## Install in your regular Codex environment
 
-Start with a [fresh clone](download-and-first-use.md). If your marketplace already points to this plugin, follow [Use an existing marketplace](#use-an-existing-marketplace).
+If your marketplace already points to this plugin, follow [Use an existing marketplace](#use-an-existing-marketplace).
 
 Run this block from the repository root. It creates a local marketplace called `demir-bot-local` in this checkout and stops if a marketplace file already exists.
 
@@ -96,37 +105,12 @@ python3 "$source_dir/skills/demir-bot/tools/installation_doctor.py" \
   --source "$source_dir" --installed "${INSTALLED_PLUGIN:?Set the installed plugin path}"
 ```
 
-To reproduce the missing-file demo, run this next block in the same shell. It moves one file in a new disposable copy and restores it after the comparison. The installed plugin stays intact.
-
-```sh
-(
-  set -eu
-  sample=$(mktemp -d "${TMPDIR:-/tmp}/demir-sample.XXXXXXXX")
-  cp -R "$INSTALLED_PLUGIN" "$sample/copy"
-  check_copy() {
-    python3 "$source_dir/skills/demir-bot/tools/installation_doctor.py" \
-      --source "$source_dir" --installed "$sample/copy"
-  }
-  file="$sample/copy/skills/project-requirements-discovery/SKILL.md"
-  check_copy > "$sample/baseline.json"
-  mv "$file" "$sample/held.md"
-  check_copy
-  mv "$sample/held.md" "$file"
-  check_copy > "$sample/restored.json"
-  cmp "$sample/baseline.json" "$sample/restored.json" && echo "Original report restored"
-)
-```
-
 ### Installation results
 
-On 29 December 2026, Codex CLI 0.180.0-alpha.5.1 on macOS discovered and enabled all 30 skills in a fresh installation from a local clone. All installed files matched the package. A separate disposable marketplace exercised the upgrade from 0.1.5, rollback to the previous version and reinstall. Synthetic private profiles remained intact.
-
-The [offline package suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) passed 108 checks using Python 3.12 and the listed dependency versions. The 14 Buffer and Gemini example tests used simulated responses. These tests cover package structure, local helpers and examples. The [model evaluation](how-it-works.md#verification) covers a separate set of synthetic requests. The integration checks used no live provider accounts.
+On 29 December 2026, Codex CLI 0.180.0-alpha.5.1 installed and enabled version 2.0.2 in an isolated Codex home on macOS. All 147 installed files matched the source byte for byte, including the 30 skill entry points. All 122 [offline checks](../tests/README.md) passed. The [live selection results](how-it-works.md#verification) cover the previous version.
 
 ## Use an existing marketplace
 
-If your Codex environment already lists this plugin, use the marketplace name shown by `codex plugin list --json`. For example, the maintainer’s configured local selector is `demir-bot-pilot@personal`. The demo above uses `demir-check` only in its temporary Codex home.
+Run `codex plugin list --json` in the environment you want to update. Use the marketplace name in that listing when you [refresh the plugin](update-and-recovery.md#refresh-a-local-install). Start a new session and [select a skill](#choose-a-skill).
 
-Start a new session in the environment where you installed the plugin. Check that the coordinator is available, then try the [first request](download-and-first-use.md#first-request). External services require separate setup. Avoid copying credentials or personal preferences into the repository.
-
-See [troubleshooting](troubleshooting.md), [updates and recovery](update-and-recovery.md) and the [support matrix](support-matrix.md).
+[Installation help](update-and-recovery.md#troubleshooting) · [Compatibility and optional tools](support-matrix.md)

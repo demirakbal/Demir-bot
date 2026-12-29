@@ -75,4 +75,4 @@ The `skill` field should contain `interactive-learning`. Try another request fro
 
 The [launcher](../plugins/demir-bot-pilot/skills/demir-bot/references/automatic-selection.md) sends a request to Codex only with `--run`. Ordinary chats use the host’s own picker. Execution Details requires an explicit request. Selecting a skill grants no permission to send a message or publish a post.
 
-[Worked examples](workflows.md) · [Earlier shortcuts](update-and-recovery.md#update-older-shortcuts) · [How selection was checked](how-it-works.md#verification)
+[Worked examples](../examples/README.md) · [Earlier shortcuts](update-and-recovery.md#update-older-shortcuts) · [How selection was checked](how-it-works.md#verification)

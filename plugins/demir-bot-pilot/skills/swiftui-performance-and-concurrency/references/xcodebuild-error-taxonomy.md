@@ -1,6 +1,6 @@
 # Xcode diagnostic classification
 
-Original roadmap item 007 guidance. Use when the user supplies an Xcode build failure or asks to interpret an existing diagnostic. Reuse [project navigation](ios-project-structure.md) for target, scheme, package and configuration evidence, and the parent skill for Swift isolation and language-mode questions. Reuse architecture-review only when source evidence reveals a real dependency-boundary problem; a failed build alone does not justify an architecture review or rewrite.
+Original roadmap item 007 guidance. Use when the user supplies an Xcode build failure or asks to interpret an existing diagnostic. Reuse [project navigation](project-setup.md#focused-ios-project-navigation) for target, scheme, package and configuration evidence, and the parent skill for Swift isolation and language-mode questions. Reuse architecture-review only when source evidence reveals a real dependency-boundary problem; a failed build alone does not justify an architecture review or rewrite.
 
 ## Establish the evidence
 
@@ -53,7 +53,7 @@ Compare the relevant relationships rather than applying a universal signing reci
 - Provisioning: when applicable to the actual platform and distribution method, inspect supplied evidence of profile identity, validity, app/capability compatibility, permitted signing identities and device eligibility where required. Do not assume every distribution method uses the same profile/device requirements or that a profile file's presence means it was selected.
 - Embedded targets: diagnose each implicated product's configuration and relationship to the containing app. Do not propagate the app's identifier, entitlements or profile indiscriminately to extensions/frameworks.
 
-These are diagnostic questions, not claims about a supplied project or version-specific rules. Consult current official Apple documentation before prescribing identity/profile requirements, capability changes or signing commands. Reuse [Keychain guidance](keychain-cryptokit.md) for a relevant access-group boundary, without accessing secret material, and [Xcode CLI guidance](xcode-cli-integration.md) for any later authorised tool operation.
+These are diagnostic questions, not claims about a supplied project or version-specific rules. Consult current official Apple documentation before prescribing identity/profile requirements, capability changes or signing commands. Reuse [Keychain guidance](security.md#keychain-and-cryptokit) for a relevant access-group boundary, without accessing secret material, and [Xcode CLI guidance](build-and-run.md#xcode-cli-integration) for any later authorised tool operation.
 
 ### Narrow diagnosis and recovery boundaries
 

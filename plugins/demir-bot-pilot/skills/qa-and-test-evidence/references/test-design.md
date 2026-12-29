@@ -16,7 +16,7 @@ Property/metamorphic tests suit invariants and calculations; differential tests 
 
 ## Project E2E and accessibility scope
 
-Roadmap item 030. Trigger: explicitly requested project E2E/accessibility work or instruction maintenance. Reuse the parent QA workflow, [execution evidence](evidence.md), [frontend accessibility guidance](../../frontend-quality-and-accessibility/SKILL.md) and the stack-specific selection section below. Existing guidance already covers semantic locators, observable readiness, isolation and accessibility limitations; do not create another testing coordinator or generic browser recipe library.
+Roadmap item 030. Trigger: explicitly requested project E2E/accessibility work or instruction maintenance. Reuse the parent QA workflow, [execution evidence](../SKILL.md#execution-and-coverage-evidence), [frontend accessibility guidance](../../frontend-quality-and-accessibility/SKILL.md) and the stack-specific selection section below. Existing guidance already covers semantic locators, observable readiness, isolation and accessibility limitations; do not create another testing coordinator or generic browser recipe library.
 
 ### Establish the project, access and observable flow
 

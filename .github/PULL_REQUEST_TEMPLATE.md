@@ -1,15 +1,11 @@
-## Problem and resulting behavior
+## Change
 
-Describe the concrete trigger, previous behavior and intended result. Link the selected issue/roadmap item.
+What problem does this solve? Include one example request or reproduction.
 
-## Scope and ownership
+## Verification
 
-Name the existing owner and affected files/contracts; explain a new owner only if there is a distinct gap. Preserve unrelated work and upstream notices. Do not include private profile/account data or secret-bearing logs.
+Which checks ran and what did they show?
 
-## Evidence and remaining work
+## Compatibility
 
-State exactly what source was inspected, which checks were written and which operations actually ran. Mark tests/builds/evaluations not run when applicable; never copy historical results as current evidence. Name missing app/access, installation/indexing/discovery and release prerequisites.
-
-## Compatibility and recovery
-
-Describe material setup/behavior changes and the scoped rollback target. Source changes do not authorize installation, QMD/cloud sync, account actions, deployment or publication. No automatic test, reviewer or release is requested by this template.
+Mention any affected shortcuts, installation steps, permissions or upstream notices.

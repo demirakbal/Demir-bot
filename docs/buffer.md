@@ -7,7 +7,7 @@ The [optional Python client](../examples/buffer_publisher.py) takes a text file 
 Use Python 3.11 or later. Run the following from the repository root in a macOS or Linux shell. The client uses the Python standard library. The test suite creates temporary databases and substitutes a fake API.
 
 ```sh
-python3 examples/test_buffer_publisher.py
+python3 tests/test_buffer_publisher.py
 python3 examples/buffer_publisher.py --help
 ```
 
@@ -77,4 +77,4 @@ If Buffer accepted a held post, match the account, text and schedule, then recor
 
 The local queue at `~/.demir-bot-buffer/queue.sqlite3` stores plaintext drafts, channel IDs, schedules and receipts. Keep it private. The client requests the API key for each live command and does not store it in SQLite. Do not commit the queue, keys or draft files.
 
-This example supports text posts only. The [offline tests](../examples/test_buffer_publisher.py) exercise the local workflow with mocked API responses. No live post was used to verify this example. Account permissions, service limits and actual delivery depend on Buffer and LinkedIn.
+This example supports text posts only. The [offline tests](../tests/test_buffer_publisher.py) exercise the local workflow with mocked API responses. No live post was used to verify this example. Account permissions, service limits and actual delivery depend on Buffer and LinkedIn.

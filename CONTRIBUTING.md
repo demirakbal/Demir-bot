@@ -1,26 +1,17 @@
 # Contributing to Demir Bot
 
-Start with a request the plugin should handle better. A good issue includes a short example, what you expected and what actually happened. Use invented data when the original request involves a private project.
+Start with the [catalogue](docs/skills.md). Prefer a change to an existing skill when the user’s goal and the required tools are the same.
 
-## Decide where the change belongs
+## Where changes belong
 
-| Symptom | Start here |
-| --- | --- |
-| The wrong skill handles the task | [Coordinator routing](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) |
-| The right skill misses a constraint | Its `SKILL.md` and the relevant reference in the [resource index](RESOURCES.md) |
-| An installation differs from its source | [Installation guide](docs/installation.md) and [troubleshooting](docs/troubleshooting.md) |
-| A workflow needs another tool | [Optional tool selection](plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md) |
+- Put the selection description and main procedure in the skill’s `SKILL.md`. Use `references/` for specialist material that can be read separately. Keep attribution and licence files with the relevant skill.
+- Keep installed tools and their inputs inside [the plugin](plugins/demir-bot-pilot/). Put standalone demonstrations in [examples](examples/README.md) and checks in [tests](tests/README.md).
+- For a new skill, update the [inventory](tests/inventory.json), the [catalogue](docs/skills.md), routing and both manifests together. Keep existing shortcuts working when consolidating skills.
 
-## Prepare a change
+## Pull requests
 
-1. Read [AGENTS.md](AGENTS.md) and work in the source checkout. Installed copies can be replaced during an update.
-2. Keep the change focused. Extend an existing skill when the user’s goal is the same. For a new skill, describe when it should be selected and give a counterexample where another skill fits better.
-3. Keep the two plugin manifests consistent. If the skill list changes, update the [inventory](plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/inventory.json), routing, examples and counts.
-4. Preserve attribution and record upstream sources. See [licensing](docs/licensing.md) before including third-party material.
-5. Review the diff for private files, credentials, personal writing samples and generated caches.
+Explain the problem and show one request that demonstrates the change. List the checks you ran, the result and any compatibility impact. Exclude private profiles, credentials, course materials and real messages. Use [private reporting](SECURITY.md) for security issues and follow the [code of conduct](CODE_OF_CONDUCT.md).
 
-## Open a pull request
+## Versioning
 
-Explain the behaviour change with one before-and-after example. Include the environment and results for any checks you ran, and call out changes to setup or compatibility. The [check guide](plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) covers the optional local suite. When working through Demir Bot, specify which checks you want it to run.
-
-Use the [security reporting process](SECURITY.md) for sensitive issues and follow the [code of conduct](CODE_OF_CONDUCT.md).
+Use a patch for compatible fixes or packaging changes, a minor version for new compatible capabilities and a major version for breaking changes. Before publishing, check the exact files, installation steps, rollback path and [upstream notices](RESOURCES.md#licensing). Record user-visible changes in the [changelog](CHANGELOG.md).

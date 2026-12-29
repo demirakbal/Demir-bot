@@ -26,3 +26,25 @@ If publishing access is absent, keep the final approved text ready for manual po
 ## Current setup evidence
 
 Resolve the active private profile and relevant capabilities.md and publishing-access-history.md entries. Historical access denials apply to their specific routes; do not bypass them. A separate supported provider can have different permissions. Discover tools at use time; account/channel reads never prove publishing.
+
+## Approval and delivery ledger guidance
+
+Read only for persistent publishing queues, multiple workers, stale approvals or uncertain delivery outcomes. Current one-post-at-a-time approval does not require a database. This guidance sends nothing. The separately installed local text-post runtime is described in [Optional local publisher](#optional-local-publisher); read it when using the queue.
+
+Bind approval to immutable final text, attachments/media, destination/account, action and schedule. Preserve exactly what the user approved; hash/version can detect changes but cannot authenticate the approver. Material change invalidates approval. No timers, unanswered questions, inferred consent or general growth goals grant approval.
+
+When implementing a durable publisher later within an explicit request, record draft/version, approved snapshot, authenticated decision, destination and operation ID. Atomically reserve one dispatch attempt and revalidate the approved payload before transport. Store provider receipt/identifier only after supported evidence. Do not append internal metadata to approved public text.
+
+Timeout or missing receipt means unknown, not failed. Hold uncertain attempts; inspect authorized provider evidence before any retry and use supported idempotency semantics where available. Deduplicating local receipts does not guarantee exactly-once external delivery. An in-flight action cannot be assumed recalled; cancellation/revocation requires provider evidence. Keep internal approval metadata private and retention/access scoped.
+
+Source: https://github.com/affaan-m/ECC/blob/main/skills/operator-approval-loop/SKILL.md (reviewed 2026-09-21). Borrowed immutable approval binding, exclusive dispatch and uncertain-outcome handling. Omitted SQL/Python runtime, mandatory contract baseline, automatic internal notices and time-based auto-approval. No implementation tests run.
+
+Reviewed source SHA-256: 6f79952c1498c2748ea13d74ca665c7508ae72068e014e848dee0754e3d650e5
+
+## Optional local publisher
+
+Resolve the active private profile through the bundled demir-bot-pilot:demir-bot skill's references/profile-loading.md. Read `publishing-runtime.md` and local-setup.md there only for a requested operation. They contain host-specific installation evidence and commands, not distributable runtime code. If absent, use supported available capabilities or report the missing setup; do not copy another user's paths/account or install a runtime automatically.
+
+For publishing, preserve exact-action approval, immutable payloads, held uncertain attempts and the trusted-local-caller limitation. Follow actions.md and [Approval and delivery ledger guidance](#approval-and-delivery-ledger-guidance). Installation and account reads never establish publication; no exactly-once delivery guarantee.
+
+Source provenance remains in the private setup record and existing upstream-adaptations.md; resolve original sources before redistribution of executable code.

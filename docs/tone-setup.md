@@ -4,8 +4,6 @@ A short survey gives Demir Bot a separate writing style for each channel. Sharin
 
 You can try the surveys in one conversation without saving anything. The examples below use invented situations. No inbox access or LinkedIn connection is required.
 
-[Compare an email and a LinkedIn post from the same project notes](../examples/professor-email/brief.md).
-
 ## Start here
 
 Copy this request with either survey below. Use both surveys if you want two profiles.
@@ -42,7 +40,7 @@ Try a draft about a scanner that used to treat timeouts as unknown products. The
 
 Check the proposed rules against a second example. Keep tone separate from biography, project results and recipient details. Ask for an exception when a rule depends on the audience.
 
-A sample profile might say “For lecturers, give one sentence of context, make the request explicit and close with a brief thank-you.” A LinkedIn profile might say “Open with the problem, include one technical decision and finish with the lesson.”
+A sample profile might say “For lecturers, give one sentence of context, ask one question and sign off with ‘Kind regards,’ followed by my name on the next line.” A LinkedIn profile might say “Open with the problem, include one technical decision and finish with the lesson.”
 
 With your approval, a local setup can save the summaries in separate files under the [private profile directory](../plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md).
 
