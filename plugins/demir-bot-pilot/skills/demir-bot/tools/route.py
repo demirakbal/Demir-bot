@@ -60,7 +60,11 @@ def select(prompt):
     else:
         text = ' '.join(prompt.casefold().split())[:3000]
         text = re.sub(r'\b(?:not|without|instead of|do not|don.t) (?:an? )?[^,.;]{1,70}(?=[,.;]|$)', ' ', text)
-        if re.search(r'(?:schedule|publish|queue).{0,40}linkedin', text):
+        memory_action = r'\b(?:set up|enable|save|remember|recall|read|load|resume|edit|update|correct|forget|remove|delete)\b'
+        if re.search(memory_action + r'.{0,100}\bshared memory\b', text):
+            name = 'demir-bot'
+            guide = 'demir-bot/references/shared-memory.md'
+        elif re.search(r'(?:schedule|publish|queue).{0,40}linkedin', text):
             name = 'demir-linkedin'
         else:
             name = next((key for key, *patterns in RULES

@@ -5,7 +5,7 @@ The public plugin uses the files under [plugins/demir-bot-pilot](plugins/demir-b
 | Component | Source | Requirements |
 | --- | --- | --- |
 | 30 instruction skills | [Skills](plugins/demir-bot-pilot/skills) | A compatible Codex host. References and skill metadata are included. |
-| Plugin identity and artwork | [Portable manifest](plugins/demir-bot-pilot/plugin.json) and [Codex manifest](plugins/demir-bot-pilot/.codex-plugin/plugin.json) | Public version 2.0.2. Both manifests use the same local robot PNG. |
+| Plugin identity and artwork | [Portable manifest](plugins/demir-bot-pilot/plugin.json) and [Codex manifest](plugins/demir-bot-pilot/.codex-plugin/plugin.json) | Public version 2.1.0. Both manifests use the same local robot PNG. |
 | Launcher and demonstrations | [Selection preview](docs/skills.md#preview-a-choice) and [demo generator](plugins/demir-bot-pilot/skills/project-demonstrations/SKILL.md#local-example) | Python 3.11+. See [optional media dependencies](docs/support-matrix.md) for PDF and video. Sending a prompt requires Codex CLI. |
 | Local diagnostics | [Python helpers](plugins/demir-bot-pilot/skills/demir-bot/tools) | Python standard library, including SQLite for notification records. |
 | QA checks | [Requirements](tests/requirements.txt) and [guide](tests/README.md) | Separate pinned environment for package checks. Ordinary skill use does not need these packages. |

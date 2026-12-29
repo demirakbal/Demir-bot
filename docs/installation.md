@@ -1,6 +1,6 @@
 # Install Demir Bot locally
 
-This guide installs [all 30 skills](skills.md) in version 2.0.2. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
+This guide installs [all 30 skills](skills.md) in version 2.1.0. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
 
 ## Clone the repository
 

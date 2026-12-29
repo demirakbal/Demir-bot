@@ -4,6 +4,10 @@
 
 Run `codex plugin list --json`. Record the current version, marketplace and source path. Check for local edits and retain a copy of the last working revision. Keep private profiles and queues outside the source checkout.
 
+## Moving to 2.1.0
+
+Refresh the plugin using your existing marketplace. [Shared memory](../plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) is optional. Your old profiles stay in place. There is no automatic migration or account connection.
+
 ## Moving from 2.0.1 to 2.0.2
 
 The skills keep their names and selection rules. In the source checkout, use [tests/](../tests/README.md) for offline checks and evaluation cases. Open each skill’s `SKILL.md` for instructions and examples. Existing private profiles and tool paths are unchanged.

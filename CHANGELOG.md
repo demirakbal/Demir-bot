@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 · 29 December 2026
+
+- Added optional [shared memory](plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) for approved notes in a private Library or local folder. The coordinator handles recall, changes and removal across the same 30 skills.
+
 ## 2.0.2 · 29 December 2026
 
 - Each specialist now keeps its instructions and local examples together. The installation path, 30 skill names and five older shortcuts remain unchanged.

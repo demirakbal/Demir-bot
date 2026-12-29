@@ -124,9 +124,7 @@ For authorized persistence, preserve a stable record locator, scope/owner, minim
 
 The [upstream unified-memory guidance](https://github.com/affaan-m/ECC/blob/main/skills/unified-memory/SKILL.md) describes a separately installed ecc-universal runtime, portable Markdown vault records, explicit project/team/user scopes and optional MCP access. Its harness labels filter routing rather than authenticate readers. Adopting it adds executable distribution, storage, per-client configuration, correction/deletion and lifecycle obligations. This task reviewed the moving-main guidance only; no runtime/code audit, version pin, dependency install or operation was performed. It is not treated as installed or production-ready.
 
-Decision for the current Demir Bot source: reuse existing profile, source-ownership and compact handoff mechanisms. A separate cross-client vault needs a concrete unsupported transfer requirement and scoped setup decision; generic desire for continuity does not justify duplicate storage. The procedure here is saved; cross-client runtime transfer remains unimplemented until an actual source/client/recipient is selected.
-
-Expected example, not an execution: an authorized Codex-to-Work handoff carries a non-private requirement locator, current implementation state and remaining action, while private email tone remains local unless its transfer is authorized. No-action case: a self-contained question does not export memory or enumerate other clients' histories.
+For explicit cross-client requests, use the [shared memory procedure](../../shared-memory.md) with the user's private Library or a selected private directory. Keep source material with its original owner. Only approved notes cross this boundary. A self-contained question needs no memory lookup.
 
 ## Observable loading and duplication
 

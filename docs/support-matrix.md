@@ -1,6 +1,6 @@
 # Compatibility and dependencies
 
-The public Codex package is `demir-bot-pilot` version **2.0.2**. It contains one coordinator, 29 specialists and the robot artwork.
+The public Codex package is `demir-bot-pilot` version **2.1.0**. It contains one coordinator, 29 specialists and the robot artwork.
 
 | Feature | What you need | What is included |
 | --- | --- | --- |
@@ -9,6 +9,7 @@ The public Codex package is `demir-bot-pilot` version **2.0.2**. It contains one
 | [Offline workflows](../examples/README.md) | Python 3.11+ and Git for repository inspection | Sample data, local scoring, citation review, charts and study materials. |
 | [Demo exports](../plugins/demir-bot-pilot/skills/project-demonstrations/SKILL.md#export-the-walkthrough) | ReportLab for PDF. Pillow, FFmpeg with libx264 and a supported font for MP4. | Optional exports of the synthetic retrieval example. |
 | Project roles | A host with project profile support | Four [role definitions](../.codex/agents) in the repository. They are separate from the installed plugin. |
+| [Shared memory](../plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) | Python 3.11+ on macOS or Linux for the helper. Library writes require a client with versioned file access. | Optional personal and project notes. Each installer selects their own storage. |
 | Personal writing | A sample or an accessible private profile | [Email and LinkedIn surveys](tone-setup.md). Your answers stay outside the package. |
 | Research and video | Supplied material or a supported provider | [Visual walkthrough](youtube-learning.md) with direct frame inspection where supported. Optional Gemini client requires Python 3.11+ and a key for live use. Coverage depends on source access. |
 | Connected tools | Separate connections for GitHub, Firecrawl, Figma and other providers | [Routing guidance](../plugins/demir-bot-pilot/skills/demir-bot/references/plugin-routes.md). Each service controls its own permissions and costs. |

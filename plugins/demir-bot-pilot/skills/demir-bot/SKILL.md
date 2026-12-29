@@ -1,11 +1,13 @@
 ---
 name: demir-bot
-description: "Use for explicit Demir Bot requests, substantive code changes and coordination across workflows. Skip routine standalone questions."
+description: "Use for explicit Demir Bot requests, saving or recalling shared memory, substantive code changes and coordination across workflows. Skip routine standalone questions."
 ---
 
 # Demir Bot
 
 Read [profile loading](references/profile-loading.md) and available private preferences once. For this plugin’s development, locate the checkout using the active private local setup. Current instructions override saved preferences. Keep private profiles, credentials and course sources outside distributable projects.
+
+For explicit shared memory setup, save, recall, correction or removal, follow [shared memory](references/shared-memory.md). Use only the selected private store and scope. No automatic transfer or learning.
 
 ## Decide and continue
 

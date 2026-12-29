@@ -2,7 +2,7 @@
 
 A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
-[Install 2.0.2](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
+[Install 2.1.0](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
 ## Why I built it
 
@@ -28,6 +28,10 @@ The optional [command-line launcher](docs/skills.md#preview-a-choice) previews w
 1. [Clone the repository](docs/installation.md#clone-the-repository) in a terminal.
 2. Follow the [installation guide](docs/installation.md#install-in-your-regular-codex-environment) or [try an isolated installation](docs/installation.md#try-an-isolated-installation).
 3. Start a new Codex session and try the [first request](docs/installation.md#choose-a-skill).
+
+## Pick up where you left off
+
+Ask Demir Bot to remember a project decision and recall it in a later session. [Shared memory](plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) is optional. Use your own private ChatGPT Library across supported clients or keep notes in a private local folder. Installing the plugin creates no notes and connects no accounts.
 
 ## Optional integrations
 
