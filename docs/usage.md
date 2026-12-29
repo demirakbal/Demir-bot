@@ -2,6 +2,8 @@
 
 Start with an outcome, the material to use and any limits that matter. You can name a specialist directly or let the [coordinator](how-it-works.md) choose one.
 
+[Find a specialist by task](skills.md) or [preview the local launcher](skills.md#preview-a-choice). Use a named shortcut when you need a specific workflow.
+
 ## Requests to try
 
 | Goal | Example |

@@ -32,6 +32,12 @@ Use the [sample chapter](examples/chapter.md) as a template. Give each concept a
 
 Read `map.md` and `lessons.md`, then try `revision.md` before checking its cited answers. The converter extracts source text, so keep private courses local. Check the excerpts and fill-in questions before studying. Adaptive practice revisits a missed card after up to two others. Oral practice asks you to assess your claim, evidence and limitation.
 
+## Choose this workflow
+
+Use this when you have notes or a chapter and want to practise. For a recorded lesson, [identify the relevant moments first](../youtube-learning/SKILL.md) and keep their timestamps with the notes.
+
+Use `$demir-bot-pilot:interactive-learning` to select it directly in a compatible Codex client. You can also [preview the local route](../demir-bot/references/automatic-selection.md).
+
 ## Design references
 
 [sebastianhaba/book-to-course-skill](https://github.com/sebastianhaba/book-to-course-skill/tree/f8a6946335aaca44ae55052ee04bacfad2442940)

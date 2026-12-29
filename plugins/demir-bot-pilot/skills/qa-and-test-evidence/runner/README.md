@@ -1,6 +1,8 @@
-# Free local evaluation runner
+# Local evaluation runner
 
-This standard-library Python runner makes **zero model/API calls** and needs no key, extra service, installation or paid API. Responses can be produced manually using an existing subscription, subject to its limits and available models. It is not an automatic subscription API or a verified tool-disabled model host. A prompt asking for no tools does not enforce isolation.
+This Python tool prepares **69 synthetic cases** and records reviews. It uses the standard library and makes no model calls. You supply responses separately. Any model you choose has its own access requirements and usage limits.
+
+Use the [package checks](../checks/README.md) to verify files and examples. Use the [local launcher](../../demir-bot/references/automatic-selection.md) to inspect automatic selection. The runner supplies instruction excerpts directly, so its scores measure how a response follows those instructions.
 
 ## Workflow
 

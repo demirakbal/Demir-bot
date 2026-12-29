@@ -34,6 +34,12 @@ Open `index.html` and follow the links to the one-page handout and 45-second sil
 
 The PDF requires ReportLab. The video requires Pillow, FFmpeg with libx264 and DejaVu Sans, Helvetica or Arial. Omit either flag to skip that dependency. The default HTML needs neither.
 
+## Choose this workflow
+
+Use this to explain how working code produced a result. For the scoring rules and alternate retrieval cases, see [AI and RAG evaluation](../ai-rag-evaluation/README.md).
+
+Use `$demir-bot-pilot:project-demonstrations` to select it directly in a compatible Codex client. You can also [preview the local route](../demir-bot/references/automatic-selection.md).
+
 ## Design references
 
 [felipesalinasr/show-my-code](https://github.com/felipesalinasr/show-my-code/tree/acfacc795f5fdcbb1cfb50f470ff9ec45ff7c4ea) · [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram/tree/f964cb366db4eb65f98c4a754321ca6a349cdc1d) · [Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll/tree/31a0f83770e50f689eb3f6c6cd28430b2f31a47f)

@@ -1,8 +1,10 @@
 # Demir Bot — future work roadmap
 
+> **Historical plan from October 2026.** This snapshot preserves original issue numbers and decisions. For current work, use the [public roadmap](../roadmap.md), [changelog](../../CHANGELOG.md) and [installation results](../installation.md#installation-results).
+
 Updated: 16 October 2026. This roadmap contains **future implementation, work needing verification, public-release work and explicitly deferred items only**. Completed implementation entries and historical execution logs have been removed from this planning document. Retained legacy item numbers are traceability references, not a fresh instruction to implement an entire old catalogue.
 
-**For current features and architecture, read the [Demir Bot website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site). This roadmap is only for future work.** The current-feature, architecture and 062–065 alignment is published as website version 29. Use this Markdown for current planning; publication and installation do not establish runtime behavior.
+**For current features and architecture, read the [Demir Bot website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site). This roadmap is only for future work.** The current-feature, architecture and 062–065 alignment is published as website version 29. This was the planning source in October 2026. Publication and installation do not establish runtime behavior.
 
 This Markdown file is the canonical future-work roadmap. Its PDF companion is an older September rendering and is not the current plan; regeneration is a separate future deliverable if requested. Work from the canonical checkout resolved through the active private profile, never an installed cache or archived roadmap.
 

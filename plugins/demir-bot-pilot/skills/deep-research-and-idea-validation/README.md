@@ -29,3 +29,9 @@ python3 -B tools/research.py compare reviewer-a.json reviewer-b.json
 ~~~
 
 Review the mean and spread for each criterion alongside the original comments. Investigate disagreements and reveal the mapping only after scoring. Similar scores alone cannot establish novelty.
+
+## Choose this workflow
+
+Use this to follow citations or compare an idea with related work. For a specific claim about a chart, check its underlying counts with [scientific visualization](../scientific-visualization/README.md).
+
+Use `$demir-bot-pilot:deep-research-and-idea-validation` to select it directly in a compatible Codex client. You can also [preview the local route](../demir-bot/references/automatic-selection.md).

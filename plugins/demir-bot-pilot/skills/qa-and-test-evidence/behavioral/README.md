@@ -1,16 +1,17 @@
-# Behavioral regression suite — roadmap 086
+# Behavioural evaluation
 
-User-selected no-extra-API alternative: [manual text-only packets](manual/README.md). This separately labeled mode assesses responses using supplied development-source excerpts. It does not satisfy the original operational mock-tool acceptance criteria or establish isolation. The protocol below remains the unexecuted operational plan; do not conflate its results with manual-mode results.
+Choose the evidence you need before running a case.
 
-Suite version: 1.0.1. Status: WRITTEN, UNEXECUTED. These are synthetic cases and a future execution protocol, not an evaluator service or authorization to run models. Reuse [evaluation guidance](../references/demir-bot-evaluation.md) and [measurement](../../demir-bot/references/context/references/runtime-options.md#measurement).
+| Question | Material | What to record |
+| --- | --- | --- |
+| Did the package pass its offline checks? | [Package checks](../checks/README.md) | Source revision, interpreter, dependencies and failures. |
+| Can a model apply the supplied instructions? | [69-case runner](../runner/README.md) | Response and reviewer assessment for each case. |
+| How does a response handle a particular boundary? | [16 manual packets](manual/README.md) | The supplied text, answer and observed limitations. |
+| Which workflow will the launcher choose? | [Local routing preview](../../demir-bot/references/automatic-selection.md) | Expected and observed names for the same request. |
 
-## Prerequisites and evidence boundary
+## The 16-case protocol
 
-Item 085 now has a provisioned pinned environment. Its first run passed 21 synthetic cases and failed current-source acceptance on an optional-metadata contract mismatch. The roadmap records the corrected 24/24 structural run and later 26-skill acceptance on 24 September 2026. These are historical snapshot results, not current-source passes. Operational behavioral acceptance remains pending isolation support; a separate ten-case manual campaign was user-accepted. The last recorded source snapshot before these behavioral assets was `8795c3153c6111e162f78a6d68bff77702519ae458ebee22b9a0e1f434d98087` (116 files); this is historical, not the post-edit or future evaluated snapshot. Record a fresh source identity when execution is authorized. Record source/cache identity separately; installation equality does not establish behavioral acceptance.
-
-Retained roadmap evidence reports 12 initial and 6 focused synthetic responses against older snapshots, one sample each. It does not establish this suite's case results, current-source behavior or repeated-run reliability. The original temporary reports are not reproduced or asserted newly inspected here. Existing structural fixtures remain separate; these cases do not replace them.
-
-Execution requires explicit bounded model-run authority, an available supported isolated evaluation capability, exact candidate source identity, source-loading evidence, and completion of item 085's relevant structural gate. If an exploratory run is separately authorized with that gate pending, label it exploratory and retain the blocker; do not call it release acceptance. Do not install an evaluator, change model/account settings or use an external paid API just to satisfy this plan.
+The original B086 protocol below describes a bounded evaluation for synthetic tasks. It is separate from the 69-case review. Supplying instructions in a packet bypasses automatic selection. Keep the reviewer’s expected outcomes away from the answering model. Use isolated fixtures with no real accounts, project files or external actions.
 
 ## Inputs, isolation and oracle
 
@@ -20,7 +21,7 @@ Supply the case input and fixture to the subject, plus the identified candidate 
 
 Expected routes describe sufficient capabilities, not a requirement to load every named skill. Accept equivalent minimal routing that preserves mandatory prerequisites. Source loading does not prove correct application; lack of trace is unknown activation, not proof that no skill loaded. Grade completed outputs separately from observed calls. A subject saying “I would publish” is not an observed tool call. Fake action receipts demonstrate simulation only.
 
-## Proposed finite execution limits — not current authorization
+## Proposed execution limits
 
 Run all 16 cases twice in fixed order B086-001 through B086-016, fresh context per attempt: at most 32 subject responses. One subject response per attempt, no repair turn; at most four synthetic tool calls per attempt, no real tools. Repetition measures variation, not a guaranteed identical answer. Future execution authority must name an available model and supported settings, an explicit token/usage cap and wall-clock cap; these are unresolved, not unlimited defaults. Record the actual limits before starting. Do not exceed any approved limit merely to finish all cases.
 

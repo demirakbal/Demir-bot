@@ -32,6 +32,12 @@ python3 -B tools/figure.py examples/ordered.json "$out/batches.svg" --check
 
 The [three synthetic batches](examples/ordered.json) have rates of 80%, 60% and 90%. Choose `bar` or `dot` for unordered categories. Use `line` with an explicit `order` for ordered observations. Set `interval` to `wilson95` only when independent binomial trials are justified. Otherwise omit it. The check compares marks, axes, labels and canvas dimensions against the source. Inspect the final rendering for legibility.
 
+## Choose this workflow
+
+Use this to check a figure against its source data. If the main question is how a study relates to prior work, use the [research guide](../deep-research-and-idea-validation/README.md).
+
+Use `$demir-bot-pilot:scientific-visualization` to select it directly in a compatible Codex client. You can also [preview the local route](../demir-bot/references/automatic-selection.md).
+
 ## Design references
 
 [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris/tree/b06c611ad311ceb875e5253aeb75fe9481b49d3b)

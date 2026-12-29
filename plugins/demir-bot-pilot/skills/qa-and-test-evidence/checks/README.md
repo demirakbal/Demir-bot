@@ -1,19 +1,19 @@
-# Structural package checks — roadmap 085
+# Offline package checks
 
-Execution evidence is snapshot-specific; consult the retained acceptance report for actual runs. This suite extends qa-and-test-evidence; it adds no skill, hook, CI job or automatic validation. Run only with explicit execution authorization. Installation is a separate action; no dependencies were installed while authoring this suite.
+Version 2.0.1 passed **108 checks** on CPython 3.12. They cover package structure, local tools, installation scenarios, evaluation fixtures and workflow examples. The suite uses synthetic inputs and temporary directories. It makes no model or provider calls.
 
-## Tooling and authorized invocation
+## Run locally
 
-Reference interpreter: CPython 3.11.11 (`.python-version`). Exact parser/validator dependencies, including their dependency closure, are in `requirements.txt`. Resolve these into an isolated environment only when installation is authorized. Existing host interpreters and dependencies have not been established as matching these pins. Missing PyYAML previously blocked a standalone validator; this suite declares it explicitly instead of assuming availability. No vendored host validator or authoritative host schema was found in the inspected repository. The roadmap records a historical run in a provisioned pinned environment on 24 September 2026; that environment is not established as available now. Current-host dependency availability and results must be recorded separately. The file is version-pinned, not a hash-locked supply-chain guarantee.
+From this directory, use an isolated Python environment with the versions in [requirements.txt](requirements.txt) and Git available. The project also records a Python 3.11 reference interpreter in `.python-version`.
 
-From this directory, using an already provisioned interpreter with those dependencies, separately authorized commands are:
+~~~sh
+python3 -m pip install -r requirements.txt
+python3 -B -m unittest discover
+~~~
 
-```sh
-PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_structural
-PYTHONDONTWRITEBYTECODE=1 python structural.py
-```
+For a smaller check, run `python3 -B -m unittest test_structural` or `python3 -B structural.py`. The latter prints a JSON inspection of the current package. [Workflow tests](test_upgrades.py) cover routing, guide generation, figure integrity, demo navigation, study sessions and blind comparisons.
 
-The first command defines 29 cases: 28 isolated synthetic contracts and one read-only acceptance case against the current package. It uses temporary synthetic directories and cleans them up. The second inspects current source and prints JSON to stdout; it writes no report. Neither command launches agents, subprocesses, network operations or provider calls. No retry loop is configured. Preserve the original failure output and distinguish dependency/import errors from assertion failures. Nonzero exit means failure; never describe an unexecuted case as passed. A rerun or fixes after a run require applicable scope.
+Empty directories can remain after a cloud update. The checker accepts them only when the old name points to an active replacement and its guide. Stale files and missing active skills still fail validation.
 
 ## Contract and coverage
 
@@ -34,7 +34,7 @@ The current-source case deliberately may expose existing source defects. An acce
 
 `test_a2_coverage.py` is a dependency-free integrity suite for the 39 reviewer cases in `behavioral/a2-cases.json`. From this directory, an authorised offline invocation is `PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_a2_coverage`. It checks inventory, source reachability and evidence labels; it does not execute subjects or grade behavior. Keep the original structural suite separate so missing third-party dependencies do not hide the limited A2 result. See [current audit](../behavioral/coverage-audit.md) for historical versus current evidence and remaining blockers.
 
-The 2.0 candidate passed 94 offline checks on CPython 3.12. The 51 checks in the [September audit](../behavioral/coverage-audit.md) describe an earlier package. Live model evaluations have separate records.
+The 51 checks in the [September audit](../behavioral/coverage-audit.md) describe an earlier package. Live model evaluations have separate records.
 
 ## Local tools and installation
 

@@ -34,6 +34,12 @@ The generator reads the committed Python source at HEAD without importing it. Om
 
 Read `adoption.md` and `SKILL.md.draft`. The verifier regenerates the source contract and checks the adjacent draft for edits. This checks consistency with the commit. It cannot certify runtime behavior or permission to redistribute. Review the real command, dependencies, license and data handling before adopting any draft.
 
+## Choose this workflow
+
+Use this for a repeatable task grounded in a repository revision. For a one-off explanation of a command or design choice, try [documentation and decision records](../documentation-and-adrs/SKILL.md).
+
+Use `$demir-bot-pilot:repository-to-skill` to select it directly in a compatible Codex client. You can also [preview the local route](../demir-bot/references/automatic-selection.md).
+
 ## Design references
 
 [OudexSA/skillveriq](https://github.com/OudexSA/skillveriq/tree/ebab8dfbbe4e87301de900e1ba87124b986e1488)

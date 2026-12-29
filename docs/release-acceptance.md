@@ -1,6 +1,6 @@
 # Release checklist
 
-Use this checklist for a specific distribution package. The [public repository](../README.md) provides the development source. The [installation record](installation.md#results-from-28-december-2026) describes checks on particular snapshots.
+Use this checklist for a specific distribution package. The [public repository](../README.md) provides the development source. The [installation record](installation.md#installation-results) describes checks on particular snapshots.
 
 ## Before packaging
 

@@ -20,6 +20,12 @@ The last matching observation is at 2.4 seconds. The first visible mismatch is a
 
 Use a supported video viewer or inspect the frames yourself. Record expected and observed labels at increasing timestamps. The helper compares those annotations. It does not decode video or reproduce the failure. Keep recordings and personal identifiers private.
 
+## Choose this workflow
+
+Use this when the goal is to reproduce a defect. If the recording shows how a new feature should behave, move to [demonstration-based development](../demonstration-development/README.md).
+
+Use `$demir-bot-pilot:visual-debugging` to select it directly in a compatible Codex client. You can also [preview the local route](../demir-bot/references/automatic-selection.md).
+
 ## Design references
 
 [akashp1712/screenrec-bug-repro](https://github.com/akashp1712/screenrec-bug-repro/tree/86cf901ffbb4528a03179cf8d1087a9872d9b951) · [invlwz/software-testing-skill](https://github.com/invlwz/software-testing-skill/tree/2db9fa4c79ea94d1ebb6a2da7152ecd81f3c9fb0)

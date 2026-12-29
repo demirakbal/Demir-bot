@@ -1,6 +1,6 @@
 # Install Demir Bot locally
 
-Version 2.0.1 includes 30 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual video learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
+Version 2.0.1 includes 30 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual YouTube learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
 
 ## Install in your regular Codex environment
 
@@ -39,6 +39,8 @@ Start a new session and choose Demir Bot from the plugin picker. For a specific 
 > Use $demir-bot-pilot:ai-rag-evaluation. My search reads the first two pages. It ranked the expected page third, even though the text was extracted correctly. What went wrong?
 
 The expected page fell outside the two results supplied to the model. The first place to investigate is ranking. To check whether Codex used the specialist, inspect the session’s skill activity. A correct answer alone cannot establish that.
+
+To choose from a plain-language request, [preview a route](skills.md#preview-a-choice) locally before using Codex.
 
 The [optional launcher](../plugins/demir-bot-pilot/skills/demir-bot/references/automatic-selection.md) can choose a workflow without a project file. Codex controls automatic selection in ordinary chats. Execution Details is available only on explicit request. If your project uses an AGENTS.md file, you can add this optional instruction to encourage selection for the whole project.
 
@@ -115,9 +117,9 @@ To reproduce the missing-file demo, run this next block in the same shell. It mo
 )
 ```
 
-### Results from 28 December 2026
+### Installation results
 
-Codex CLI 0.180.0-alpha.5.1 on macOS discovered and enabled all 30 skills in a fresh installation from a local clone. All installed files matched the package. A separate disposable marketplace exercised the upgrade from 0.1.5, rollback to the previous version and reinstall. Synthetic private profiles remained intact.
+On 29 December 2026, Codex CLI 0.180.0-alpha.5.1 on macOS discovered and enabled all 30 skills in a fresh installation from a local clone. All installed files matched the package. A separate disposable marketplace exercised the upgrade from 0.1.5, rollback to the previous version and reinstall. Synthetic private profiles remained intact.
 
 The [offline package suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) passed 108 checks using Python 3.12 and the listed dependency versions. The 14 Buffer and Gemini example tests used simulated responses. These tests cover package structure, local helpers and examples. The [model evaluation](how-it-works.md#verification) covers a separate set of synthetic requests. The integration checks used no live provider accounts.
 

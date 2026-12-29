@@ -4,6 +4,10 @@
 
 Run `codex plugin list --json`. Record the current version, marketplace and source path. Check for local edits and retain a copy of the last working revision. Keep private profiles and queues outside the source checkout.
 
+## Moving from 0.1.5 to 2.0.1
+
+Seven skills were added and five previous entry points moved into existing workflows. The total changed from 28 to 30. Use the [shortcut migration table](workflows.md#update-older-shortcuts) to update saved prompts. Your separate email and LinkedIn preferences can stay where they are.
+
 ## Refresh a local install
 
 For a clean clone following the public main branch, update the source using a fast-forward only. Review any local changes before proceeding. The example below uses the marketplace from [regular installation](installation.md#install-in-your-regular-codex-environment).

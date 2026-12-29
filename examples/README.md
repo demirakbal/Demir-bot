@@ -11,6 +11,6 @@ The first two examples use fictional inputs. The Python client is runnable and s
 
 See the [cookbook](../docs/cookbook.md) for more requests and [tone setup](../docs/tone-setup.md) for reusable writing preferences.
 
-## Try the seven new workflows
+## Reproduce a workflow
 
-[Run the retrieval demo](../docs/workflows.md#reproduce-the-retrieval-example) with Python 3.11 or later. Open the generated page and follow the links from input to report. The [workflow guides](../docs/workflows.md) include six other examples and the local tools used to check them.
+[Run the retrieval demo](../docs/workflows.md#reproduce-the-retrieval-example) with Python 3.11 or later. Open the generated page and follow the links from input to report. The [workflow guides](../docs/workflows.md) include a research comparison, a chart audit and an adaptive quiz. To try automatic selection without sending a prompt, use the [local preview](../docs/skills.md#preview-a-choice).

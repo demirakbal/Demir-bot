@@ -4,7 +4,8 @@ This inventory links the actual reference files and retained notices. Private pr
 
 ## Project documentation
 
-- [Seven workflow guides and shortcut migration](docs/workflows.md)
+- [All 30 skills with example requests](docs/skills.md)
+- [Worked examples and shortcut migration](docs/workflows.md)
 - [Design credits for 20 projects](docs/credits.md)
 
 - [Email and LinkedIn tone surveys](docs/tone-setup.md)

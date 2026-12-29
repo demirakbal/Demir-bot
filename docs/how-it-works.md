@@ -38,10 +38,18 @@ A settings screen replaces a valid value of zero with the default. If the user a
 
 A writing skill can produce a draft without access to an account. Publishing requires a separate integration. The [Buffer example](buffer.md) shows where an instruction becomes an enforceable software check. The client presents the destination and delivery settings, then reserves a reviewed draft in a SQLite transaction before contacting Buffer. If the response is lost, the record stays on hold.
 
+## Selection in the CLI and in chat
+
+The optional [launcher](skills.md#preview-a-choice) reads the request locally. It checks named shortcuts first, then matches phrases to a single workflow. For an unmatched request it keeps the original text. A preview ends there. With `--run` it sends the routed prompt to an ephemeral, read-only Codex CLI session.
+
+A chat client controls its own picker. If the task requires a particular specialist, [name it directly](installation.md#choose-a-skill).
+
 ## Verification
 
-The [installation guide](installation.md#verify-the-installation) covers source comparison. The [QA suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) checks package structure and local behaviour. The [evaluation runner](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/runner/README.md) pairs each request with the relevant instructions. It measures how the model applies the supplied guidance.
+**Launcher selection.** On 29 December 2026, the launcher chose the intended specialist for 29 synthetic requests, one per specialist. The set included an explicit request for Execution Details. The live Codex checks compared responses with the opening instructions in the selected guides. All 29 matched after 14 were retried with read access to installed guides. These checks cover one prompt per route and the handoff to Codex. They do not measure accuracy on arbitrary requests or automatic selection in ordinary chats.
+
+**Package and response checks.** The [installation guide](installation.md#verify-the-installation) covers source comparison. The [QA suite](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/README.md) checks package structure and local behaviour. The [evaluation runner](../plugins/demir-bot-pilot/skills/qa-and-test-evidence/runner/README.md) pairs each request with the relevant instructions. It measures how the model applies the supplied guidance.
 
 In the first GPT-6.3 Astra run, 62 of 69 responses met the criteria. Four missed a requirement and three were inconclusive. The misses involved focus verification, CI timeouts, conflicting requirements and reduced motion. Two tasks lacked necessary example data. The event recorder could not distinguish a warning from a tool action in the first case.
 
-After revising the instructions and inputs, all nine affected cases met the criteria in a separate run. The two runs used different inputs. Neither establishes automatic skill selection. For a specific workflow, [select the named specialist](installation.md#choose-a-skill).
+After revising the instructions and inputs, all nine affected cases met the criteria in a separate run. The two runs used different inputs. The response review measures how the model applied supplied guidance. The launcher check above measures which guide it selected.

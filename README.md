@@ -1,8 +1,10 @@
 # <img src="plugins/demir-bot-pilot/demir-bot.png" alt="" width="56" height="56" align="center"> Demir Bot
 
-A modular Codex plugin for software engineering, research, coursework and writing. It brings project rules and personal preferences into each task, from reviewing code to explaining the results.
+Demir Bot is a Codex plugin with **one coordinator and 29 specialist skills**. Use it to turn a screen recording into a bug report, trace a missing answer through a search pipeline or build a quiz from your own notes.
 
-[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse the 30 skills](plugins/demir-bot-pilot/skills/) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
+**Version 2.0.1** · [Try the offline demo](docs/workflows.md#reproduce-the-retrieval-example) · [Preview automatic skill selection](docs/skills.md#preview-a-choice)
+
+[Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site) · [Browse all 30 skills](docs/skills.md) · [Install the plugin](#get-started) · [Get the pet](#install-the-optional-pet) · [Roadmap](docs/roadmap.md)
 
 ## Why I built it
 
@@ -38,9 +40,9 @@ The first decision is what counts as an unknown product. A successful lookup wit
 
 ## Try a retrieval demo
 
-A search assistant can miss an answer even when it has read the right document. In this [offline walkthrough](docs/workflows.md#reproduce-the-retrieval-example), the right page ranks third and the system only reads two pages. Follow the input through a Python scorer to a clickable report using synthetic data.
+A search assistant can miss an answer even when it has read the right document. In this [offline walkthrough](docs/workflows.md#reproduce-the-retrieval-example), the right page ranks third and the system only reads two pages. Run the Python scorer on three synthetic queries and open the interactive report. One of the two answerable queries succeeds. The third has no expected answer and is scored separately. You can also [export a one-page PDF or a 45-second silent replay](plugins/demir-bot-pilot/skills/project-demonstrations/README.md#export-the-walkthrough).
 
-## Seven workflows to explore
+## Workflows to explore
 
 | Try asking | Guide |
 | --- | --- |
@@ -50,9 +52,10 @@ A search assistant can miss an answer even when it has read the right document. 
 | Does this CLI actually support the flag in the tutorial? | [Repository to skill](plugins/demir-bot-pilot/skills/repository-to-skill/README.md) |
 | Did the chart use the right denominators? | [Scientific visualization](plugins/demir-bot-pilot/skills/scientific-visualization/README.md) |
 | Can a reviewer replay the result from a sample input? | [Project demonstrations](plugins/demir-bot-pilot/skills/project-demonstrations/README.md) |
+| How does my idea compare with four anonymised studies? | [Research and citation tools](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/README.md) |
 | Quiz me from these pages and cite the answer. | [Interactive learning](plugins/demir-bot-pilot/skills/interactive-learning/README.md) |
 
-[Update older shortcuts](docs/workflows.md#update-older-shortcuts) · [Browse worked examples](examples/README.md)
+[How the launcher was checked](docs/how-it-works.md#verification) · [Update older shortcuts](docs/workflows.md#update-older-shortcuts) · [Browse worked examples](examples/README.md)
 
 ## Skills and integrations
 

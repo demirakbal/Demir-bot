@@ -1,12 +1,15 @@
 # Changelog
 
-## 2.0.1 · Release candidate
+## 2.0.1 · 29 December 2026
 
 - Fixed a routing error that treated “report” as “repo” when a request also mentioned a skill. Added checks for both terms.
+- Updated package checks to tolerate empty folders left by migrated skills while flagging stale files.
+- Added a [catalogue](docs/skills.md) with one example for each specialist and instructions for previewing a route.
 
-## 2.0.0 · Release candidate
+## 2.0.0 · Development history
 
 - Added seven workflows with local examples for retrieval evaluation, visual debugging, demonstration requirements, repository guides, scientific figures, project walkthroughs and interactive lessons.
+- Added an optional [local launcher](docs/skills.md#preview-a-choice), citation and blind review tools, adaptive study sessions, chart checks, draft skill generation and optional PDF and video exports.
 - Consolidated five entry points into the coordinator, assignment planner and personal writing. See the [replacement names](docs/workflows.md#update-older-shortcuts).
 - Updated trigger descriptions, checks, test packets and both manifests. The package now exposes 30 skills.
 - Recorded [20 design references](docs/credits.md) and preserved existing upstream notices.
@@ -39,7 +42,7 @@ Versions refer to the public Codex plugin manifests. The [roadmap](docs/roadmap.
 - Added regular and isolated installation instructions, a barcode scanner example and a guide to optional integrations.
 - Verified that a clean local installation contained all 224 files, including the artwork.
 
-[View the source snapshot](https://github.com/demirakbal/Demir-bot/tree/8c7a54316c6b0c621289ec85f4d1835640f85941) · [Installation results](docs/installation.md#results-from-28-december-2026)
+[View the source snapshot](https://github.com/demirakbal/Demir-bot/tree/8c7a54316c6b0c621289ec85f4d1835640f85941) · [Installation results](docs/installation.md#installation-results)
 
 ## 0.1.1 · October 2026
 

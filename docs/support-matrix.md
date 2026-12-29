@@ -5,6 +5,9 @@ The public Codex package is `demir-bot-pilot` version **2.0.1**. It contains one
 | Feature | What you need | What is included |
 | --- | --- | --- |
 | Local plugin | Codex with local marketplace support | [Two manifests, skills and artwork](../plugins/demir-bot-pilot/). The [setup guide](installation.md) creates a local marketplace. |
+| [Routing preview](skills.md#preview-a-choice) | Python 3.11+ | Local matching for 29 specialists and the coordinator. Sending a request also requires Codex CLI and access to a model. |
+| [Offline workflows](workflows.md) | Python 3.11+ and Git for repository inspection | Sample data, local scoring, citation review, charts and study materials. |
+| [Demo exports](../plugins/demir-bot-pilot/skills/project-demonstrations/README.md#export-the-walkthrough) | ReportLab for PDF. Pillow, FFmpeg with libx264 and a supported font for MP4. | Optional exports of the synthetic retrieval example. |
 | Project roles | A host with project profile support | Four [role definitions](../.codex/agents/) in the repository. They are separate from the installed plugin. |
 | Personal writing | A sample or an accessible private profile | [Email and LinkedIn surveys](tone-setup.md). Your answers stay outside the package. |
 | Research and video | Supplied material or a supported provider | [Visual walkthrough](youtube-learning.md) with direct frame inspection where supported. Optional Gemini client requires Python 3.11+ and a key for live use. Coverage depends on source access. |
@@ -16,7 +19,7 @@ The public Codex package is `demir-bot-pilot` version **2.0.1**. It contains one
 
 ## Tested configuration
 
-See [installation results](installation.md#results-from-28-december-2026) for the tested CLI, offline checks and limits.
+See [installation results](installation.md#installation-results) for the tested CLI, offline checks and limits.
 
 Plugin discovery, icon placement and external tools can vary by client. The private ChatGPT package can keep additional references separate from the shared skill instructions. Local installation does not synchronise it.
 
