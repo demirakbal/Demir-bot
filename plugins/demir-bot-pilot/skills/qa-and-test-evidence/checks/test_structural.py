@@ -141,6 +141,19 @@ class StructuralContracts(unittest.TestCase):
         self.assertEqual(["agent-route: skills/alpha/SKILL.md"], self.errors())
 
     def test_skill_directory_without_metadata(self):
+        self.write("skills/demir-bot/references/legacy-routes.json", json.dumps({
+            "old-alpha": {"skill": "alpha", "guide": "alpha/references/source.md"}
+        }))
+        (self.root / "skills/old-alpha/agents").mkdir(parents=True)
+        self.assertFalse(any("old-alpha" in e for e in self.errors()))
+        self.write("skills/old-alpha/agents/leftover.txt", "stale")
+        self.assertIn("missing-skill-file: skills/old-alpha/SKILL.md", self.errors())
+        (self.root / "skills/old-alpha/agents/leftover.txt").unlink()
+        (self.root / "skills/demir-bot/references/legacy-routes.json").unlink()
+        (self.root / "skills/demir-bot/references").rmdir()
+        (self.root / "skills/demir-bot").rmdir()
+        (self.root / "skills/old-alpha/agents").rmdir()
+        (self.root / "skills/old-alpha").rmdir()
         (self.root / "skills/extra").mkdir()
         self.assertEqual(["missing-skill-file: skills/extra/SKILL.md"], self.errors())
 

@@ -100,7 +100,15 @@ def inspect(root=ROOT, inventory=None):
 
     skills = sorted(p.split("/")[1] for p in texts
                     if re.fullmatch(r"skills/[^/]+/SKILL\.md", p))
+    # A cloud overlay can retire every file but leave empty directories.
+    route_path = "skills/demir-bot/references/legacy-routes.json"
+    aliases = parse(route_path, "json") if route_path in texts else {}
     for missing in sorted(skill_directories - set(skills)):
+        alias = aliases.get(missing) if isinstance(aliases, dict) else None
+        if (isinstance(alias, dict) and alias.get("skill") in skills
+                and isinstance(alias.get("guide"), str) and "skills/" + alias["guide"] in texts
+                and not any(p.startswith(f"skills/{missing}/") for p in hashes)):
+            continue
         fail("missing-skill-file", f"skills/{missing}/SKILL.md")
     if len(expected["skills"]) != len(set(expected["skills"])):
         fail("inventory-duplicate", "checks/inventory.json")

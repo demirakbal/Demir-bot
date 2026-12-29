@@ -169,7 +169,9 @@ class Contracts(unittest.TestCase):
         aliases = json.loads((SKILLS/'demir-bot/references/legacy-routes.json').read_text())
         self.assertEqual(len(aliases),5)
         for name, mapping in aliases.items():
-            self.assertFalse((SKILLS/name).exists())
+            retired = SKILLS/name
+            self.assertFalse(retired.is_symlink() or retired.is_file())
+            self.assertFalse(any(p.is_symlink() or p.is_file() for p in retired.rglob('*')))
             self.assertTrue((SKILLS/mapping['skill']/'SKILL.md').is_file())
             self.assertTrue((SKILLS/mapping['guide']).is_file())
         for channel in ['email', 'linkedin']:
