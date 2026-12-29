@@ -5,10 +5,18 @@ Run from the repository root with Python 3.11 or 3.12 and Git. Install the [test
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r tests/requirements.txt
+.venv/bin/python -B tests/check_repository.py
+.venv/bin/python -B tests/structural.py
 .venv/bin/python -B -m unittest discover -s tests
 ```
 
-For a quick package inspection run `.venv/bin/python -B tests/structural.py`. It compares the [skill inventory](inventory.json) with the plugin, checks manifest fields and routes, and resolves local links. The [installation scenarios](test_installation_lifecycle.py) compare synthetic directory trees. See the [installation guide](../docs/installation.md) to check a real client.
+## GitHub Actions
+
+[CI](../.github/workflows/ci.yml) runs the commands above on Python 3.11 and 3.12 for branch pushes, pull requests to `main` and manual runs. [Open Actions](https://github.com/demirakbal/Demir-bot/actions/workflows/ci.yml) and expand the failed step to see the affected file, example or test.
+
+[Repository checks](check_repository.py) use the Git checkout to check internal links, artwork, manifest consistency, overlapping skill descriptions and each catalogue prompt against the offline launcher. They flag common private filenames, home paths and credential patterns without printing matched values. Run them before pushing to catch mistakes locally. They cannot detect every secret or prevent an upload.
+
+[Package inspection](structural.py) compares the [skill inventory](inventory.json) with the plugin, checks manifest fields and routes, and resolves local links. The [installation scenarios](test_installation_lifecycle.py) compare synthetic directory trees. See the [installation guide](../docs/installation.md) to check a real client.
 
 ## Evaluation
 

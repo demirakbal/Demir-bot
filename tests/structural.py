@@ -44,6 +44,28 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_json)
 
 
+def tokens(text):
+    # Metadata is not Markdown; avoid treating its delimiters as headings.
+    return MD.parse(re.sub(r"\A---\r?\n.*?\r?\n---\r?\n", "", text, count=1, flags=re.S))
+
+
+def anchors(text):
+    result, counts = set(), {}
+    stream = tokens(text)
+    for i, token in enumerate(stream):
+        if token.type == "heading_open":
+            inline = stream[i + 1]
+            label = "".join(c.content for c in (inline.children or [])
+                            if c.type in {"text", "code_inline"})
+            slug = re.sub(r"[^\w\- ]", "", label.lower()).replace(" ", "-")
+            n = counts.get(slug, 0)
+            while (slug + (f"-{n}" if n else "")) in result:
+                n += 1
+            counts[slug] = n + 1
+            result.add(slug + (f"-{n}" if n else ""))
+    return result
+
+
 def inspect(root=ROOT, inventory=None):
     root = Path(root).resolve()
     expected = inventory if inventory is not None else read_json(HERE / "inventory.json")
@@ -111,7 +133,7 @@ def inspect(root=ROOT, inventory=None):
             continue
         fail("missing-skill-file", f"skills/{missing}/SKILL.md")
     if len(expected["skills"]) != len(set(expected["skills"])):
-        fail("inventory-duplicate", "checks/inventory.json")
+        fail("inventory-duplicate", "tests/inventory.json")
     if skills != sorted(expected["skills"]):
         fail("inventory", "skills/")
     if manifest and isinstance(manifest, dict):
@@ -169,26 +191,6 @@ def inspect(root=ROOT, inventory=None):
     for rel in texts:
         if re.fullmatch(r"skills/[^/]+/agents/openai\.yaml", rel) and rel.split("/")[1] not in skills:
             fail("orphan-agent", rel)
-
-    def tokens(text):
-        # Metadata is not Markdown; avoid treating its delimiters as headings.
-        return MD.parse(re.sub(r"\A---\r?\n.*?\r?\n---\r?\n", "", text, count=1, flags=re.S))
-
-    def anchors(text):
-        result, counts = set(), {}
-        stream = tokens(text)
-        for i, token in enumerate(stream):
-            if token.type == "heading_open":
-                inline = stream[i + 1]
-                label = "".join(c.content for c in (inline.children or [])
-                                if c.type in {"text", "code_inline"})
-                slug = re.sub(r"[^\w\- ]", "", label.lower()).replace(" ", "-")
-                n = counts.get(slug, 0)
-                while (slug + (f"-{n}" if n else "")) in result:
-                    n += 1
-                counts[slug] = n + 1
-                result.add(slug + (f"-{n}" if n else ""))
-        return result
 
     for rel, text in texts.items():
         for target in re.findall(r"\bdemir-bot-pilot:([a-z0-9]+(?:-[a-z0-9]+)*)", text):
