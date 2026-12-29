@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- [Learning from feedback](plugins/demir-bot-pilot/skills/demir-bot/references/learning-proposals.md#conversation-mode) can suggest a preference during an opted-in conversation. Each change needs approval. An optional local helper supports review, revision, rejection and undo.
+
 ## 2.1.0 · 29 December 2026
 
 - Added optional [shared memory](plugins/demir-bot-pilot/skills/demir-bot/references/shared-memory.md) for approved notes in a private Library or local folder. The coordinator handles recall, changes and removal across the same 30 skills.

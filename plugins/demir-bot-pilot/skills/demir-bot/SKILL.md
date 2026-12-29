@@ -1,13 +1,15 @@
 ---
 name: demir-bot
-description: "Use for explicit Demir Bot requests, saving or recalling shared memory, substantive code changes and coordination across workflows. Skip routine standalone questions."
+description: "Use for explicit Demir Bot requests, shared memory, learning from user corrections, substantive code changes and coordination across workflows. Skip routine standalone questions."
 ---
 
 # Demir Bot
 
 Read [profile loading](references/profile-loading.md) and available private preferences once. For this plugin’s development, locate the checkout using the active private local setup. Current instructions override saved preferences. Keep private profiles, credentials and course sources outside distributable projects.
 
-For explicit shared memory setup, save, recall, correction or removal, follow [shared memory](references/shared-memory.md). Use only the selected private store and scope. No automatic transfer or learning.
+For explicit shared memory setup, save, recall, correction or removal, follow [shared memory](references/shared-memory.md). Use only the selected private store and scope. No automatic transfer.
+
+For requests to learn from feedback or manage a proposed preference, use [approval-based learning](references/learning-proposals.md#conversation-mode). When the user enables suggestions for this conversation, check direct corrections as they arrive. Propose at most one relevant change alongside the requested work. Never use a suggestion as an active rule. Stop when asked or when the conversation ends.
 
 ## Decide and continue
 
@@ -21,7 +23,7 @@ For explicit shared memory setup, save, recall, correction or removal, follow [s
 
 - Use local evidence first. Prefer Firecrawl for current web research when appropriate. Check [provider routes](references/plugin-routes.md) and permissions before transmitting data, especially private inputs. Access and observed operation are distinct.
 - For broad reading, budgets, source reuse or handoffs see [context guidance](references/context/guide.md). Preserve critical requirements even when shortening context.
-- For skills, integrations or setup read [maintenance](references/capability-maintenance.md), relevant [capability entries](references/profile-loading.md#capability-evidence-private-canonical-record), [provenance](references/upstream-adaptations.md) and [sync](references/installation-doctor.md#local-maintenance-and-optional-cloud-synchronization) when applicable. For persistent corrections use [approval-only proposals](references/learning-proposals.md). No background changes.
+- For skills, integrations or setup read [maintenance](references/capability-maintenance.md), relevant [capability entries](references/profile-loading.md#capability-evidence-private-canonical-record), [provenance](references/upstream-adaptations.md) and [sync](references/installation-doctor.md#local-maintenance-and-optional-cloud-synchronization) when applicable. No background changes.
 - For [personal workflows](references/profile-loading.md#personal-context-compatibility-entrypoint) use personal-writing for channel-specific voice and demir-linkedin for LinkedIn operations. Drafting never sends. For Git changes use git-and-github-workflow. Check explicit scope before a remote write.
 
 For command-line selection without a project file, see the [optional launcher](references/automatic-selection.md). Preview locally before sending a task to Codex.

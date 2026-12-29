@@ -1,5 +1,6 @@
 """Manage one private Demir Bot memory file. No network or account access."""
 import argparse
+from contextlib import contextmanager
 from datetime import datetime, timezone
 import fcntl
 import json
@@ -72,19 +73,32 @@ def private_dir(folder):
             and not info.st_mode & 0o077, 'Use a private directory you own (mode 700)')
 
 
-def load(path, scope):
+def read_private(path):
     info = path.lstat()
     require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1 and info.st_uid == os.getuid()
             and not info.st_mode & 0o077, 'Expected a private regular file (mode 600)')
     require(info.st_size <= LIMIT, 'Memory file too large')
-    data = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique)
+    return path.read_text(encoding='utf-8')
+
+
+def load(path, scope):
+    data = json.loads(read_private(path), object_pairs_hook=unique)
     validate(data, scope)
     return data
 
 
-def write(path, data):
+def encode(data):
     validate(data, data['scope'])
     raw = (json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n').encode()
+    require(len(raw) <= LIMIT, 'Memory file too large')
+    return raw
+
+
+def write(path, data):
+    write_private(path, encode(data))
+
+
+def write_private(path, raw):
     require(len(raw) <= LIMIT, 'Memory file too large')
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
         name = Path(tmp.name)
@@ -98,14 +112,20 @@ def write(path, data):
             name.unlink(missing_ok=True)
 
 
-def perform(args):
-    folder = args.directory
-    path = folder / filename(args.scope)
+@contextmanager
+def locked(folder):
     private_dir(folder)
     # Serialize cooperating processes on the same filesystem, including first use.
     with os.fdopen(os.open(folder / '.memory.lock', os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW,
                            0o600), 'r+b') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def perform(args):
+    folder = args.directory
+    path = folder / filename(args.scope)
+    with locked(folder):
         if args.action == 'init':
             require(not os.path.lexists(path), 'Already exists. Read the current file first')
             data = dict(format='demir-memory-v1', id=uuid.uuid4().hex,

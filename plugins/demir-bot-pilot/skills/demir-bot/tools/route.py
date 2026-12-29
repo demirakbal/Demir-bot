@@ -61,7 +61,15 @@ def select(prompt):
         text = ' '.join(prompt.casefold().split())[:3000]
         text = re.sub(r'\b(?:not|without|instead of|do not|don.t) (?:an? )?[^,.;]{1,70}(?=[,.;]|$)', ' ', text)
         memory_action = r'\b(?:set up|enable|save|remember|recall|read|load|resume|edit|update|correct|forget|remove|delete)\b'
-        if re.search(memory_action + r'.{0,100}\bshared memory\b', text):
+        learning = (r'\b(?:enable|disable|start|stop|turn on|turn off) (?:automatic |approval-based )?'
+                    r'learning\b(?=$|[.,!?]| (?:for|in|from|suggestions)\b)'
+                    r'|\blearn from (?:my |this |these )?(?:feedback|corrections?)\b'
+                    r'|\b(?:review|revise|postpone|reject|approve|undo|save|apply) (?:the |my )?'
+                    r'(?:(?:learning|preference) proposal\b|p-\d{8}-\d{3}\b)')
+        if re.search(learning, text):
+            name = 'demir-bot'
+            guide = 'demir-bot/references/learning-proposals.md'
+        elif re.search(memory_action + r'.{0,100}\bshared memory\b', text):
             name = 'demir-bot'
             guide = 'demir-bot/references/shared-memory.md'
         elif re.search(r'(?:schedule|publish|queue).{0,40}linkedin', text):
