@@ -191,6 +191,11 @@ class WorkflowTests(unittest.TestCase):
                               ('Audit the chart labels','scientific-visualization'),
                               ('Make a recruiter demo','project-demonstrations'),
                               ('Draft a skill from a checkout','repository-to-skill'),
+                              ('Check my submission against the rubric in the report. Choose the most suitable skill.',
+                               'assignment-deliverables-checker'),
+                              ('Turn this repository into a skill','repository-to-skill'),
+                              ('Draft a skill for this repo','repository-to-skill'),
+                              ('Which skill can help me with a report?',None),
                               ('Do not quiz me. Explain 2+2.',None),
                               ('Explain 2+2.',None),('$unknown quiz me',None)]:
             self.assertEqual(select(task)['skill'],expected,task)

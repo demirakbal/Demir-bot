@@ -1,6 +1,6 @@
 # Install Demir Bot locally
 
-Version 2.0.0 includes 30 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual video learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
+Version 2.0.1 includes 30 skills, including [Haskell](../plugins/demir-bot-pilot/skills/haskell-functional-programming/SKILL.md) and [visual video learning](youtube-learning.md). The [animated pet](../README.md#install-the-optional-pet) is a separate download. Installation requires no Python. The optional file comparison uses Python 3 and the Gemini helper uses Python 3.11+.
 
 ## Install in your regular Codex environment
 

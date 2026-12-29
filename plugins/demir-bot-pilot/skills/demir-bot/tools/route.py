@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RULES = [
     ('execution-details', r'explain your actions|show execution details|review your last actions'),
     ('agent-configuration-review', r'agent config|skill triggers?|routing conflicts?|duplicate skills?|review .{0,30}hook'),
-    ('repository-to-skill', r'skill\b', r'repo|parser|checkout|cli\b|revision'),
+    ('repository-to-skill', r'skill\b', r'repo(?:s|sitory|sitories)?\b|parser\b|checkout\b|cli\b|revision\b'),
     ('project-demonstrations', r'showcase|recruiter demo|walkthrough script|show .{0,35}recruiter|portfolio demo'),
     ('interactive-learning', r'quiz me|flashcards?|interactive (?:oral |study )?lessons?|oral (?:exam|practice|lesson|defen[cs]e)|practice (?:my )?thesis|(?:chapter|book|notes).{0,60}(?:course|lessons?|quiz)'),
     ('scientific-visualization', r'chart|plot|bars?\b|figure|graph\b', r'research|[0-9]+%|percent|axes|axis|labels?|denominators?|intervals?|data rows|counts|proportions|rates|trend'),

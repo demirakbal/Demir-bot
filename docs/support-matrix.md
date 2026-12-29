@@ -1,6 +1,6 @@
 # Compatibility and dependencies
 
-The public Codex package is `demir-bot-pilot` version **2.0.0**. It contains one coordinator, 29 specialists and the robot artwork.
+The public Codex package is `demir-bot-pilot` version **2.0.1**. It contains one coordinator, 29 specialists and the robot artwork.
 
 | Feature | What you need | What is included |
 | --- | --- | --- |

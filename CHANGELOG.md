@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 · Release candidate
+
+- Fixed a routing error that treated “report” as “repo” when a request also mentioned a skill. Added checks for both terms.
+
 ## 2.0.0 · Release candidate
 
 - Added seven workflows with local examples for retrieval evaluation, visual debugging, demonstration requirements, repository guides, scientific figures, project walkthroughs and interactive lessons.
