@@ -2,12 +2,10 @@
 
 This guide installs [all 30 skills](skills.md) in version 2.2.0. You need Git and a Codex CLI with local marketplace support. Python is optional for the plugin and required for [local helpers](support-matrix.md). The [animated pet](../README.md#install-the-optional-pet) installs separately.
 
-This is the development branch for 2.2.0. The [stable installation guide](https://github.com/demirakbal/Demir-bot/blob/main/docs/installation.md) follows the default branch.
-
 ## Clone the repository
 
 ~~~sh
-git clone --branch codex/approval-learning https://github.com/demirakbal/Demir-bot.git
+git clone https://github.com/demirakbal/Demir-bot.git
 cd Demir-bot
 ~~~
 
@@ -109,7 +107,7 @@ python3 "$source_dir/skills/demir-bot/tools/installation_doctor.py" \
 
 ### Installation results
 
-On 29 December 2026, Codex CLI 0.180.0-alpha.5.1 installed and enabled version 2.0.2 in an isolated Codex home on macOS. All 147 installed files matched the source byte for byte, including the 30 skill entry points. All 122 [offline checks](../tests/README.md) passed. The [live selection results](how-it-works.md#verification) cover the previous version.
+On 29 December 2026, Codex installed and enabled version 2.2.0 in an isolated Codex home on macOS. All 151 installed files matched the source byte for byte, including the 30 skill entry points. All 149 [offline tests](../tests/README.md) passed. The [live selection results](how-it-works.md#verification) cover an earlier version.
 
 ## Use an existing marketplace
 

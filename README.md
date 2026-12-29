@@ -2,7 +2,7 @@
 
 A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
-[Try the 2.2.0 candidate](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
+[Install 2.2.0](#get-started) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
 ## Why I built it
 

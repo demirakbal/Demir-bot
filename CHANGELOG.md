@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.2.0 · Release candidate
+## 2.2.0 · 29 December 2026
 
 - [Local maintenance](plugins/demir-bot-pilot/skills/demir-bot/references/capability-maintenance.md#local-monitor) checks selected installations, local files and dated evidence. It keeps a private inbox and can export a macOS schedule.
 
