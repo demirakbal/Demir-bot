@@ -12,6 +12,8 @@ Choose a question below. Each guide includes a prompt, an example and a way to c
 | [Project demonstrations](../plugins/demir-bot-pilot/skills/project-demonstrations/README.md) | Can someone reproduce the result? | Connect a working example to its inputs, code and output. |
 | [Interactive learning](../plugins/demir-bot-pilot/skills/interactive-learning/README.md) | Can I recall the difference between precision and recall? | Study a short lesson, ask for hints and revisit missed questions. |
 
+For a research project, [trace citations or compare five anonymized proposals](../plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/README.md). To preview the best matching workflow from a request, [try the local launcher](../plugins/demir-bot-pilot/skills/demir-bot/references/automatic-selection.md).
+
 ## Reproduce the retrieval example
 
 From the repository root, choose a new output directory and run the demo with Python 3.11 or later.

@@ -39,14 +39,21 @@ def save(state, path):
     os.replace(out.name, path)
 
 
-def practice(cards, state, path=None):
+def practice(cards, state, path=None, oral=False, adaptive=False):
     start = state['position']
     queue = list(range(start, len(cards))) if start < len(cards) else list(state['misses'])
+    if adaptive and start < len(cards):
+        queue = list(dict.fromkeys(state['misses'])) + queue
     if not queue:
         print('Complete. Reset to start again.')
     for i in queue:
         card = cards[i]
+        review = i in state['misses']
+        if review and adaptive:
+            print('Review', card.get('concept', i+1), '—', card['hint'])
         print(card['question'])
+        if oral:
+            print('Defend your reasoning aloud. State a claim, evidence and a limitation.')
         action = input('Answer aloud. Enter to reveal, h for hint, q to pause: ').strip()
         if action == 'h':
             print(card['hint'])
@@ -54,12 +61,20 @@ def practice(cards, state, path=None):
         if action == 'q':
             return
         print(card['answer'], '—', card['source'])
-        known = input('Correct? [y/N] ').strip().lower() == 'y'
+        if oral:
+            print('Follow-up: What evidence would change your conclusion?')
+            known = all([input(label+'? [y/N] ').strip().lower()=='y'
+                        for label in ('Accurate claim','Evidence cited','Limitation explained')])
+        else:
+            known = input('Correct? [y/N] ').strip().lower() == 'y'
         if known and i in state['misses']:
             state['misses'].remove(i)
         elif not known and i not in state['misses']:
             state['misses'].append(i)
         state['position'] = max(i+1, state['position'])
+        if adaptive and not known and not review:
+            # One spaced retry. Persistent misses return next session.
+            queue.insert(min(len(queue), queue.index(i)+3), i)
         save(state, path)
     if state['misses']:
         print('Review remaining:', len(state['misses']))
@@ -72,6 +87,8 @@ if __name__ == '__main__':
     cli.add_argument('cards', type=Path)
     cli.add_argument('--progress', type=Path)
     cli.add_argument('--reset', action='store_true')
+    cli.add_argument('--oral',action='store_true',help='Use oral self-assessment')
+    cli.add_argument('--adaptive',action='store_true',help='Prioritize mistakes and revisit after other cards')
     args = cli.parse_args()
     cards, state = load(args.cards, args.progress)
     if args.reset:
@@ -80,4 +97,4 @@ if __name__ == '__main__':
         state.update(position=0, misses=[])
         save(state, args.progress)
     else:
-        practice(cards, state, args.progress)
+        practice(cards, state, args.progress, args.oral, args.adaptive)

@@ -22,6 +22,16 @@ Group A has the higher rate at 80% versus 60% for Group B. The SVG contains dire
 
 Check the independent totals in reviewed_counts against the raw rows. In a copy of the fixture, swap the group labels or change one denominator. The export should stop. Open the saved SVG and check that all labels fit.
 
+## Plot ordered observations
+
+~~~sh
+out=$(mktemp -d)
+python3 -B tools/figure.py examples/ordered.json "$out/batches.svg"
+python3 -B tools/figure.py examples/ordered.json "$out/batches.svg" --check
+~~~
+
+The [three synthetic batches](examples/ordered.json) have rates of 80%, 60% and 90%. Choose `bar` or `dot` for unordered categories. Use `line` with an explicit `order` for ordered observations. Set `interval` to `wilson95` only when independent binomial trials are justified. Otherwise omit it. The check compares marks, axes, labels and canvas dimensions against the source. Inspect the final rendering for legibility.
+
 ## Design references
 
 [JLSteenwyk/iris](https://github.com/JLSteenwyk/iris/tree/b06c611ad311ceb875e5253aeb75fe9481b49d3b)

@@ -14,6 +14,17 @@ def verify(repo, contract):
     head = git('rev-parse', '--verify', 'HEAD').strip()
     if head != contract['revision']:
         raise ValueError('revision changed: review examples again')
+    if 'parser_line' in contract:
+        import importlib.util
+        import tempfile
+        spec=importlib.util.spec_from_file_location('generator',Path(__file__).with_name('generate.py'))
+        generator=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(generator)
+        with tempfile.TemporaryDirectory() as tmp:
+            expected=generator.generate(repo, Path(tmp)/'candidate', contract['name'], contract['file'])
+        if expected != contract:
+            raise ValueError('generated guide contract differs from source')
+        return {'revision': head, 'examples': len(contract['examples']), 'status': 'needs human review'}
     if not contract.get('examples') or not contract.get('evidence'):
         raise ValueError('examples and evidence required')
     for command in contract['examples']:
@@ -43,4 +54,11 @@ if __name__ == '__main__':
     parser.add_argument('repository', type=Path)
     parser.add_argument('contract', type=Path)
     args = parser.parse_args()
-    print(json.dumps(verify(args.repository, json.loads(args.contract.read_text()))))
+    contract = json.loads(args.contract.read_text())
+    result = verify(args.repository, contract)
+    if 'parser_line' in contract:
+        import hashlib
+        draft = args.contract.with_name('SKILL.md.draft')
+        if hashlib.sha256(draft.read_bytes()).hexdigest()!=contract['draft_sha256']:
+            raise ValueError('draft differs from verified examples')
+    print(json.dumps(result))

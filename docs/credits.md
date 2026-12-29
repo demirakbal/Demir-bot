@@ -29,6 +29,6 @@ The new workflows and Python examples were written for this project. None of the
 
 ## Reuse and dependencies
 
-Check the upstream revision, license and required notices before importing any third-party implementation. Review installation scripts, network access, potential charges and the data each service receives. The local examples use Python’s standard library. The repository verifier also needs Git. They send no project material to upstream projects.
+Check the upstream revision, license and required notices before importing any third-party implementation. Review installation scripts, network access, potential charges and the data each service receives. The default examples use Python’s standard library. Repository inspection also needs Git. Optional PDF and MP4 exports use ReportLab, Pillow and FFmpeg. The launcher previews locally and sends a request to Codex only with `--run`.
 
 See [bundled resources](../RESOURCES.md) for existing adaptations and retained notices, [workflow examples](workflows.md) for usage and [recovery](update-and-recovery.md) for reverting a package change.

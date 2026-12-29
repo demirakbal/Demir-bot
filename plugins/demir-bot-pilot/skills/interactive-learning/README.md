@@ -20,6 +20,18 @@ Read the [lesson](examples/lesson.md) first. Answer aloud and press Enter to rev
 
 The default session saves nothing. For optional progress add --progress with a new private file path outside the repository. Reuse that path to resume. Add --reset to clear the matching record. This local practice tool uses prepared cards and self-assessment. It does not upload a book or grade speech.
 
+## Build a lesson from a chapter
+
+~~~sh
+out=$(mktemp -d)
+python3 -B tools/course.py examples/chapter.md "$out/course"
+python3 -B tools/study.py "$out/course/cards.json" --adaptive --oral
+~~~
+
+Use the [sample chapter](examples/chapter.md) as a template. Give each concept a unique level-two heading. Add a page number only when the source provides it. A `Requires:` line may list earlier headings. Mark worked examples with `Example:`.
+
+Read `map.md` and `lessons.md`, then try `revision.md` before checking its cited answers. The converter extracts source text, so keep private courses local. Check the excerpts and fill-in questions before studying. Adaptive practice revisits a missed card after up to two others. Oral practice asks you to assess your claim, evidence and limitation.
+
 ## Design references
 
 [sebastianhaba/book-to-course-skill](https://github.com/sebastianhaba/book-to-course-skill/tree/f8a6946335aaca44ae55052ee04bacfad2442940)

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "case0",
+    "kind": "idea",
+    "anonymous_summary": "Compare fixed and adaptive search depth on held-out questions, measuring recall and latency."
+  },
+  {
+    "id": "case1",
+    "kind": "study",
+    "anonymous_summary": "Compare keyword search and vector search on a single collection using recall at five."
+  },
+  {
+    "id": "case2",
+    "kind": "study",
+    "anonymous_summary": "Test different chunk sizes while holding the retriever fixed. Measure page coverage."
+  },
+  {
+    "id": "case3",
+    "kind": "study",
+    "anonymous_summary": "Measure time per query at three fixed search depths across two collections."
+  },
+  {
+    "id": "case4",
+    "kind": "study",
+    "anonymous_summary": "Group errors by whether the expected page was present in the retrieved set."
+  }
+]

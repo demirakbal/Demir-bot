@@ -1,0 +1,37 @@
+[
+  {
+    "id": "seed",
+    "title": "Synthetic study of rank & recall",
+    "authors": [
+      "Demo, A."
+    ],
+    "year": 2025,
+    "source": "Synthetic fixture A",
+    "verified": true,
+    "references": [
+      "base",
+      "unavailable"
+    ]
+  },
+  {
+    "id": "base",
+    "title": "Example baseline",
+    "verified": false
+  },
+  {
+    "id": "copy",
+    "title": "Example baseline!"
+  },
+  {
+    "id": "later",
+    "title": "Example extension",
+    "references": [
+      "seed",
+      "copy"
+    ]
+  },
+  {
+    "id": "outside",
+    "title": "Unrelated example"
+  }
+]

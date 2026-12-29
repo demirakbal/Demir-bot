@@ -12,6 +12,8 @@ I kept repeating the same instructions when switching between university assignm
 
 Ask the [coordinator](plugins/demir-bot-pilot/skills/demir-bot/SKILL.md) to choose from **29 specialist skills** or [select one directly](docs/installation.md#choose-a-skill). Each skill provides instructions and supporting references. Codex supplies the model and tools. The [routing table](plugins/demir-bot-pilot/skills/demir-bot/references/routes.md) shows which skills apply to common tasks.
 
+The optional [command-line launcher](plugins/demir-bot-pilot/skills/demir-bot/references/automatic-selection.md) selects a workflow from plain English and lets you preview the choice before sending it to Codex.
+
 Project instructions stay in the repository. Personal preferences can live in a [separate local profile](plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md). External services require their own connections and permissions.
 
 ## Example workflow — adding a barcode scanner

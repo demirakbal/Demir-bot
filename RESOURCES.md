@@ -109,6 +109,10 @@ This inventory links the actual reference files and retained notices. Private pr
 - [references/provenance.md](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/references/provenance.md)
 - [references/specialized-sources.md](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/references/specialized-sources.md)
 - [workflow.md](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/workflow.md)
+- [README.md](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/README.md)
+- [examples/ideas.json](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/examples/ideas.json)
+- [examples/papers.json](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/examples/papers.json)
+- [tools/research.py](plugins/demir-bot-pilot/skills/deep-research-and-idea-validation/tools/research.py)
 
 ## demir-bot
 
@@ -146,6 +150,8 @@ This inventory links the actual reference files and retained notices. Private pr
 - [tools/notification_ledger.py](plugins/demir-bot-pilot/skills/demir-bot/tools/notification_ledger.py)
 - [tools/status_dashboard.py](plugins/demir-bot-pilot/skills/demir-bot/tools/status_dashboard.py)
 - [tools/upstream_fingerprint.py](plugins/demir-bot-pilot/skills/demir-bot/tools/upstream_fingerprint.py)
+- [references/automatic-selection.md](plugins/demir-bot-pilot/skills/demir-bot/references/automatic-selection.md)
+- [tools/route.py](plugins/demir-bot-pilot/skills/demir-bot/tools/route.py)
 
 ## demir-linkedin
 
@@ -215,6 +221,8 @@ This inventory links the actual reference files and retained notices. Private pr
 - [examples/cards.json](plugins/demir-bot-pilot/skills/interactive-learning/examples/cards.json)
 - [examples/lesson.md](plugins/demir-bot-pilot/skills/interactive-learning/examples/lesson.md)
 - [tools/study.py](plugins/demir-bot-pilot/skills/interactive-learning/tools/study.py)
+- [examples/chapter.md](plugins/demir-bot-pilot/skills/interactive-learning/examples/chapter.md)
+- [tools/course.py](plugins/demir-bot-pilot/skills/interactive-learning/tools/course.py)
 
 ## jurisdiction-specific-legal-feasibility
 
@@ -321,6 +329,7 @@ This inventory links the actual reference files and retained notices. Private pr
 - [runner/README.md](plugins/demir-bot-pilot/skills/qa-and-test-evidence/runner/README.md)
 - [runner/free_runner.py](plugins/demir-bot-pilot/skills/qa-and-test-evidence/runner/free_runner.py)
 - [workflow.md](plugins/demir-bot-pilot/skills/qa-and-test-evidence/workflow.md)
+- [checks/test_upgrades.py](plugins/demir-bot-pilot/skills/qa-and-test-evidence/checks/test_upgrades.py)
 
 ## release-readiness-and-observability
 
@@ -337,6 +346,7 @@ This inventory links the actual reference files and retained notices. Private pr
 - [agents/openai.yaml](plugins/demir-bot-pilot/skills/repository-to-skill/agents/openai.yaml)
 - [examples/contract.json](plugins/demir-bot-pilot/skills/repository-to-skill/examples/contract.json)
 - [tools/verify.py](plugins/demir-bot-pilot/skills/repository-to-skill/tools/verify.py)
+- [tools/generate.py](plugins/demir-bot-pilot/skills/repository-to-skill/tools/generate.py)
 
 ## requirements-and-traceability
 
@@ -354,6 +364,7 @@ This inventory links the actual reference files and retained notices. Private pr
 - [agents/openai.yaml](plugins/demir-bot-pilot/skills/scientific-visualization/agents/openai.yaml)
 - [examples/counts.json](plugins/demir-bot-pilot/skills/scientific-visualization/examples/counts.json)
 - [tools/figure.py](plugins/demir-bot-pilot/skills/scientific-visualization/tools/figure.py)
+- [examples/ordered.json](plugins/demir-bot-pilot/skills/scientific-visualization/examples/ordered.json)
 
 ## swiftui-performance-and-concurrency
 

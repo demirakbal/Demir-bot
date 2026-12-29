@@ -1,0 +1,43 @@
+{
+  "measure": "Successful trials across three independent batches",
+  "chart": "line",
+  "order": [
+    "Batch A",
+    "Batch B",
+    "Batch C"
+  ],
+  "rows": [
+    [
+      "Batch A",
+      8,
+      10
+    ],
+    [
+      "Batch B",
+      12,
+      20
+    ],
+    [
+      "Batch C",
+      18,
+      20
+    ]
+  ],
+  "reviewed_counts": {
+    "Batch A": [
+      8,
+      10
+    ],
+    "Batch B": [
+      12,
+      20
+    ],
+    "Batch C": [
+      18,
+      20
+    ]
+  },
+  "interval": "wilson95",
+  "independent_binomial": true,
+  "source": "Synthetic independent trials. Each batch uses different observations."
+}

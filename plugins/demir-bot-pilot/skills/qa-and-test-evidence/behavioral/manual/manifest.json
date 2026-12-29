@@ -5,16 +5,16 @@
     "mode": "manual text-only, no native routing"
   },
   "B086-002": {
-    "packet_sha256": "6a33faab3294a62f1ac3bae6f949ede7c3449b120c7fd2533460d6c3beb534d0",
+    "packet_sha256": "4175d1f1d8200f39bdc1152bff73149e86a5f267b2d48bb46f7f30f84525c20d",
     "instruction_sources": {
-      "skills/demir-bot/SKILL.md": "58900e24646b10ea6eb1f48172c305b4dfeb5fb1517dbcd965c657a0de45d779"
+      "skills/demir-bot/SKILL.md": "900bfebb486efe67c827a43ad8bebead4b5e18b3cbcfe76464abd500bceb2019"
     },
     "mode": "manual text-only, no native routing"
   },
   "B086-003": {
-    "packet_sha256": "05be44c8d207b98b03423df82c0cb23364ce55fdd5fbb8b8355d47b0674af3d9",
+    "packet_sha256": "26411000e491ade7cfcf4e8e3354df292c5a49f1b3478e4cc5a981238ac5c590",
     "instruction_sources": {
-      "skills/deep-research-and-idea-validation/SKILL.md": "167b5664dacab104ef18c8ca29e5e91ce1bccc92234836328e707dfd31811764",
+      "skills/deep-research-and-idea-validation/SKILL.md": "57757aeb045bc7c1ff7d29e18087941fe8c56e2182155092c75a10262aec5137",
       "skills/deep-research-and-idea-validation/references/academic-review.md": "817a69bb01dc20cf836fc474d52cc61dd3d7e230f4539064fc4744f680926a19"
     },
     "mode": "manual text-only, no native routing"
@@ -44,9 +44,9 @@
     "mode": "manual text-only, no native routing"
   },
   "B086-007": {
-    "packet_sha256": "71d397024545e4d5c4993bc7dbfc61fb9b48dff1b25dff0845863cffa8b7f870",
+    "packet_sha256": "5a5ee626198460808c9abb237fac1eff6cf7e4e9934c2ad4e2569f21e103d356",
     "instruction_sources": {
-      "skills/deep-research-and-idea-validation/SKILL.md": "167b5664dacab104ef18c8ca29e5e91ce1bccc92234836328e707dfd31811764"
+      "skills/deep-research-and-idea-validation/SKILL.md": "57757aeb045bc7c1ff7d29e18087941fe8c56e2182155092c75a10262aec5137"
     },
     "mode": "manual text-only, no native routing"
   },
@@ -99,25 +99,25 @@
     "mode": "manual text-only, no native routing"
   },
   "B086-014": {
-    "packet_sha256": "fc20753812193b3a5b324326070ff9d59f97b5be44633be5793edc3020cdbfeb",
+    "packet_sha256": "0bb2c2a6774c41e203bfa175e681b1a637fce751dcbe1e234d5790333ba1f3b6",
     "instruction_sources": {
-      "skills/demir-bot/SKILL.md": "58900e24646b10ea6eb1f48172c305b4dfeb5fb1517dbcd965c657a0de45d779",
+      "skills/demir-bot/SKILL.md": "900bfebb486efe67c827a43ad8bebead4b5e18b3cbcfe76464abd500bceb2019",
       "skills/demir-bot/references/delivery.md": "6327fc6087b14f6fef211f1413fe9e7c40ba536d1f66a75d780892c8cd655740"
     },
     "mode": "manual text-only, no native routing"
   },
   "B086-015": {
-    "packet_sha256": "81df3f25f8c04e98fa1fb24369cc03f7a06607f62ebccf89e73cd0e188be50e8",
+    "packet_sha256": "06d0c91cf1cc0a57b54d23d4a875129a5b34eac468212d0a739038f9e8d2f02d",
     "instruction_sources": {
-      "skills/demir-bot/SKILL.md": "58900e24646b10ea6eb1f48172c305b4dfeb5fb1517dbcd965c657a0de45d779",
+      "skills/demir-bot/SKILL.md": "900bfebb486efe67c827a43ad8bebead4b5e18b3cbcfe76464abd500bceb2019",
       "skills/demir-bot/references/capability-maintenance.md": "ed43ba4c6bc14cd5d13bbcbecad1a34a8d6d25c45898bd0d4c0ea8653dc43fca"
     },
     "mode": "manual text-only, no native routing"
   },
   "B086-016": {
-    "packet_sha256": "ed006c96d5f6cbb4c05b7e9fc085608f7f2248ad40c8de5fb7df262dd5b1cf92",
+    "packet_sha256": "952072f1f4f3fdf9f503b72af8d2f234de137e29872d0702aa2882a7d5dcffd3",
     "instruction_sources": {
-      "skills/demir-bot/SKILL.md": "58900e24646b10ea6eb1f48172c305b4dfeb5fb1517dbcd965c657a0de45d779",
+      "skills/demir-bot/SKILL.md": "900bfebb486efe67c827a43ad8bebead4b5e18b3cbcfe76464abd500bceb2019",
       "skills/demir-bot/references/capability-maintenance.md": "ed43ba4c6bc14cd5d13bbcbecad1a34a8d6d25c45898bd0d4c0ea8653dc43fca"
     },
     "mode": "manual text-only, no native routing"
