@@ -1,6 +1,6 @@
 # <img src="plugins/demir-bot-pilot/demir-bot.png" alt="" width="56" height="56" align="center"> Demir Bot
 
-A Codex plugin that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
+A plugin for ChatGPT and Codex that helps you plan, build and explain a project. Its [30 skills](docs/skills.md) include one coordinator and 29 specialists.
 
 [Get started](#get-started) · [Setup guide](docs/installation.md) · [Skills](#skills) · [Try the offline demo](examples/README.md#reproduce-the-retrieval-example) · [Website](https://demir-bot-fieldnotes.demirakbal.chatgpt.site)
 
@@ -10,7 +10,13 @@ I kept repeating the same instructions whenever I switched between university as
 
 ## Get started
 
-[Install Demir Bot 2.3.0 in Codex](docs/installation.md) or [try it in a temporary environment](docs/installation.md#try-an-isolated-installation). Open a new session, select **Demir Bot** in Plugins and send this message.
+[![Install in ChatGPT](downloads/install-chatgpt.svg)](https://github.com/demirakbal/Demir-bot/raw/refs/heads/main/downloads/Demir-Bot-2.3.0.zip)
+
+The button downloads [Demir Bot 2.3.0](docs/installation.md#install-in-chatgpt). Keep the ZIP intact. On ChatGPT web, choose **Plugins → Add ZIP file** and select the download. Availability depends on your account and workspace.
+
+Using Codex? [Install locally](docs/installation.md#before-you-start) or [try it in a temporary environment](docs/installation.md#try-an-isolated-installation).
+
+Open a new chat, select **Demir Bot** in Plugins and send this message.
 
 > Set up Demir Bot.
 

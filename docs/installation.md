@@ -1,12 +1,20 @@
 # Install and set up Demir Bot
 
-[Install in Codex](#before-you-start) · [Personalise your replies](#personalise-demir-bot) · [Try a task](#choose-a-skill) · [Update an existing installation](#use-an-existing-marketplace)
+[Install in ChatGPT](#install-in-chatgpt) · [Install in Codex](#before-you-start) · [Personalise your replies](#personalise-demir-bot) · [Try a task](#choose-a-skill) · [Update an existing installation](#use-an-existing-marketplace)
 
 Already using version 2.3.0? Go straight to [setup](#personalise-demir-bot). You can use all [30 skills](skills.md) without a personal profile.
 
+## Install in ChatGPT
+
+1. [Download Demir-Bot-2.3.0.zip](https://github.com/demirakbal/Demir-bot/raw/refs/heads/main/downloads/Demir-Bot-2.3.0.zip). Keep it zipped. GitHub’s **Code → Download ZIP** includes the entire repository and won’t work for this step.
+2. Open [ChatGPT on the web](https://chatgpt.com/), go to **Plugins → Add ZIP file** and select the downloaded file.
+3. In a new chat, select **Demir Bot** and send **Set up Demir Bot.** Continue with [personalisation](#personalise-demir-bot).
+
+If **Add ZIP file** is missing, check your workspace permissions and [OpenAI’s plugin guide](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Each import is an independent copy. Updates are manual, and connected apps require their own permissions. The local commands below are only for Codex.
+
 ## Before you start
 
-The GitHub package installs locally in Codex. Use a terminal with Git and a Codex CLI that supports local marketplaces. The commands below use macOS or Linux shell syntax. You only need Python for the optional [offline questionnaire](#offline-questionnaire) and other [local tools](support-matrix.md).
+For a local Codex installation, use the GitHub repository. Use a terminal with Git and a Codex CLI that supports local marketplaces. The commands below use macOS or Linux shell syntax. You only need Python for the optional [offline questionnaire](#offline-questionnaire) and other [local tools](support-matrix.md).
 
 ```sh
 git --version
@@ -57,7 +65,7 @@ Look for `demir-bot-pilot@demir-bot-local` with `installed: true` and `enabled: 
 
 ## Personalise Demir Bot
 
-Open a new Codex session, select **Demir Bot** in Plugins and send this message.
+Open a new chat, select **Demir Bot** in Plugins and send this message.
 
 > Set up Demir Bot.
 
@@ -108,7 +116,7 @@ After each topic, review the proposed changes. Choose what to keep.
 
 ### Where preferences live
 
-The default [private profile](../plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md) lives in `~/.codex/demir-bot-private/`. A custom `CODEX_HOME` changes the base directory. `DEMIR_BOT_PROFILE_DIR` selects a specific profile. Keep it outside Git.
+In Codex, the default [private profile](../plugins/demir-bot-pilot/skills/demir-bot/references/profile-loading.md) lives in `~/.codex/demir-bot-private/`. A custom `CODEX_HOME` changes the base directory. `DEMIR_BOT_PROFILE_DIR` selects a specific profile. Keep it outside Git.
 
 | File | What goes there |
 | --- | --- |

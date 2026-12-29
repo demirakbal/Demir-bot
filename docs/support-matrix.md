@@ -4,6 +4,7 @@ This checkout contains `demir-bot-pilot` version **2.3.0**. It contains one coor
 
 | Feature | What you need | What is included |
 | --- | --- | --- |
+| [ChatGPT ZIP](installation.md#install-in-chatgpt) | ChatGPT on the web with plugin uploads enabled | 30 skills and the robot icon. Updates are manual. Local helpers need a compatible environment. |
 | Local plugin | Codex with local marketplace support | [Two manifests, skills and artwork](../plugins/demir-bot-pilot). The [setup guide](installation.md) creates a local marketplace. |
 | [Routing preview](skills.md#preview-a-choice) | Python 3.11+ | Local matching for 29 specialists and the coordinator. Sending a request also requires Codex CLI and access to a model. |
 | [Offline workflows](../examples/README.md) | Python 3.11+ and Git for repository inspection | Sample data, local scoring, citation review, charts and study materials. |
